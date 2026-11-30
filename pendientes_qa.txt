@@ -2,5 +2,4 @@ short_484_rana_goliat
 short_485_gato_patinegro
 short_489_tiburon_zorro
 short_491_hormigas_legionarias
-short_493_correcaminos
 short_494_ciudad_mexico_hunde
