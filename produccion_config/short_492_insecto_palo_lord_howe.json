@@ -1,0 +1,34 @@
+{
+  "id": "short_492_insecto_palo_lord_howe",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este insecto estuvo ochenta años dado por extinguido. Y reapareció en una roca en mitad del mar.\n\nEs el insecto palo de la isla Lord Howe, en Australia. Lo llamaban langosta de árbol.\n\nEn mil novecientos dieciocho naufragó un barco y llegaron las ratas. Pronto no quedaba ninguno.\n\nPero cerca hay un pico de roca que sale del mar: la Pirámide de Ball.\n\nEn dos mil uno, unos científicos subieron de noche.\n\nPara mí, es la mejor historia de supervivencia que conozco.\n\nEncontraron veinticuatro, bajo un mismo arbusto.",
+  "queries_imagenes": [
+    "Dryococelus australis",
+    "Lord Howe Island stick insect",
+    "Ball's Pyramid",
+    "Balls Pyramid Lord Howe",
+    "Lord Howe Island",
+    "Dryococelus australis Melbourne Zoo",
+    "tree lobster insect",
+    "Lord Howe Island lagoon"
+  ],
+  "titulo": "El insecto extinguido 80 años que reapareció en una roca",
+  "descripcion": "El insecto palo de Lord Howe (Dryococelus australis) desapareció de su isla tras la llegada de ratas en 1918. En 2001 se encontraron 24 ejemplares bajo un solo arbusto en la Pirámide de Ball.\n\n#insectopalo #lordhowe #australia #shorts",
+  "tags": [
+    "insecto palo de lord howe",
+    "Dryococelus australis",
+    "piramide de ball",
+    "especie redescubierta",
+    "australia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "LO DABAN POR EXTINGUIDO",
+  "prompt_miniatura": "a large glossy black stick insect on a branch, with a dramatic sea stack rising from the ocean in the background"
+}

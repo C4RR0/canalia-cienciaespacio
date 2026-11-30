@@ -1,0 +1,35 @@
+{
+  "id": "short_494_ciudad_mexico_hunde",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "Hay zonas de esta ciudad que se hunden más de treinta centímetros al año. Más rápido de lo que crece tu pelo.\n\nEs Ciudad de México. Los aztecas la fundaron en una isla de un lago.\n\nEl lago se secó, y hoy millones de personas viven sobre su barro.\n\nLa ciudad bebe del subsuelo, y el barro, al vaciarse, se aplasta como una esponja.\n\nMe parece increíble que una capital viva así.\n\nAl Ángel de la Independencia, que no se hunde, le han añadido catorce escalones.",
+  "queries_imagenes": [
+    "Angel de la Independencia",
+    "Mexico City Metropolitan Cathedral",
+    "Zocalo Mexico City",
+    "Mexico City aerial",
+    "Palacio de Bellas Artes",
+    "Lake Texcoco",
+    "Mexico City skyline",
+    "Paseo de la Reforma"
+  ],
+  "titulo": "La ciudad que se hunde más rápido de lo que crece tu pelo",
+  "descripcion": "Ciudad de México, construida sobre el antiguo lago de Texcoco, se hunde en algunas zonas más de 30 cm al año por la extracción de agua del subsuelo. Al Ángel de la Independencia le han añadido escalones.\n\n#ciudaddemexico #mexico #lugaresincreibles #shorts",
+  "tags": [
+    "ciudad de mexico",
+    "hundimiento",
+    "lago de texcoco",
+    "angel de la independencia",
+    "lugares increibles",
+    "historia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SE HUNDE CADA AÑO",
+  "prompt_miniatura": "a huge Latin American city built on a dried lake bed, with a tall golden column monument whose base shows many added steps"
+}

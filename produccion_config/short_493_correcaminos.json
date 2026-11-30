@@ -1,0 +1,34 @@
+{
+  "id": "short_493_correcaminos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro corre a más de treinta kilómetros por hora y se atreve con serpientes de cascabel.\n\nEs el correcaminos, de los desiertos de México y Estados Unidos.\n\nUna cascabel es peligrosa. Pero él es más rápido: la agarra, la golpea contra el suelo y se la traga entera.\n\nMe encanta que el de los dibujos se quedara tan corto.\n\nA veces la serpiente es tan larga que pasa horas con la cola asomando del pico.\n\nSi te gustan estos duelos, sígueme.",
+  "queries_imagenes": [
+    "Geococcyx californianus",
+    "greater roadrunner",
+    "roadrunner running",
+    "greater roadrunner lizard",
+    "Geococcyx californianus Arizona",
+    "roadrunner snake",
+    "Geococcyx velox",
+    "Sonoran Desert"
+  ],
+  "titulo": "Este pájaro corre a 30 km/h y caza serpientes de cascabel",
+  "descripcion": "El correcaminos grande (Geococcyx californianus), de México y el suroeste de Estados Unidos, corre a más de 30 km/h y es capaz de cazar serpientes de cascabel.\n\n#correcaminos #aves #mexico #shorts",
+  "tags": [
+    "correcaminos",
+    "Geococcyx californianus",
+    "serpiente de cascabel",
+    "aves de mexico",
+    "desierto",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "NO LE TEME A NADA",
+  "prompt_miniatura": "a streaked brown roadrunner bird sprinting across a sunny desert with cacti, facing a coiled rattlesnake"
+}

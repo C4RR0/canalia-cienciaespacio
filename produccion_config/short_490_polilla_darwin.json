@@ -1,0 +1,34 @@
+{
+  "id": "short_490_polilla_darwin",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Darwin predijo que existía esta polilla sin haberla visto nunca.\n\nTodo empezó en mil ochocientos sesenta y dos, con una orquídea de Madagascar. Su néctar estaba al fondo de un tubo de casi treinta centímetros.\n\nNingún insecto conocido llegaba ahí.\n\nDarwin lo tuvo claro: tenía que existir una polilla con una trompa larguísima. Muchos lo dudaron.\n\nEn mil novecientos tres apareció. La llamaron praedicta: la predicha.\n\nPara mí, es la mejor prueba del poder de una buena idea.\n\nDarwin llevaba más de veinte años muerto.",
+  "queries_imagenes": [
+    "Xanthopan morganii",
+    "Xanthopan praedicta",
+    "Angraecum sesquipedale",
+    "Angraecum sesquipedale flower",
+    "Darwin's orchid",
+    "Morgan's sphinx moth",
+    "Charles Darwin 1860s",
+    "Angraecum sesquipedale spur"
+  ],
+  "titulo": "Un científico adivinó que existía esta polilla sin verla",
+  "descripcion": "En 1862 Charles Darwin vio la orquídea Angraecum sesquipedale, con el néctar al fondo de un tubo de casi 30 cm, y predijo una polilla capaz de alcanzarlo. La esfinge Xanthopan praedicta se describió en 1903.\n\n#darwin #polillas #madagascar #shorts",
+  "tags": [
+    "polilla de darwin",
+    "Xanthopan praedicta",
+    "Angraecum sesquipedale",
+    "darwin",
+    "madagascar",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "LA ADIVINÓ SIN VERLA",
+  "prompt_miniatura": "a large brown hawk moth with an extremely long uncoiled proboscis reaching into a white star-shaped orchid at night"
+}

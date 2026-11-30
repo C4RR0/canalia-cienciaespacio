@@ -1,0 +1,34 @@
+{
+  "id": "short_484_rana_goliat",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "La rana más grande del mundo pesa más de tres kilos. Y es albañil.\n\nEs la rana goliat, de Camerún y Guinea Ecuatorial. Sin contar las patas, puede pasar de treinta centímetros.\n\nSu problema son los ríos: la corriente arrastra los huevos.\n\nEn dos mil diecinueve, unos investigadores descubrieron su solución: charcas excavadas en la orilla, a salvo del agua rápida.\n\nLas hacen ellas.\n\nReconozco que esto no me lo esperaba de una rana.\n\nPara construirlas, apartan piedras de hasta dos kilos.",
+  "queries_imagenes": [
+    "Conraua goliath",
+    "goliath frog",
+    "goliath frog Cameroon",
+    "Conraua goliath zoo",
+    "largest frog",
+    "Sanaga River",
+    "Cameroon river rainforest",
+    "Conraua"
+  ],
+  "titulo": "La rana más grande del mundo mueve piedras de dos kilos",
+  "descripcion": "La rana goliat (Conraua goliath), de Camerún y Guinea Ecuatorial, es la mayor del mundo: supera los 3 kg. En 2019 se descubrió que excava charcas para sus huevos apartando piedras de hasta 2 kg.\n\n#ranagoliat #anfibios #africa #shorts",
+  "tags": [
+    "rana goliat",
+    "Conraua goliath",
+    "rana mas grande del mundo",
+    "anfibios",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "PESA MÁS DE 3 KILOS",
+  "prompt_miniatura": "a gigantic green-brown frog held by a person, as big as a small dog, next to a rocky African river"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_489_tiburon_zorro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este tiburón caza a latigazos. Su cola mide casi lo mismo que el resto del cuerpo.\n\nEs el tiburón zorro y adora las sardinas.\n\nEl problema es que las sardinas se juntan en bolas enormes. Cuesta morder solo una.\n\nAsí que acelera, frena en seco y lanza la cola por encima de la cabeza, como un látigo.\n\nMe parece la técnica de caza más elegante del océano.\n\nUn solo golpe deja aturdidas a varias sardinas a la vez.\n\nSi te ha gustado, sígueme para más cazadores raros.",
+  "queries_imagenes": [
+    "Alopias pelagicus",
+    "thresher shark",
+    "Alopias vulpinus",
+    "pelagic thresher shark Malapascua",
+    "thresher shark tail",
+    "Alopias superciliosus",
+    "sardine bait ball",
+    "thresher shark swimming"
+  ],
+  "titulo": "Este tiburón caza a latigazos con una cola enorme",
+  "descripcion": "El tiburón zorro (Alopias) usa su larguísima cola como un látigo para aturdir a varias sardinas de un solo golpe, como se filmó en Filipinas en 2013.\n\n#tiburonzorro #tiburones #oceano #shorts",
+  "tags": [
+    "tiburon zorro",
+    "Alopias",
+    "tiburones",
+    "caza en el oceano",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "CAZA A LATIGAZOS",
+  "prompt_miniatura": "a sleek shark with an extremely long whip-like tail swimming next to a silver ball of sardines in blue water"
+}

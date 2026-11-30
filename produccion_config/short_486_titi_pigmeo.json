@@ -1,0 +1,34 @@
+{
+  "id": "short_486_titi_pigmeo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "El mono más pequeño del mundo pesa poco más de cien gramos. Y come árboles.\n\nEs el tití pigmeo, de la Amazonía.\n\nSu comida favorita está bajo la corteza: la savia y la goma.\n\nAsí que hace agujeros con los dientes, espera a que brote y vuelve a lamerla una y otra vez.\n\nCada grupo cuida su árbol como una granja.\n\nSinceramente, me parece de lo más listo.\n\nY a sus gemelos los lleva a cuestas, sobre todo, el padre.",
+  "queries_imagenes": [
+    "Cebuella pygmaea",
+    "pygmy marmoset",
+    "pygmy marmoset tree",
+    "pygmy marmoset baby",
+    "Cebuella pygmaea feeding",
+    "pygmy marmoset hand",
+    "Cebuella niveiventris",
+    "Amazon rainforest Ecuador"
+  ],
+  "titulo": "El mono más pequeño del mundo vive de beber savia",
+  "descripcion": "El tití pigmeo (Cebuella pygmaea), de la Amazonía, es el mono más pequeño del mundo: pesa poco más de 100 gramos y se alimenta sobre todo de la savia y la goma que saca mordiendo la corteza.\n\n#titipigmeo #monos #amazonia #shorts",
+  "tags": [
+    "titi pigmeo",
+    "Cebuella pygmaea",
+    "mono mas pequeño del mundo",
+    "amazonia",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "CABE EN TU MANO",
+  "prompt_miniatura": "a tiny golden-brown monkey clinging to a tree trunk in the Amazon rainforest, big curious eyes"
+}

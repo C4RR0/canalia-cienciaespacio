@@ -518,3 +518,16 @@ short_477_lechuza_oido
 short_481_chotacabras_hiberna
 short_480_pez_tigre
 short_482_catedral_justo
+# 2026-11-30: tanda 483-494 (rutina automática), 5:1
+short_483_weta_gigante
+short_484_rana_goliat
+short_485_gato_patinegro
+short_486_titi_pigmeo
+short_487_salamandra_alpina
+short_488_las_medulas
+short_489_tiburon_zorro
+short_490_polilla_darwin
+short_491_hormigas_legionarias
+short_492_insecto_palo_lord_howe
+short_493_correcaminos
+short_494_ciudad_mexico_hunde

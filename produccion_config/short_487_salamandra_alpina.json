@@ -1,0 +1,34 @@
+{
+  "id": "short_487_salamandra_alpina",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Esta salamandra puede pasar hasta tres años embarazada. Mucho más que un elefante.\n\nEs la salamandra alpina, negra entera, y vive en los Alpes, a veces por encima de dos mil metros.\n\nSus parientes dejan las larvas en charcas. Pero allí arriba casi no hay agua quieta.\n\nAsí que no las suelta: se las queda dentro.\n\nY yo que pensaba que nueve meses era mucho.\n\nSolo tiene dos crías, y nacen ya como salamandras completas.\n\nSi te ha sorprendido, aquí hay animales todavía más raros.",
+  "queries_imagenes": [
+    "Salamandra atra",
+    "alpine salamander",
+    "Salamandra atra Alps",
+    "alpine salamander rain",
+    "Salamandra atra juvenile",
+    "black salamander mountain",
+    "Alps meadow rain",
+    "Salamandra atra Austria"
+  ],
+  "titulo": "Esta salamandra está embarazada hasta tres años",
+  "descripcion": "La salamandra alpina (Salamandra atra) tiene una de las gestaciones más largas de los vertebrados: hasta tres años. Da a luz a dos crías ya completamente formadas.\n\n#salamandraalpina #anfibios #alpes #shorts",
+  "tags": [
+    "salamandra alpina",
+    "Salamandra atra",
+    "gestacion mas larga",
+    "anfibios",
+    "alpes",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "3 AÑOS EMBARAZADA",
+  "prompt_miniatura": "a glossy jet-black salamander walking on wet mossy rocks in the Alps after rain"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_488_las_medulas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "Este paisaje de picos rojos no lo hizo la naturaleza. Lo hicieron los romanos, derribando montañas.\n\nEstá en Las Médulas, en León. Hace casi dos mil años, Roma quería el oro escondido en esos montes.\n\nPero estaba repartido en toneladas de tierra.\n\nAsí que excavaron galerías, trajeron agua por kilómetros de canales y la soltaron dentro de golpe.\n\nLa montaña reventaba.\n\nPara mí, es lo más bestia que se ha hecho en la península.\n\nPlinio el Viejo lo llamó ruina montium: la ruina de los montes.",
+  "queries_imagenes": [
+    "Las Médulas",
+    "Las Medulas Leon",
+    "Las Medulas Orellan",
+    "Las Medulas mirador",
+    "Las Medulas galeria",
+    "Las Medulas chestnut",
+    "Las Medulas aerial",
+    "Las Medulas Roman gold mine"
+  ],
+  "titulo": "El paisaje que los romanos crearon derrumbando montañas",
+  "descripcion": "Las Médulas (León) fueron la mayor mina de oro del Imperio romano: con la técnica de ruina montium inundaban galerías hasta derrumbar los montes. Hoy es Patrimonio de la Humanidad.\n\n#lasmedulas #imperioromano #leon #shorts",
+  "tags": [
+    "las medulas",
+    "ruina montium",
+    "mina de oro romana",
+    "imperio romano",
+    "lugares increibles",
+    "historia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "ESTO NO ES NATURAL",
+  "prompt_miniatura": "jagged orange-red earth pinnacles rising above green chestnut forests at sunset in northern Spain"
+}

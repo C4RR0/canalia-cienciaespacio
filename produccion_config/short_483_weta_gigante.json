@@ -1,0 +1,34 @@
+{
+  "id": "short_483_weta_gigante",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este insecto pesa setenta y un gramos. Más que un gorrión.\n\nEs la weta gigante de Nueva Zelanda. El récord se midió en dos mil once, mientras se comía una zanahoria.\n\nNo vuela. Nunca le hizo falta: en esas islas no había mamíferos terrestres que la cazaran.\n\nPero llegaron los humanos, y con ellos, las ratas.\n\nSinceramente, pocas cosas me parecen más indefensas que un insecto así.\n\nDurante décadas, toda la especie resistió en una sola isla.\n\nSi te gustan los bichos imposibles, quédate por aquí.",
+  "queries_imagenes": [
+    "Deinacrida heteracantha",
+    "giant weta",
+    "wetapunga",
+    "Deinacrida",
+    "giant weta hand",
+    "Little Barrier Island",
+    "Hauturu island",
+    "Deinacrida fallai"
+  ],
+  "titulo": "Este insecto pesa 71 gramos, más que un gorrión",
+  "descripcion": "La weta gigante o wētāpunga (Deinacrida heteracantha) de Nueva Zelanda es uno de los insectos más pesados del mundo: en 2011 se midió una hembra de 71 gramos.\n\n#weta #insectos #nuevazelanda #shorts",
+  "tags": [
+    "weta gigante",
+    "Deinacrida heteracantha",
+    "insecto mas pesado",
+    "nueva zelanda",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "MÁS PESADO QUE UN PÁJARO",
+  "prompt_miniatura": "a huge spiny brown giant weta insect sitting on a human hand, filling the whole palm"
+}

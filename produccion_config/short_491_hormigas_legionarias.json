@@ -1,0 +1,34 @@
+{
+  "id": "short_491_hormigas_legionarias",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Estas hormigas no construyen nidos. El nido son ellas.\n\nSon hormigas legionarias, de las selvas de América. Casi ciegas, marchan en columnas de cientos de miles.\n\nSi la columna encuentra un hueco, no lo rodea: varias se agarran unas a otras y forman un puente vivo.\n\nPor la noche hacen lo mismo, a lo grande: se enganchan por las patas y forman una bola gigante.\n\nDentro, a salvo, están la reina y las crías.\n\nSinceramente, me parece arquitectura de otro planeta.\n\nSi quieres más bichos así, sígueme.",
+  "queries_imagenes": [
+    "Eciton burchellii",
+    "army ant bivouac",
+    "Eciton burchellii bridge",
+    "army ants raid",
+    "Eciton hamatum",
+    "army ant soldier",
+    "Eciton burchellii soldier",
+    "Eciton"
+  ],
+  "titulo": "Estas hormigas construyen puentes y casas con sus cuerpos",
+  "descripcion": "Las hormigas legionarias (Eciton burchellii) no tienen nido fijo: forman puentes vivos con sus cuerpos en las columnas de caza y, por la noche, un vivac de cientos de miles de hormigas que protege a la reina.\n\n#hormigaslegionarias #hormigas #selva #shorts",
+  "tags": [
+    "hormigas legionarias",
+    "Eciton burchellii",
+    "puentes vivos",
+    "hormigas",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL NIDO SON ELLAS",
+  "prompt_miniatura": "a living bridge made of hundreds of linked army ants spanning a gap between two leaves in the rainforest"
+}

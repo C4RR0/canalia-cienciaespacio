@@ -1,0 +1,34 @@
+{
+  "id": "short_485_gato_patinegro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este gato pesa unos dos kilos y caza con más éxito que un león.\n\nEs el gato de patas negras, el felino más pequeño de África.\n\nParece un gatito doméstico. Pero de cada diez ataques, acierta en unos seis. Un león, muchos menos.\n\nY no para: en una sola noche puede cazar más de diez ratones y pájaros.\n\nPara mí, es el depredador más infravalorado del planeta.\n\nDe día duerme escondido en termiteros abandonados.\n\nSi te gustan los animales que engañan, sígueme.",
+  "queries_imagenes": [
+    "Felis nigripes",
+    "black-footed cat",
+    "black-footed cat Wuppertal",
+    "Felis nigripes kitten",
+    "black-footed cat portrait",
+    "Kalahari",
+    "Karoo landscape",
+    "Felis nigripes zoo"
+  ],
+  "titulo": "Este gato pesa dos kilos y caza mejor que un león",
+  "descripcion": "El gato de patas negras (Felis nigripes), el felino más pequeño de África, tiene éxito en alrededor del 60 % de sus ataques y puede cazar más de diez presas en una noche.\n\n#gatopatasnegras #felinos #africa #shorts",
+  "tags": [
+    "gato de patas negras",
+    "Felis nigripes",
+    "felino mas pequeño de africa",
+    "felinos",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL CAZADOR PERFECTO",
+  "prompt_miniatura": "a tiny spotted wild cat with black paws crouching in dry savanna grass at dusk, intense eyes"
+}
