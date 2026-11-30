@@ -1,7 +1,6 @@
 short_484_rana_goliat
 short_485_gato_patinegro
 short_489_tiburon_zorro
-short_490_polilla_darwin
 short_491_hormigas_legionarias
 short_492_insecto_palo_lord_howe
 short_493_correcaminos
