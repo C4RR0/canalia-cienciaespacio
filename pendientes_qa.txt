@@ -1,4 +1,3 @@
-short_483_weta_gigante
 short_484_rana_goliat
 short_485_gato_patinegro
 short_486_titi_pigmeo
