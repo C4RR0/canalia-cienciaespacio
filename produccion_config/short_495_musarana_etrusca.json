@@ -1,0 +1,34 @@
+{
+  "id": "short_495_musarana_etrusca",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este mamífero pesa menos que una moneda de un céntimo. Unos dos gramos.\n\nEs la musaraña etrusca, y vive en España, entre muros de piedra y olivares.\n\nSu enemigo es el frío. Un cuerpo tan diminuto pierde calor a toda velocidad.\n\nPor eso caza casi sin parar: grillos, saltamontes y cucarachas casi de su tamaño.\n\nY sinceramente, me parece una vida agotadora.\n\nPara no apagarse, su corazón puede latir mil quinientas veces por minuto. Veinticinco latidos cada segundo.\n\nSi te gustan los récords diminutos, aquí hay más.",
+  "queries_imagenes": [
+    "Suncus etruscus",
+    "Etruscan shrew",
+    "Suncus etruscus hand",
+    "Etruscan shrew eating",
+    "Suncus etruscus Spain",
+    "pygmy white-toothed shrew",
+    "Suncus etruscus portrait",
+    "dry stone wall olive grove"
+  ],
+  "titulo": "Este mamífero pesa menos que una moneda de un céntimo",
+  "descripcion": "La musaraña etrusca (Suncus etruscus), que vive en España, pesa unos 2 gramos y es el mamífero más ligero del mundo. Su corazón puede latir unas 1.500 veces por minuto.\n\n#musarana #animalesdeespana #records #shorts",
+  "tags": [
+    "musaraña etrusca",
+    "mamifero mas pequeño",
+    "animales de españa",
+    "records animales",
+    "animales raros",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS LIGERO QUE UNA MONEDA",
+  "prompt_miniatura": "a tiny Etruscan shrew next to a small copper coin on a stone wall, macro photo"
+}

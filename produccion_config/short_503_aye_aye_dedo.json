@@ -1,0 +1,34 @@
+{
+  "id": "short_503_aye_aye_dedo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este animal busca comida dando golpecitos a los troncos con un dedo, como quien llama a una puerta.\n\nEs el aye-aye, un lémur de Madagascar.\n\nGolpea la madera y escucha. Donde suena a hueco, hay una larva escondida.\n\nRoe un agujero y la saca con ese dedo, fino como una ramita.\n\nEn algunos pueblos lo creen de mala suerte.\n\nEs el bicho más injustamente odiado que conozco.\n\nY con ese mismo dedo se hurga la nariz hasta la garganta. Si te ha hecho gracia, aquí hay más.",
+  "queries_imagenes": [
+    "Daubentonia madagascariensis",
+    "aye-aye",
+    "aye-aye finger",
+    "aye-aye hand",
+    "Daubentonia madagascariensis zoo",
+    "aye-aye night",
+    "aye-aye tree",
+    "aye-aye face"
+  ],
+  "titulo": "Este animal busca comida dando golpecitos con un dedo",
+  "descripcion": "El aye-aye (Daubentonia madagascariensis), un lémur de Madagascar, encuentra larvas golpeando la madera con su dedo largo y fino, y con ese mismo dedo se hurga la nariz.\n\n#ayeaye #madagascar #animalesraros #shorts",
+  "tags": [
+    "aye-aye",
+    "daubentonia madagascariensis",
+    "lemures",
+    "animales de madagascar",
+    "animales raros",
+    "shorts"
+  ],
+  "hook_miniatura": "LLAMA A LA PUERTA",
+  "prompt_miniatura": "a wide-eyed aye-aye at night tapping a tree branch with its long thin middle finger"
+}

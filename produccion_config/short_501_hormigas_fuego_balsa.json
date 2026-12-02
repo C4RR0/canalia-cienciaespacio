@@ -1,0 +1,34 @@
+{
+  "id": "short_501_hormigas_fuego_balsa",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Cuando su hormiguero se inunda, estas hormigas se agarran unas a otras y forman una balsa viva que flota durante días.\n\nSon hormigas de fuego, de Sudamérica.\n\nViven bajo tierra, en zonas encharcables. Una riada debería ahogarlas a todas.\n\nPero se enganchan con patas y mandíbulas, y entre sus cuerpos queda atrapado aire. Así no se hunden.\n\nEsto sí es trabajo en equipo.\n\nLas crías viajan en la balsa, y la reina va dentro, protegida por todas. Si te gustan los bichos que no se rinden, sígueme.",
+  "queries_imagenes": [
+    "Solenopsis invicta",
+    "fire ant raft",
+    "Solenopsis invicta raft",
+    "red imported fire ant",
+    "fire ants floating",
+    "fire ant mound",
+    "Solenopsis invicta worker",
+    "fire ant colony flood"
+  ],
+  "titulo": "Estas hormigas forman una balsa viva cuando se inundan",
+  "descripcion": "Las hormigas de fuego (Solenopsis invicta) sobreviven a las inundaciones uniéndose en balsas vivas que flotan gracias al aire atrapado entre sus cuerpos.\n\n#hormigas #hormigadefuego #insectos #shorts",
+  "tags": [
+    "hormiga de fuego",
+    "solenopsis invicta",
+    "balsa de hormigas",
+    "insectos",
+    "animales increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "NO SE HUNDEN",
+  "prompt_miniatura": "a floating raft made of thousands of red ants on brown flood water"
+}

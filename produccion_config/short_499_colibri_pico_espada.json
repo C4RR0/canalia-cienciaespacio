@@ -1,0 +1,34 @@
+{
+  "id": "short_499_colibri_pico_espada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro tiene un pico más largo que su cuerpo. Es el único del mundo.\n\nEs el colibrí pico espada, de los Andes.\n\nCon él llega al néctar de flores larguísimas que casi ningún otro pájaro alcanza.\n\nPero tiene un precio. No puede peinarse las plumas con el pico, así que se rasca con las patas.\n\nMe recuerda a alguien paseando con esquís por casa.\n\nY cuando se posa, apunta el pico hacia arriba para no irse de morros. Si te gustan los pájaros raros, aquí hay más.",
+  "queries_imagenes": [
+    "Ensifera ensifera",
+    "sword-billed hummingbird",
+    "Ensifera ensifera feeding",
+    "sword-billed hummingbird perched",
+    "Ensifera ensifera Ecuador",
+    "sword-billed hummingbird flight",
+    "Passiflora mixta",
+    "Ensifera ensifera Colombia"
+  ],
+  "titulo": "Este pájaro tiene un pico más largo que su propio cuerpo",
+  "descripcion": "El colibrí pico espada (Ensifera ensifera), de los Andes, es el único pájaro con el pico más largo que el cuerpo.\n\n#colibri #colibripicoespada #aves #shorts",
+  "tags": [
+    "colibri pico espada",
+    "ensifera ensifera",
+    "colibries",
+    "aves de los andes",
+    "animales raros",
+    "shorts"
+  ],
+  "hook_miniatura": "TODO ES PICO",
+  "prompt_miniatura": "a hummingbird with an absurdly long sword-like bill hovering at a long tubular flower"
+}

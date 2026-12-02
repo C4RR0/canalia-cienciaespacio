@@ -1,0 +1,34 @@
+{
+  "id": "short_497_panda_cria",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este oso nace pesando unas novecientas veces menos que su madre. Unos cien gramos, rosa, ciego y casi sin pelo.\n\nEs el panda gigante.\n\nMuchas veces nacen gemelos, y en libertad la madre suele criar a uno solo.\n\nEn los centros de cría de China encontraron un truco.\n\nCada pocos días, los cuidadores intercambian a las crías sin que ella lo note.\n\nMe parece la trampa más tierna que existe.\n\nAsí cría a los dos creyendo que solo tiene uno. Si te ha sorprendido, aquí hay más.",
+  "queries_imagenes": [
+    "Ailuropoda melanoleuca",
+    "giant panda cub",
+    "newborn giant panda",
+    "giant panda mother cub",
+    "Chengdu Research Base of Giant Panda Breeding",
+    "giant panda twins",
+    "giant panda eating bamboo",
+    "baby panda"
+  ],
+  "titulo": "Este oso nace pesando 900 veces menos que su madre",
+  "descripcion": "El panda gigante (Ailuropoda melanoleuca) nace pesando unos 100 gramos, unas 900 veces menos que su madre. En los centros de cría de China intercambian a los gemelos para que la madre críe a los dos.\n\n#panda #pandagigante #animales #shorts",
+  "tags": [
+    "panda gigante",
+    "cria de panda",
+    "gemelos panda",
+    "animales de china",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CABE EN UNA MANO",
+  "prompt_miniatura": "a tiny pink newborn panda cub in a caretaker's gloved hand, a huge adult panda blurred behind"
+}

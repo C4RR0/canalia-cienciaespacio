@@ -1,0 +1,35 @@
+{
+  "id": "short_496_piton_reticulada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "La serpiente más larga jamás medida llegó a siete metros y sesenta y siete centímetros. Casi dos coches en fila.\n\nEra una pitón reticulada, y se llamaba Medusa.\n\nMedirla no era fácil: casi ciento sesenta kilos que no se estaban quietos.\n\nEn libertad, ninguna especie de serpiente se hace tan larga como la suya.\n\nLo confieso: yo no me habría ofrecido a sujetarla.\n\nEn dos mil once, Guinness confirmó la cifra.\n\nY lo mejor es dónde vivía: en una atracción de terror de Kansas City.",
+  "queries_imagenes": [
+    "Malayopython reticulatus",
+    "reticulated python",
+    "Python reticulatus",
+    "reticulated python zoo",
+    "reticulated python head",
+    "Malayopython reticulatus skin pattern",
+    "reticulated python handling",
+    "Python reticulatus coiled"
+  ],
+  "titulo": "La serpiente más larga jamás medida mide 7,67 metros",
+  "descripcion": "Medusa, una pitón reticulada (Malayopython reticulatus) de Kansas City, midió 7,67 metros en 2011 y es la serpiente más larga jamás medida según Guinness.\n\n#pitonreticulada #serpientes #records #shorts",
+  "tags": [
+    "piton reticulada",
+    "serpiente mas larga",
+    "medusa serpiente",
+    "record guinness",
+    "serpientes",
+    "animales raros",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS LARGA QUE DOS COCHES",
+  "prompt_miniatura": "an enormous reticulated python stretched out next to two parked cars for scale"
+}

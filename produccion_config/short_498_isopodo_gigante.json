@@ -1,0 +1,34 @@
+{
+  "id": "short_498_isopodo_gigante",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este bicho pasó más de cinco años en ayunas. Y lo hizo delante de miles de visitantes, en un acuario de Japón.\n\nEs un isópodo gigante, pariente de las cochinillas de la humedad. Pero mide más de treinta centímetros y vive en el fondo del mar.\n\nA principios de dos mil nueve dejó de aceptar la comida. Toda.\n\nLos cuidadores no lo entendían: seguía vivo y activo.\n\nYo habría jurado que era una broma.\n\nMurió en dos mil catorce. Y todavía nadie sabe por qué dejó de comer.",
+  "queries_imagenes": [
+    "Bathynomus giganteus",
+    "giant isopod",
+    "Bathynomus aquarium",
+    "giant isopod Toba Aquarium",
+    "Bathynomus doederleinii",
+    "giant isopod underside",
+    "Bathynomus",
+    "giant deep sea isopod"
+  ],
+  "titulo": "Este bicho del mar pasó más de cinco años sin comer",
+  "descripcion": "Un isópodo gigante (Bathynomus giganteus) del Acuario de Toba, en Japón, pasó más de cinco años sin comer, de 2009 a 2014.\n\n#isopodogigante #fondodelmar #animalesraros #shorts",
+  "tags": [
+    "isopodo gigante",
+    "bathynomus giganteus",
+    "acuario de toba",
+    "animales del fondo del mar",
+    "animales raros",
+    "shorts"
+  ],
+  "hook_miniatura": "5 AÑOS SIN COMER",
+  "prompt_miniatura": "a giant deep sea isopod resting on the sand of an aquarium tank under blue light"
+}

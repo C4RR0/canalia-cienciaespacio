@@ -1,0 +1,34 @@
+{
+  "id": "short_500_pez_sapo_cantor",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Un zumbido grave no dejaba dormir a un barrio entero de California. Y el culpable era un pez.\n\nPasaba en las casas flotantes de Sausalito, en los años ochenta. Cada verano, de noche, los cascos vibraban.\n\nLos vecinos sospechaban de pruebas militares secretas.\n\nYo, sinceramente, habría pensado en fantasmas.\n\nPero era el pez sapo cantor. El macho hace vibrar su vejiga natatoria durante horas para atraer a las hembras.\n\nY el pueblo, en vez de enfadarse, acabó dedicándole un festival.",
+  "queries_imagenes": [
+    "Porichthys notatus",
+    "plainfin midshipman",
+    "plainfin midshipman fish",
+    "Sausalito houseboats",
+    "Porichthys",
+    "Sausalito houseboat",
+    "midshipman fish eggs",
+    "Richardson Bay Sausalito"
+  ],
+  "titulo": "El zumbido que no dejaba dormir a un barrio era un pez",
+  "descripcion": "En los años 80, un zumbido nocturno desveló a los vecinos de las casas flotantes de Sausalito (California). Eran machos de pez sapo cantor (Porichthys notatus) llamando a las hembras.\n\n#pezsapo #misterios #peces #shorts",
+  "tags": [
+    "pez sapo cantor",
+    "porichthys notatus",
+    "sausalito",
+    "zumbido misterioso",
+    "peces raros",
+    "shorts"
+  ],
+  "hook_miniatura": "EL RUIDO DE CADA NOCHE",
+  "prompt_miniatura": "houseboats at night on a calm bay with sound waves rising from the dark water"
+}

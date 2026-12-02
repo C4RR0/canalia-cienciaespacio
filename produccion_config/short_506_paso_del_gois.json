@@ -1,0 +1,35 @@
+{
+  "id": "short_506_paso_del_gois",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "En Francia hay una carretera que desaparece bajo el mar dos veces al día. Y se sigue usando.\n\nEs el Paso del Gois: cuatro kilómetros entre la isla de Noirmoutier y el continente.\n\nCon la marea alta, el agua puede cubrirla varios metros.\n\nHay postes con plataformas: si el mar te pilla, subes y esperas.\n\nMe parece una locura jugársela así.\n\nEl día más raro fue en mil novecientos noventa y nueve: pasó el Tour de Francia, y una caída en el asfalto mojado partió el pelotón.",
+  "queries_imagenes": [
+    "Passage du Gois",
+    "Passage du Gois high tide",
+    "Passage du Gois low tide",
+    "Gois Noirmoutier",
+    "Passage du Gois refuge",
+    "Passage du Gois aerial",
+    "Passage du Gois cars",
+    "Noirmoutier"
+  ],
+  "titulo": "La carretera que desaparece bajo el mar dos veces al día",
+  "descripcion": "El Paso del Gois, en Francia, es una carretera de algo más de 4 km entre Noirmoutier y el continente que el mar cubre dos veces al día. En 1999 pasó por ella el Tour de Francia.\n\n#pasodelgois #francia #lugaresincreibles #shorts",
+  "tags": [
+    "paso del gois",
+    "passage du gois",
+    "noirmoutier",
+    "carretera inundada",
+    "lugares increibles",
+    "historia",
+    "shorts"
+  ],
+  "hook_miniatura": "SOLO A VECES EXISTE",
+  "prompt_miniatura": "a long narrow road disappearing into the sea at rising tide, a car and tall refuge poles along it"
+}

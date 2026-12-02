@@ -1,0 +1,35 @@
+{
+  "id": "short_505_aogashima_volcan",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "Unas ciento setenta personas viven hoy en una isla que es un volcán activo.\n\nEs Aogashima, al sur de Tokio.\n\nEn mil setecientos ochenta y cinco entró en erupción. Murieron más de cien vecinos y el resto huyó en barca.\n\nTardaron unos cincuenta años en volver. Pero volvieron.\n\nYo no sé si tendría ese valor.\n\nHoy solo se llega en un barco que a menudo no sale, o en helicóptero.\n\nY cocinan con el vapor que sale del volcán. Si te gustan los lugares imposibles, aquí tienes más.",
+  "queries_imagenes": [
+    "Aogashima",
+    "Aogashima island aerial",
+    "Aogashima caldera",
+    "Aogashima Maruyama",
+    "Aogashima village",
+    "Aogashima port",
+    "Aogashima volcano",
+    "Izu Islands Aogashima"
+  ],
+  "titulo": "La isla que es un volcán activo y donde aún vive gente",
+  "descripcion": "Aogashima, en las islas Izu de Japón, es un volcán activo donde viven unas 170 personas. Tras la erupción de 1785 sus vecinos tardaron unos 50 años en volver.\n\n#aogashima #japon #lugaresincreibles #shorts",
+  "tags": [
+    "aogashima",
+    "isla volcan",
+    "japon",
+    "lugares increibles",
+    "volcanes",
+    "historia",
+    "shorts"
+  ],
+  "hook_miniatura": "VIVEN DENTRO",
+  "prompt_miniatura": "a green volcanic island with a smaller cone inside its crater, rising from a deep blue ocean, aerial view"
+}

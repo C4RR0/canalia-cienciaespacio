@@ -1,0 +1,34 @@
+{
+  "id": "short_502_macacos_hilo_dental",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Estos monos se limpian los dientes con hilo dental. Y el hilo es pelo humano.\n\nSon macacos cangrejeros de Lopburi, una ciudad de Tailandia tomada por monos.\n\nLas hembras se suben a los turistas, les quitan algún pelo y se lo pasan entre los dientes.\n\nPero unos científicos japoneses vieron algo más raro.\n\nCuando una cría las está mirando, las madres lo hacen más despacio, con pausas y repitiendo cada gesto.\n\nA mí me parece lo más humano que he visto en un animal.\n\nEstán dando clase.",
+  "queries_imagenes": [
+    "Macaca fascicularis",
+    "Lopburi monkeys",
+    "long-tailed macaque",
+    "Phra Prang Sam Yot monkeys",
+    "Macaca fascicularis mother infant",
+    "Lopburi macaque",
+    "crab-eating macaque Thailand",
+    "long-tailed macaque teeth"
+  ],
+  "titulo": "Estos monos usan pelo humano como hilo dental",
+  "descripcion": "Los macacos cangrejeros (Macaca fascicularis) de Lopburi, en Tailandia, usan pelo humano como hilo dental, y las madres lo hacen más despacio cuando las miran sus crías.\n\n#monos #macacos #tailandia #shorts",
+  "tags": [
+    "macaco cangrejero",
+    "lopburi",
+    "macacos tailandia",
+    "monos inteligentes",
+    "animales increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "SE LO QUITAN A TURISTAS",
+  "prompt_miniatura": "a long-tailed macaque sitting on a temple wall holding a strand of hair between its teeth"
+}

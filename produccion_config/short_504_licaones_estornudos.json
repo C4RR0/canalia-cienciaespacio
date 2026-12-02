@@ -1,0 +1,34 @@
+{
+  "id": "short_504_licaones_estornudos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Estos perros salvajes deciden si salen de caza con una votación. Y votan estornudando.\n\nSon licaones, y unos científicos los estudiaron en Botsuana.\n\nAntes, la manada se reúne, salta y se saluda. Pero no siempre acaban saliendo.\n\nGrabaron esas reuniones y encontraron la clave: cuantos más estornudos, más probable es que salgan.\n\nA mí me parece la democracia más simpática del mundo.\n\nAunque no todos los votos valen igual.\n\nSi lo propone un líder, bastan unos tres estornudos. Si es un subordinado, hacen falta unos diez.",
+  "queries_imagenes": [
+    "Lycaon pictus",
+    "African wild dog",
+    "African wild dog pack",
+    "Lycaon pictus Botswana",
+    "African wild dogs greeting",
+    "painted wolf",
+    "Lycaon pictus pack Okavango",
+    "African wild dog running"
+  ],
+  "titulo": "Estos perros salvajes votan estornudando antes de cazar",
+  "descripcion": "Los licaones o perros salvajes africanos (Lycaon pictus) de Botsuana deciden si salen de caza estornudando: con un líder bastan unos 3 estornudos; con un subordinado, unos 10.\n\n#licaon #perrosalvaje #africa #shorts",
+  "tags": [
+    "licaon",
+    "perro salvaje africano",
+    "lycaon pictus",
+    "animales de africa",
+    "comportamiento animal",
+    "shorts"
+  ],
+  "hook_miniatura": "VOTAN ASÍ",
+  "prompt_miniatura": "a pack of African wild dogs gathered close together, one dog mid-sneeze, golden savanna light"
+}

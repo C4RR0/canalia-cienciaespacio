@@ -531,3 +531,16 @@ short_491_hormigas_legionarias
 short_492_insecto_palo_lord_howe
 short_493_correcaminos
 short_494_ciudad_mexico_hunde
+# 2026-12-02: tanda 495-506 (rutina automática), 5:1
+short_496_piton_reticulada
+short_495_musarana_etrusca
+short_500_pez_sapo_cantor
+short_497_panda_cria
+short_502_macacos_hilo_dental
+short_505_aogashima_volcan
+short_498_isopodo_gigante
+short_501_hormigas_fuego_balsa
+short_499_colibri_pico_espada
+short_503_aye_aye_dedo
+short_504_licaones_estornudos
+short_506_paso_del_gois
