@@ -1,6 +1,5 @@
 short_489_tiburon_zorro
 short_495_musarana_etrusca
-short_499_colibri_pico_espada
 short_500_pez_sapo_cantor
 short_501_hormigas_fuego_balsa
 short_502_macacos_hilo_dental
