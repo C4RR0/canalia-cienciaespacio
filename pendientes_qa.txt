@@ -4,7 +4,6 @@ short_503_aye_aye_dedo
 short_504_licaones_estornudos
 short_507_killi_turquesa
 short_509_hormiga_reina_longeva
-short_510_almeja_gigante
 short_511_celacanto
 short_512_rinoceronte_norte
 short_513_ratas_cosquillas
