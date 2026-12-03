@@ -2,7 +2,6 @@ short_489_tiburon_zorro
 short_495_musarana_etrusca
 short_503_aye_aye_dedo
 short_507_killi_turquesa
-short_514_leona_marina_ritmo
 short_515_carpa_alcohol
 short_516_gusano_seda
 short_517_pilar_katskhi
