@@ -2,7 +2,6 @@ short_489_tiburon_zorro
 short_495_musarana_etrusca
 short_503_aye_aye_dedo
 short_504_licaones_estornudos
-short_505_aogashima_volcan
 short_506_paso_del_gois
 short_507_killi_turquesa
 short_508_vanesa_atlantico
