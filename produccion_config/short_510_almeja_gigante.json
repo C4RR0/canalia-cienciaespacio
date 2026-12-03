@@ -1,0 +1,35 @@
+{
+  "id": "short_510_almeja_gigante",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "La almeja más grande del mundo puede pesar más de doscientos kilos y medir más de un metro.\n\nEs la almeja gigante del Pacífico, y durante años se contó que atrapaba el pie de los buceadores.\n\nEs falso: se cierra tan despacio que da tiempo de sobra a apartarse.\n\nA mí la verdad me parece mucho mejor: casi no necesita cazar.\n\nEn su manto viven millones de algas diminutas. Abre la concha al sol, y las algas le fabrican azúcar.\n\nEs una almeja con su propio huerto dentro.",
+  "queries_imagenes": [
+    "Tridacna gigas",
+    "giant clam",
+    "Tridacna gigas reef",
+    "giant clam diver",
+    "Tridacna gigas mantle",
+    "giant clam Great Barrier Reef",
+    "Tridacna",
+    "giant clam underwater"
+  ],
+  "titulo": "La almeja más grande del mundo puede superar los 200 kilos",
+  "descripcion": "La almeja gigante (Tridacna gigas) es el bivalvo más grande del mundo: puede superar los 200 kg. Vive gracias a las algas que cultiva en su manto, no atrapando buceadores.\n\n#almejagigante #oceano #animalesmarinos #shorts",
+  "tags": [
+    "almeja gigante",
+    "Tridacna gigas",
+    "animales marinos",
+    "arrecifes",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "EL MITO ERA FALSO",
+  "prompt_miniatura": "a huge giant clam with a glowing blue and green mantle on a coral reef next to a small diver for scale",
+  "experimento": "control"
+}

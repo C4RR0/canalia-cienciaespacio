@@ -1,0 +1,35 @@
+{
+  "id": "short_518_yamaguchi_bombas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "Este hombre sobrevivió a las dos bombas atómicas. A la de Hiroshima y, tres días después, a la de Nagasaki.\n\nSe llamaba Tsutomu Yamaguchi y era ingeniero naval. En agosto de 1945 estaba en Hiroshima por trabajo cuando cayó la primera.\n\nHerido, volvió a su casa, en Nagasaki.\n\nEl nueve de agosto le contaba a su jefe que una sola bomba había destruido una ciudad entera.\n\nJusto entonces llegó el segundo destello.\n\nMe cuesta imaginar peor suerte. O mejor.\n\nVivió hasta los noventa y tres años.",
+  "queries_imagenes": [
+    "Tsutomu Yamaguchi",
+    "Hiroshima Peace Memorial",
+    "Atomic bombing of Nagasaki",
+    "Hiroshima 1945",
+    "Nagasaki 1945",
+    "Mitsubishi Nagasaki Shipyard",
+    "Nagasaki Atomic Bomb Museum",
+    "Hiroshima Genbaku Dome"
+  ],
+  "titulo": "Este hombre sobrevivió a las dos bombas atómicas",
+  "descripcion": "Tsutomu Yamaguchi estaba en Hiroshima el 6 de agosto de 1945 y en Nagasaki el 9 de agosto. Japón lo reconoció oficialmente como superviviente de las dos bombas atómicas y vivió hasta los 93 años.\n\n#yamaguchi #historia #segundaguerramundial #shorts",
+  "tags": [
+    "Tsutomu Yamaguchi",
+    "Hiroshima",
+    "Nagasaki",
+    "bomba atomica",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SOBREVIVIÓ DOS VECES",
+  "prompt_miniatura": "an old Japanese engineer in a 1940s suit standing in front of a ruined city skyline at dusk",
+  "experimento": "control"
+}

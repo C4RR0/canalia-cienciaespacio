@@ -1,0 +1,35 @@
+{
+  "id": "short_511_celacanto",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez se daba por extinguido desde los dinosaurios. Solo se conocía por fósiles de hace más de sesenta y seis millones de años.\n\nPero en 1938, una conservadora de museo sudafricana vio uno entre la pesca de un barco.\n\nEra un celacanto: azul, enorme y con aletas que parecen patas.\n\nPara mí, es como ver un dinosaurio paseando por el puerto.\n\nY guardaba otra sorpresa: puede vivir unos cien años, y su gestación dura unos cinco.\n\nSi te encantan los fósiles vivientes, quédate: tengo más.",
+  "queries_imagenes": [
+    "Latimeria chalumnae",
+    "coelacanth",
+    "coelacanth Comoros",
+    "Latimeria chalumnae specimen",
+    "coelacanth underwater",
+    "Latimeria menadoensis",
+    "Marjorie Courtenay-Latimer",
+    "coelacanth fossil"
+  ],
+  "titulo": "Este pez se creía extinto desde los dinosaurios hasta 1938",
+  "descripcion": "El celacanto (Latimeria chalumnae) se creía extinguido hace 66 millones de años hasta que Marjorie Courtenay-Latimer lo identificó en 1938. Puede vivir unos 100 años y su gestación dura unos 5.\n\n#celacanto #fosilviviente #peces #shorts",
+  "tags": [
+    "celacanto",
+    "Latimeria chalumnae",
+    "fosil viviente",
+    "peces raros",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "VOLVIÓ DEL PASADO",
+  "prompt_miniatura": "a large steel-blue prehistoric fish with white spots and limb-like fins swimming near a dark volcanic reef",
+  "experimento": "cierre_suscripcion"
+}

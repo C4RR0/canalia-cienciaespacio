@@ -1,0 +1,35 @@
+{
+  "id": "short_512_rinoceronte_norte",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Solo quedan dos ejemplares de este animal. Y las dos son hembras.\n\nEs el rinoceronte blanco del norte. Viven en Kenia, vigiladas día y noche por guardas armados.\n\nEl último macho, Sudán, murió en 2018.\n\nPero se había congelado esperma de los últimos machos, y ya se fabrican embriones con óvulos de una de ellas.\n\nMe parece una de las carreras contra el tiempo más bonitas de la ciencia.\n\nEl problema: ninguna puede llevar un embarazo. El bebé tendrá una madre de alquiler de otra subespecie.",
+  "queries_imagenes": [
+    "northern white rhinoceros",
+    "Najin Fatu rhinoceros",
+    "Sudan northern white rhino",
+    "Ceratotherium simum cottoni",
+    "Ol Pejeta rhino",
+    "northern white rhino Ol Pejeta",
+    "white rhinoceros",
+    "rhinoceros ranger Kenya"
+  ],
+  "titulo": "Este animal solo tiene dos ejemplares vivos y son hembras",
+  "descripcion": "Solo quedan dos rinocerontes blancos del norte, Najin y Fatu, ambas hembras, en Ol Pejeta (Kenia). El último macho, Sudán, murió en 2018 y los científicos intentan salvar la especie con embriones y una madre de alquiler.\n\n#rinoceronte #especiesenpeligro #kenia #shorts",
+  "tags": [
+    "rinoceronte blanco del norte",
+    "rinoceronte",
+    "Najin y Fatu",
+    "especies en peligro",
+    "kenia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SOLO QUEDAN DOS",
+  "prompt_miniatura": "two rhinoceroses grazing on the savanna at dawn watched over by a ranger",
+  "experimento": "control"
+}

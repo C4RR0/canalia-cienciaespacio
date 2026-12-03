@@ -1,0 +1,35 @@
+{
+  "id": "short_514_leona_marina_ritmo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Una leona marina aprendió a mover la cabeza al ritmo de canciones que nunca había oído.\n\nSe llama Ronan y vive en un centro de investigación de California.\n\nHasta entonces se creía que solo seguían un ritmo los animales que imitan sonidos, como los loros. Los leones marinos no imitan sonidos.\n\nPrimero la entrenaron con ritmos sencillos. Luego le pusieron Boogie Wonderland, y siguió el compás.\n\nYo, en las bodas, no lo consigo.\n\nAños después la midieron a fondo: su precisión era comparable a la de una persona.",
+  "queries_imagenes": [
+    "Zalophus californianus",
+    "California sea lion",
+    "California sea lion female",
+    "sea lion head",
+    "California sea lion Santa Cruz",
+    "sea lion training",
+    "Zalophus californianus portrait",
+    "sea lions resting"
+  ],
+  "titulo": "Esta leona marina sigue el ritmo de canciones nuevas",
+  "descripcion": "Ronan, una leona marina de California (Zalophus californianus) de la Universidad de California en Santa Cruz, aprendió a seguir el ritmo de canciones nuevas con una precisión comparable a la humana.\n\n#leonmarino #animales #musica #shorts",
+  "tags": [
+    "leon marino",
+    "Zalophus californianus",
+    "Ronan",
+    "ritmo animal",
+    "inteligencia animal",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "TIENE MÁS RITMO QUE TÚ",
+  "prompt_miniatura": "a sea lion bobbing its head to music next to a speaker at the edge of a pool",
+  "experimento": "control"
+}

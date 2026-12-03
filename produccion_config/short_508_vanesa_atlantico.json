@@ -1,0 +1,35 @@
+{
+  "id": "short_508_vanesa_atlantico",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Una mariposa más pequeña que tu mano cruzó el océano Atlántico. Al menos cuatro mil doscientos kilómetros sin un solo sitio donde posarse.\n\nEn 2013, un científico español encontró vanesas de los cardos en una playa de la Guayana Francesa.\n\nEl problema: esa mariposa no vive en Sudamérica.\n\nSu equipo analizó su ADN y el polen que llevaban encima.\n\nSinceramente, yo me canso cruzando un aparcamiento.\n\nEl polen era de plantas de África occidental. Habían cruzado de un continente a otro, empujadas por los vientos del Sáhara.",
+  "queries_imagenes": [
+    "Vanessa cardui",
+    "painted lady butterfly",
+    "Vanessa cardui on flower",
+    "Vanessa cardui wings open",
+    "painted lady butterfly migration",
+    "Vanessa cardui underside",
+    "French Guiana beach",
+    "Atlantic Ocean from above"
+  ],
+  "titulo": "Esta mariposa cruzó el océano Atlántico sin poder posarse",
+  "descripcion": "En 2013 se encontraron vanesas de los cardos (Vanessa cardui) en una playa de la Guayana Francesa. El polen que llevaban demostró que habían cruzado el Atlántico desde África: al menos 4.200 km sin posarse.\n\n#mariposas #vanesadeloscardos #migracion #shorts",
+  "tags": [
+    "vanesa de los cardos",
+    "Vanessa cardui",
+    "mariposas",
+    "migracion",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CRUZÓ UN OCÉANO",
+  "prompt_miniatura": "a small orange and black butterfly flying alone over the open Atlantic ocean at sunrise",
+  "experimento": "control"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_509_hormiga_reina_longeva",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Una hormiga negra de jardín, como las de cualquier acera, vivió casi veintinueve años.\n\nEra una reina de laboratorio. Sus obreras rara vez pasan de unos pocos años.\n\nDesde que funda el hormiguero, solo pone huevos. Miles cada año.\n\nY ahora viene lo que me parece casi ciencia ficción.\n\nLa reina solo se aparea un día en toda su vida, el del vuelo nupcial. Guarda ese esperma en su cuerpo y lo usa durante décadas.\n\nSi te pica la curiosidad, sígueme: el mundo diminuto da para mucho.",
+  "queries_imagenes": [
+    "Lasius niger",
+    "Lasius niger queen",
+    "black garden ant",
+    "Lasius niger workers",
+    "Lasius niger nuptial flight",
+    "Lasius niger colony",
+    "Lasius niger eggs",
+    "ant queen wings Lasius"
+  ],
+  "titulo": "Esta hormiga reina vivió casi 29 años, más que un perro",
+  "descripcion": "Una reina de hormiga negra de jardín (Lasius niger) vivió casi 29 años en un laboratorio, el récord conocido en hormigas. Se aparea un solo día y guarda el esperma durante toda su vida.\n\n#hormigas #insectos #animalesincreibles #shorts",
+  "tags": [
+    "hormiga negra",
+    "Lasius niger",
+    "hormiga reina",
+    "insectos",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "29 AÑOS SIN PARAR",
+  "prompt_miniatura": "a large black ant queen surrounded by small worker ants and white eggs inside an underground nest",
+  "experimento": "cierre_suscripcion"
+}

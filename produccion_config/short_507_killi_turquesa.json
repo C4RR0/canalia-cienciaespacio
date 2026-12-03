@@ -1,0 +1,34 @@
+{
+  "id": "short_507_killi_turquesa",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez puede reproducirse con solo catorce días de vida. Ningún vertebrado conocido madura tan rápido.\n\nEs el killi turquesa, de charcas africanas que solo duran unos meses.\n\nCuando llega la sequía, la charca desaparece y todos los adultos mueren.\n\nPor eso crece, se empareja y pone huevos a toda prisa.\n\nY yo que creía que mi vida iba deprisa.\n\nEl truco son los huevos: aguantan en el barro seco más de un año, esperando la lluvia.\n\nSi te gustan los animales al límite, aquí hay muchos más.",
+  "queries_imagenes": [
+    "Nothobranchius furzeri",
+    "turquoise killifish",
+    "Nothobranchius furzeri male",
+    "Nothobranchius furzeri female",
+    "Nothobranchius",
+    "killifish Nothobranchius aquarium",
+    "Nothobranchius rachovii",
+    "ephemeral pool Mozambique"
+  ],
+  "titulo": "Este pez ya puede tener crías con solo dos semanas de vida",
+  "descripcion": "El killi turquesa (Nothobranchius furzeri) vive en charcas temporales de África y alcanza la madurez sexual en unos 14 días, el récord entre los vertebrados. Sus huevos sobreviven en el barro seco hasta la siguiente lluvia.\n\n#killiturquesa #peces #animalesincreibles #shorts",
+  "tags": [
+    "killi turquesa",
+    "Nothobranchius furzeri",
+    "peces raros",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "VIVE A TODA PRISA",
+  "prompt_miniatura": "a bright turquoise and red killifish swimming in a shallow muddy African pond under a hot sun",
+  "experimento": "cierre_suscripcion"
+}

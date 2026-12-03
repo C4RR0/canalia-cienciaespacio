@@ -1,0 +1,35 @@
+{
+  "id": "short_513_ratas_cosquillas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Si le haces cosquillas a una rata, se ríe. Pero tú no puedes oírla.\n\nEn los años noventa, el neurocientífico Jaak Panksepp lo descubrió con un detector de ultrasonidos.\n\nAl rascarles la barriga, soltaban chillidos agudísimos, inaudibles para nosotros. Y perseguían su mano para que siguiera.\n\nConfieso que desde que lo sé las miro con otros ojos.\n\nLo más revelador llegó después: si estaban asustadas, dejaban de reírse aunque les hicieras cosquillas.\n\nSi esto te ha sacado una sonrisa, aquí hay muchos más animales sorprendentes.",
+  "queries_imagenes": [
+    "Rattus norvegicus",
+    "pet rat",
+    "fancy rat",
+    "brown rat",
+    "rat held in hand",
+    "laboratory rat",
+    "pet rats playing",
+    "Rattus norvegicus domestica"
+  ],
+  "titulo": "Este animal se ríe cuando le haces cosquillas",
+  "descripcion": "Las ratas (Rattus norvegicus) emiten ultrasonidos parecidos a la risa cuando les hacen cosquillas, como descubrió Jaak Panksepp. Si están asustadas, dejan de hacerlo.\n\n#ratas #animales #ciencia #shorts",
+  "tags": [
+    "ratas",
+    "Rattus norvegicus",
+    "Jaak Panksepp",
+    "risa animal",
+    "comportamiento animal",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE RÍE Y NO LO OYES",
+  "prompt_miniatura": "a happy pet rat lying on its back in a human hand being tickled, soft warm light",
+  "experimento": "cierre_suscripcion"
+}

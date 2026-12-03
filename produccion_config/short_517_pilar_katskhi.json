@@ -1,0 +1,35 @@
+{
+  "id": "short_517_pilar_katskhi",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En Georgia hay una columna de roca de cuarenta metros, casi vertical, con una iglesia en la cima.\n\nDurante siglos nadie pudo subir. Los vecinos la veneraban desde abajo.\n\nEn 1944, unos escaladores lo lograron y encontraron las ruinas de una capilla de hace más de mil años.\n\nYo no subiría ni pagándome, y lo digo en serio.\n\nPero en 1993 un hombre subió para quedarse: un monje que vivió allí arriba más de veinte años.\n\nSi te gustan los lugares imposibles, sígueme: hay muchos más.",
+  "queries_imagenes": [
+    "Katskhi pillar",
+    "Katskhi Pillar church",
+    "Katskhi column Georgia",
+    "Katskhi pillar ladder",
+    "Katskhi",
+    "Imereti landscape",
+    "Katskhi pillar monastery",
+    "Chiatura Georgia"
+  ],
+  "titulo": "El pilar de roca de 40 metros con una iglesia en la cima",
+  "descripcion": "El pilar de Katskhi, en Georgia, es una columna de roca de unos 40 metros con una iglesia medieval en la cima. Se escaló en 1944 y desde 1993 un monje vivió arriba más de veinte años.\n\n#katskhi #georgia #lugaresincreibles #shorts",
+  "tags": [
+    "pilar de Katskhi",
+    "Katskhi",
+    "Georgia",
+    "lugares increibles",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "VIVIÓ AHÍ ARRIBA",
+  "prompt_miniatura": "a tall narrow limestone pillar rising from a green forest with a tiny church on its flat top and a long iron ladder",
+  "experimento": "cierre_suscripcion"
+}

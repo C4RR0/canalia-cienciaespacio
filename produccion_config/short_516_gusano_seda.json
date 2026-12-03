@@ -1,0 +1,35 @@
+{
+  "id": "short_516_gusano_seda",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este insecto ya no podría sobrevivir sin nosotros. Llevamos unos cinco mil años criándolo.\n\nEs el gusano de seda. Su oruga fabrica un capullo con un único hilo que puede medir hasta novecientos metros.\n\nPara tener más seda, los criadores eligieron durante siglos a los más productivos y tranquilos.\n\nFuncionó demasiado bien, y eso a mí me deja un poco mal cuerpo.\n\nHoy no existe en estado salvaje. Y la polilla adulta tiene alas, pero no puede volar. Ni siquiera come: no tiene boca funcional.",
+  "queries_imagenes": [
+    "Bombyx mori",
+    "silkworm",
+    "silkworm cocoon",
+    "Bombyx mori moth",
+    "silkworm eating mulberry",
+    "silk cocoons",
+    "Bombyx mori larva",
+    "silk reeling"
+  ],
+  "titulo": "Este insecto ya no puede sobrevivir sin los humanos",
+  "descripcion": "El gusano de seda (Bombyx mori) lleva unos 5.000 años domesticado: su capullo es un solo hilo de hasta 900 metros, ya no existe en estado salvaje y el adulto no puede volar ni comer.\n\n#gusanodeseda #insectos #seda #shorts",
+  "tags": [
+    "gusano de seda",
+    "Bombyx mori",
+    "seda",
+    "insectos",
+    "domesticacion",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO PUEDE VIVIR SOLO",
+  "prompt_miniatura": "a white silk moth sitting on a pile of white silk cocoons on mulberry leaves",
+  "experimento": "control"
+}
