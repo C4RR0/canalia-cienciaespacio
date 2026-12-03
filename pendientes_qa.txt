@@ -1,6 +1,5 @@
 short_489_tiburon_zorro
 short_495_musarana_etrusca
-short_502_macacos_hilo_dental
 short_503_aye_aye_dedo
 short_504_licaones_estornudos
 short_505_aogashima_volcan
