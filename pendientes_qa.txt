@@ -1,7 +1,6 @@
 short_489_tiburon_zorro
 short_495_musarana_etrusca
 short_503_aye_aye_dedo
-short_504_licaones_estornudos
 short_507_killi_turquesa
 short_509_hormiga_reina_longeva
 short_513_ratas_cosquillas
