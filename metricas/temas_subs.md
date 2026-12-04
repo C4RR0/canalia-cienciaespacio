@@ -1,31 +1,31 @@
-# Suscriptores ganados por tema (foto del 2026-12-03)
+# Suscriptores ganados por tema (foto del 2026-12-04)
 
 Ordenado por suscriptores por cada 1.000 vistas: arriba los temas que mejor convierten.
 
-## Últimos 7 días (2026-11-26 → 2026-12-03)
+## Últimos 7 días (2026-11-27 → 2026-12-04)
 
 | tema | vídeos | vistas | subs | subs por 1.000 vistas |
 |---|---|---|---|---|
-| lugares | 38 | 612 | 1 | 1.63 |
-| otros | 43 | 12.855 | 17 | 1.32 |
-| historia | 9 | 1.375 | 1 | 0.73 |
-| habilidades | 12 | 2.972 | 2 | 0.67 |
-| animales | 85 | 14.338 | 9 | 0.63 |
-| parasitos | 9 | 137 | 0 | 0.00 |
+| lugares | 37 | 493 | 1 | 2.03 |
+| otros | 43 | 17.931 | 25 | 1.39 |
+| historia | 9 | 1.378 | 1 | 0.73 |
+| animales | 86 | 17.972 | 12 | 0.67 |
+| habilidades | 12 | 2.999 | 2 | 0.67 |
+| parasitos | 9 | 130 | 0 | 0.00 |
 | cuerpo_ciencia | 2 | 3 | 0 | 0.00 |
 | espacio | 2 | 0 | 0 | - |
-| **total** | 200 | 32.292 | 30 | 0.93 |
+| **total** | 200 | 40.906 | 41 | 1.00 |
 
 ## Acumulado desde el 1/9
 
 | tema | vídeos | vistas | subs | subs por 1.000 vistas |
 |---|---|---|---|---|
-| parasitos | 9 | 21.606 | 54 | 2.50 |
-| habilidades | 12 | 20.295 | 39 | 1.92 |
+| parasitos | 9 | 21.623 | 54 | 2.50 |
+| habilidades | 12 | 20.323 | 39 | 1.92 |
 | cuerpo_ciencia | 2 | 2.905 | 5 | 1.72 |
 | espacio | 2 | 2.562 | 4 | 1.56 |
-| animales | 85 | 179.937 | 229 | 1.27 |
-| otros | 43 | 88.320 | 107 | 1.21 |
-| historia | 9 | 15.237 | 18 | 1.18 |
-| lugares | 38 | 90.766 | 92 | 1.01 |
-| **total** | 200 | 421.628 | 548 | 1.30 |
+| animales | 86 | 184.255 | 234 | 1.27 |
+| otros | 43 | 92.253 | 111 | 1.20 |
+| historia | 9 | 15.240 | 18 | 1.18 |
+| lugares | 37 | 89.575 | 89 | 0.99 |
+| **total** | 200 | 428.736 | 554 | 1.29 |
