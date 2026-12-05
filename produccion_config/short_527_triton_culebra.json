@@ -1,0 +1,35 @@
+{
+  "id": "short_527_triton_culebra",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este tritón lleva en la piel veneno suficiente para acabar con una persona. Y una serpiente se lo traga entero.\n\nEn mil novecientos setenta y nueve, en Oregón, un hombre se tragó uno por una apuesta y murió horas después.\n\nPero las culebras de la zona se han vuelto casi inmunes. Como mucho, se quedan paralizadas un rato.\n\nY esto me parece genial.\n\nDespués, la culebra guarda parte del veneno en su hígado. Ahora la tóxica es ella.\n\nSi te gustan estas guerras entre especies, sígueme.",
+  "queries_imagenes": [
+    "Taricha granulosa",
+    "rough-skinned newt",
+    "Thamnophis sirtalis",
+    "common garter snake",
+    "Taricha granulosa defensive posture",
+    "garter snake Oregon",
+    "Thamnophis sirtalis fitchi",
+    "rough-skinned newt Oregon"
+  ],
+  "titulo": "Esta serpiente se traga un tritón letal y sale ganando",
+  "descripcion": "El tritón de piel rugosa (Taricha granulosa) tiene tetrodotoxina suficiente para matar a una persona. La culebra de jardín (Thamnophis sirtalis) ha evolucionado resistencia, y tras comérselo guarda parte de la toxina en el hígado.\n\n#triton #serpientes #evolucion #shorts",
+  "tags": [
+    "triton de piel rugosa",
+    "taricha granulosa",
+    "culebra de jardin",
+    "thamnophis sirtalis",
+    "evolucion",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE VUELVE TÓXICA",
+  "prompt_miniatura": "an orange-bellied newt facing a striped garter snake on a mossy forest floor in Oregon",
+  "experimento": "cierre_suscripcion"
+}

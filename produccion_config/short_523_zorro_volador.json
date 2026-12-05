@@ -1,0 +1,35 @@
+{
+  "id": "short_523_zorro_volador",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este murciélago mide hasta metro y medio con las alas abiertas.\n\nEs el zorro volador grande, del sudeste asiático, y puede superar el kilo.\n\nDuerme en colonias de miles colgado de los árboles, y de noche busca fruta, néctar y flores.\n\nAun así, su nombre científico es vampyrus. Vampiro.\n\nMe parece el nombre más injusto de la naturaleza.\n\nPorque no prueba la sangre. Los vampiros de verdad viven en América y pesan menos de cincuenta gramos.\n\nSi quieres más animales con fama injusta, sígueme.",
+  "queries_imagenes": [
+    "Pteropus vampyrus",
+    "large flying fox",
+    "Pteropus vampyrus wingspan",
+    "large flying fox colony",
+    "flying fox roost tree",
+    "Pteropus vampyrus feeding fruit",
+    "flying fox Malaysia",
+    "Pteropus flying"
+  ],
+  "titulo": "Este murciélago mide metro y medio con las alas abiertas",
+  "descripcion": "El zorro volador grande (Pteropus vampyrus), del sudeste asiático, alcanza hasta 1,5 metros de envergadura y más de un kilo. Pese a su nombre científico, se alimenta de fruta, néctar y flores.\n\n#zorrovolador #murcielagos #animales #shorts",
+  "tags": [
+    "zorro volador grande",
+    "pteropus vampyrus",
+    "murcielagos",
+    "murcielago gigante",
+    "animales de asia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE LLAMA VAMPIRO",
+  "prompt_miniatura": "a huge fruit bat with wings fully spread hanging from a tree branch at dusk",
+  "experimento": "cierre_suscripcion"
+}

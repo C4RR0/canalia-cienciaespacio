@@ -1,0 +1,35 @@
+{
+  "id": "short_529_esfinge_colibri",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Si alguna vez has visto un colibrí en un jardín de España, siento decírtelo: era una polilla.\n\nEn Europa no hay colibríes salvajes. Era la esfinge colibrí.\n\nVuela de día, se queda quieta en el aire frente a las flores y bebe néctar con una trompa larguísima.\n\nYo también habría picado, y sin vergüenza.\n\nMuchas llegan cada primavera desde el sur, cruzando el Mediterráneo.\n\nY tienen memoria: vuelven a las mismas flores a la misma hora cada día.\n\nSi te engañó, sígueme: hay más impostores.",
+  "queries_imagenes": [
+    "Macroglossum stellatarum",
+    "hummingbird hawk-moth",
+    "Macroglossum stellatarum feeding",
+    "hummingbird hawk-moth flight",
+    "Macroglossum stellatarum proboscis",
+    "hummingbird hawk-moth lavender",
+    "Macroglossum stellatarum caterpillar",
+    "Macroglossum stellatarum hovering"
+  ],
+  "titulo": "Esta polilla parece un colibrí y vuela por toda España",
+  "descripcion": "La esfinge colibrí (Macroglossum stellatarum) vuela de día y se mantiene inmóvil en el aire mientras liba néctar, por lo que muchos la confunden con un colibrí, que no existe en libertad en Europa.\n\n#esfingecolibri #polillas #insectos #shorts",
+  "tags": [
+    "esfinge colibri",
+    "macroglossum stellatarum",
+    "polilla colibri",
+    "insectos de españa",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO ES UN COLIBRÍ",
+  "prompt_miniatura": "a moth hovering in mid-air in front of a purple lavender flower with its long proboscis extended",
+  "experimento": "cierre_suscripcion"
+}

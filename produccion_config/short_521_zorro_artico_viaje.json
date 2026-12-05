@@ -1,0 +1,35 @@
+{
+  "id": "short_521_zorro_artico_viaje",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Un zorro de menos de un año cruzó tres mil quinientos kilómetros de hielo en setenta y seis días.\n\nEra una hembra de zorro ártico. En marzo de dos mil dieciocho salió de Svalbard, en Noruega, con un collar GPS.\n\nCaminó sobre el mar helado, bordeó Groenlandia y siguió hacia el oeste.\n\nYo me canso solo de pensarlo.\n\nUn día hizo ciento cincuenta y cinco kilómetros, el récord medido en su especie.\n\nY llegó a Canadá: había cambiado de continente andando.\n\nSi te gustan los viajes imposibles, sígueme.",
+  "queries_imagenes": [
+    "Vulpes lagopus",
+    "Arctic fox",
+    "Arctic fox Svalbard",
+    "Arctic fox sea ice",
+    "Arctic fox winter coat",
+    "Ellesmere Island",
+    "Svalbard sea ice",
+    "Arctic fox walking snow"
+  ],
+  "titulo": "Este zorro cruzó 3.500 kilómetros de hielo en 76 días",
+  "descripcion": "En 2018, una joven hembra de zorro ártico (Vulpes lagopus) con collar GPS viajó 3.506 km desde Svalbard (Noruega) hasta la isla de Ellesmere (Canadá) en 76 días. Un día recorrió 155 km, el récord medido en su especie.\n\n#zorroartico #artico #animales #shorts",
+  "tags": [
+    "zorro artico",
+    "vulpes lagopus",
+    "svalbard",
+    "animales del artico",
+    "record animal",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CRUZÓ EL ÁRTICO A PIE",
+  "prompt_miniatura": "a small white arctic fox walking alone across vast cracked sea ice under a pale arctic sky",
+  "experimento": "cierre_suscripcion"
+}

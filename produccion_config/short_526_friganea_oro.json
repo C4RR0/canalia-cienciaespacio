@@ -1,0 +1,35 @@
+{
+  "id": "short_526_friganea_oro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este bicho se construyó una casa de oro y perlas.\n\nEs la larva de la frigánea, que vive bajo el agua.\n\nSe fabrica un tubo con arena y piedrecitas del fondo, unidas con seda que sale de su boca.\n\nEn los años ochenta, un artista francés le quitó su funda y le dejó solo oro y piedras preciosas.\n\nLo que pasó después me parece genial.\n\nLa larva usó lo que tenía. Y aquellas fundas de oro y turquesas acabaron expuestas como obras de arte.",
+  "queries_imagenes": [
+    "Trichoptera larva case",
+    "caddisfly larva",
+    "caddisfly case",
+    "Limnephilidae larva",
+    "caddisfly larva stones case",
+    "Trichoptera",
+    "caddisfly adult",
+    "caddisfly larva underwater"
+  ],
+  "titulo": "Este bicho se construyó una casa de oro y perlas",
+  "descripcion": "Las larvas de frigánea (Trichoptera) se fabrican fundas con arena y piedrecitas unidas con seda. El artista Hubert Duprat les dio oro y piedras preciosas, y construyeron fundas que se exponen como obras de arte.\n\n#friganea #insectos #arte #shorts",
+  "tags": [
+    "friganea",
+    "trichoptera",
+    "larva de friganea",
+    "hubert duprat",
+    "insectos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SU CASA ES DE ORO",
+  "prompt_miniatura": "an aquatic insect larva inside a tube-shaped case made of gold flakes and pearls on a riverbed",
+  "experimento": "control"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_522_tarsero_ojos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este primate tiene cada ojo tan grande como su cerebro entero.\n\nEs el tarsero de Filipinas, y cabe en la palma de una mano.\n\nNo puede mover esos ojos, así que gira la cabeza casi ciento ochenta grados, como un búho.\n\nLos científicos veían que a veces abría la boca como si gritara, pero no se oía nada.\n\nSinceramente, me parece lo más bonito que he contado aquí.\n\nEn dos mil doce lo descubrieron: sí grita, en ultrasonidos de unos setenta mil hercios. Tú no puedes oírlo.",
+  "queries_imagenes": [
+    "Carlito syrichta",
+    "Philippine tarsier",
+    "Philippine tarsier Bohol",
+    "Tarsius",
+    "tarsier eyes",
+    "Philippine tarsier branch",
+    "Tarsier Sanctuary Bohol",
+    "Tarsius tarsier"
+  ],
+  "titulo": "Este primate tiene cada ojo tan grande como su cerebro",
+  "descripcion": "El tarsero de Filipinas (Carlito syrichta) tiene cada ojo tan grande como su cerebro. En 2012 se descubrió que se comunica en ultrasonidos de unos 70.000 hercios, imposibles de oír para nosotros.\n\n#tarsero #filipinas #primates #shorts",
+  "tags": [
+    "tarsero",
+    "tarsero de filipinas",
+    "carlito syrichta",
+    "primates",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "GRITA Y NO LO OYES",
+  "prompt_miniatura": "a tiny tarsier clinging to a branch at night, staring with huge round golden eyes",
+  "experimento": "control"
+}

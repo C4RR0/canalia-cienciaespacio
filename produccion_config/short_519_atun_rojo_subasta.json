@@ -1,0 +1,35 @@
+{
+  "id": "short_519_atun_rojo_subasta",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez se vendió por más de tres millones de dólares. Un solo atún.\n\nFue en enero de dos mil diecinueve, en la primera subasta del mercado de Tokio.\n\nUn atún rojo de doscientos setenta y ocho kilos.\n\nEl dueño de una cadena de sushi pagó trescientos treinta y tres millones de yenes.\n\nYo no me atrevería ni a cortarlo.\n\nSe pagó por prestigio, no por sabor: más de once mil dólares el kilo.\n\nSi te ha sorprendido, quédate: hay cosas más raras.",
+  "queries_imagenes": [
+    "Thunnus orientalis",
+    "Pacific bluefin tuna",
+    "Tsukiji tuna auction",
+    "Toyosu Market tuna auction",
+    "bluefin tuna sashimi",
+    "Thunnus thynnus",
+    "frozen tuna auction Tokyo",
+    "Toyosu Market"
+  ],
+  "titulo": "Este pez se vendió por más de tres millones de dólares",
+  "descripcion": "En enero de 2019, un atún rojo del Pacífico de 278 kilos se vendió por 333,6 millones de yenes en la primera subasta del año del mercado de Toyosu, en Tokio: el pescado más caro jamás subastado.\n\n#atunrojo #tokio #recordmundial #shorts",
+  "tags": [
+    "atun rojo",
+    "atun rojo del pacifico",
+    "subasta de atun",
+    "mercado de toyosu",
+    "record mundial",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "3 MILLONES POR UN PEZ",
+  "prompt_miniatura": "a giant bluefin tuna lying on the floor of a Tokyo fish auction hall with buyers in rubber boots and price tags",
+  "experimento": "cierre_suscripcion"
+}

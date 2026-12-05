@@ -1,0 +1,35 @@
+{
+  "id": "short_525_larva_luminosa",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En una cueva de Nueva Zelanda, el techo parece un cielo estrellado. Pero cada estrella es una larva.\n\nEs la larva de una mosquita, y su cuerpo brilla con luz azulada.\n\nDe ella cuelgan decenas de hilos de seda con gotitas pegajosas.\n\nLos insectos van hacia la luz, se quedan pegados, y la larva recoge el hilo como una caña de pescar.\n\nMe parece la trampa más bonita del planeta.\n\nY cuanta más hambre tiene, más fuerte brilla.\n\nQuédate: hay más trampas así.",
+  "queries_imagenes": [
+    "Arachnocampa luminosa",
+    "Waitomo Glowworm Caves",
+    "glowworm threads",
+    "New Zealand glowworm",
+    "Arachnocampa luminosa larva",
+    "glowworm cave ceiling",
+    "Waitomo caves",
+    "Arachnocampa snares"
+  ],
+  "titulo": "Estas larvas iluminan una cueva entera para cazar",
+  "descripcion": "En las cuevas de Waitomo (Nueva Zelanda), las larvas de Arachnocampa luminosa brillan y cuelgan hilos pegajosos para atrapar insectos. Cuanto más hambrientas están, más brillan.\n\n#waitomo #nuevazelanda #insectos #shorts",
+  "tags": [
+    "larva luminosa",
+    "arachnocampa luminosa",
+    "cuevas de waitomo",
+    "nueva zelanda",
+    "insectos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ESTAS ESTRELLAS CAZAN",
+  "prompt_miniatura": "the ceiling of a dark cave covered in thousands of tiny blue glowing lights reflected in an underground river",
+  "experimento": "cierre_suscripcion"
+}

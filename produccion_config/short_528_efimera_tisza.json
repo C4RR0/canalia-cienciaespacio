@@ -1,0 +1,35 @@
+{
+  "id": "short_528_efimera_tisza",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este insecto pasa tres años escondido en el barro de un río. Y luego vive solo unas horas.\n\nEs la efímera gigante, la más grande de Europa: con la cola, doce centímetros.\n\nCada junio, en el río Tisza, en Hungría, millones salen del agua.\n\nYa no pueden comer. Solo tienen esas horas para encontrar pareja.\n\nLas hembras vuelan río arriba antes de soltar los huevos, para compensar la corriente.\n\nYo no sé si es triste o precioso.\n\nLos húngaros lo llaman la floración del Tisza.",
+  "queries_imagenes": [
+    "Palingenia longicauda",
+    "Tisza mayfly",
+    "Tisza blooming",
+    "Palingenia longicauda swarm",
+    "mayfly swarm river",
+    "Tisza river Hungary",
+    "Ephemeroptera",
+    "giant mayfly"
+  ],
+  "titulo": "Este insecto pasa tres años bajo el río y vive unas horas",
+  "descripcion": "La efímera gigante del Tisza (Palingenia longicauda) vive unos tres años como larva en el lecho del río y, de adulta, apenas unas horas. Su emergencia masiva en junio se llama la floración del Tisza.\n\n#efimera #hungria #insectos #shorts",
+  "tags": [
+    "efimera del tisza",
+    "palingenia longicauda",
+    "floracion del tisza",
+    "rio tisza",
+    "insectos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SOLO VIVE UNAS HORAS",
+  "prompt_miniatura": "a cloud of large mayflies with long tails dancing over a calm river at sunset",
+  "experimento": "control"
+}

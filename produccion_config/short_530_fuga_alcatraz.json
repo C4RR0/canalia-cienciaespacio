@@ -1,0 +1,35 @@
+{
+  "id": "short_530_fuga_alcatraz",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En mil novecientos sesenta y dos, tres presos se escaparon de Alcatraz con cucharas afiladas. Y nadie volvió a verlos.\n\nDurante meses agrandaron de noche los respiraderos de sus celdas.\n\nEn sus camas dejaron cabezas falsas de jabón y papel, con pelo de la barbería, para engañar a los guardias.\n\nCon más de cincuenta impermeables se fabricaron una balsa.\n\nReconozco que les tengo cierta admiración.\n\nPero había un cuarto preso en el plan. Esa noche no logró abrir la rejilla de su celda, y se quedó dentro.",
+  "queries_imagenes": [
+    "Alcatraz Island",
+    "Alcatraz Federal Penitentiary",
+    "Alcatraz cell house",
+    "Alcatraz escape 1962",
+    "Frank Morris Alcatraz",
+    "Alcatraz cell",
+    "Alcatraz dummy head",
+    "San Francisco Bay Alcatraz"
+  ],
+  "titulo": "Tres presos escaparon con cucharas y nunca los encontraron",
+  "descripcion": "En junio de 1962, Frank Morris y los hermanos John y Clarence Anglin escaparon de la prisión de Alcatraz tras meses agrandando los respiraderos de sus celdas. Nunca se los encontró. Un cuarto preso, Allen West, no logró salir.\n\n#alcatraz #historia #fuga #shorts",
+  "tags": [
+    "fuga de alcatraz",
+    "alcatraz",
+    "frank morris",
+    "hermanos anglin",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE VOLVIÓ A VERLOS",
+  "prompt_miniatura": "a dark prison cell at night with a fake sleeping head on the pillow and a widened vent hole under the sink",
+  "experimento": "control"
+}

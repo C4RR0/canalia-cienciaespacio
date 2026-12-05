@@ -1,0 +1,35 @@
+{
+  "id": "short_520_vibora_gabon",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta serpiente tiene los colmillos más largos de todas: hasta cinco centímetros.\n\nEs la víbora del Gabón, de las selvas de África, y puede pasar de un metro y medio.\n\nPero casi nunca la verás: sus manchas marrones y beis desaparecen entre las hojas secas.\n\nPuede pasar horas inmóvil, esperando a que algo pase por delante.\n\nY aquí viene lo que me parece más inquietante.\n\nEs la serpiente que más veneno produce por mordedura. Y aun así es tan tranquila que casi nunca muerde a nadie.",
+  "queries_imagenes": [
+    "Bitis gabonica",
+    "Gaboon viper",
+    "Gaboon viper head",
+    "Gaboon viper camouflage leaves",
+    "Bitis gabonica fangs",
+    "Bitis gabonica rhinoceros",
+    "Bitis rhinoceros",
+    "Gaboon viper zoo"
+  ],
+  "titulo": "Esta serpiente tiene los colmillos más largos del mundo",
+  "descripcion": "La víbora del Gabón (Bitis gabonica) tiene los colmillos más largos de cualquier serpiente, de hasta 5 centímetros, y la mayor producción de veneno por mordedura. Aun así, es muy tranquila y rara vez muerde.\n\n#viboradelgabon #serpientes #africa #shorts",
+  "tags": [
+    "vibora del gabon",
+    "bitis gabonica",
+    "serpientes venenosas",
+    "animales de africa",
+    "record mundial",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "COLMILLOS DE 5 CM",
+  "prompt_miniatura": "a gaboon viper perfectly camouflaged among dry brown leaves on a rainforest floor, close-up of its head",
+  "experimento": "control"
+}
