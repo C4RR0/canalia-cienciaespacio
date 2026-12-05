@@ -1,5 +1,4 @@
 short_495_musarana_etrusca
-short_525_larva_luminosa
 short_526_friganea_oro
 short_527_triton_culebra
 short_528_efimera_tisza
