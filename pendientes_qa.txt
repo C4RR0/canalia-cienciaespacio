@@ -1,5 +1,4 @@
 short_495_musarana_etrusca
-short_522_tarsero_ojos
 short_523_zorro_volador
 short_524_cine_catacumbas
 short_525_larva_luminosa
