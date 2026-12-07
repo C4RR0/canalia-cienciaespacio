@@ -1,0 +1,34 @@
+{
+  "id": "short_537_cornamenta_ciervo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "La cornamenta de este ciervo crece hasta dos centímetros al día: el hueso que más rápido crece en los mamíferos.\n\nEs el ciervo común, y cada final de invierno se le cae entera. En pocos meses le sale otra, a veces más grande.\n\nPara mí es casi magia: fabricar kilos de hueso en una primavera.\n\nEn 2019 se vio cómo lo logra: usa genes parecidos a los de un cáncer de hueso, pero con frenos.\n\nSi te gusta la ciencia rara, aquí tienes una nueva cada día.",
+  "queries_imagenes": [
+    "Cervus elaphus antlers",
+    "red deer velvet antlers",
+    "red deer stag",
+    "red deer shed antler",
+    "Cervus elaphus velvet",
+    "red deer rut",
+    "Cervus elaphus stag Spain",
+    "Cervus elaphus"
+  ],
+  "titulo": "La cornamenta de este ciervo crece 2 centímetros al día",
+  "descripcion": "La cornamenta del ciervo común (Cervus elaphus) puede crecer hasta 2 cm al día, el tejido óseo de crecimiento más rápido de los mamíferos. Cae y vuelve a crecer cada año.\n\n#ciervo #naturaleza #animalesincreibles #shorts",
+  "tags": [
+    "ciervo comun",
+    "cornamenta",
+    "cervus elaphus",
+    "fauna iberica",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "2 CM AL DÍA",
+  "prompt_miniatura": "a red deer stag with large antlers covered in soft velvet standing in a misty forest clearing"
+}

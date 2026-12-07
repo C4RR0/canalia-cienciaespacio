@@ -570,3 +570,16 @@ short_527_triton_culebra
 short_528_efimera_tisza
 short_529_esfinge_colibri
 short_530_fuga_alcatraz
+# 2026-12-07: tanda 531-542 (rutina automática), 5:1
+short_531_anguila_electrica
+short_532_collalba_gris
+short_533_pinguino_barbijo
+short_534_quelea
+short_535_rugido_leon
+short_536_ganvie_lago
+short_537_cornamenta_ciervo
+short_538_comadreja
+short_539_saiga
+short_540_lemming_disney
+short_541_sapo_partero
+short_542_chaplin_tumba

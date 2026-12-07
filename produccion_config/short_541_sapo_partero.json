@@ -1,0 +1,34 @@
+{
+  "id": "short_541_sapo_partero",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El macho de este sapo lleva los huevos enrollados en las patas traseras durante semanas.\n\nEs el sapo partero, y vive en España. Puede llevar las puestas de hasta tres hembras.\n\nCuando van a abrirse, baja al agua a soltar a los renacuajos.\n\nPero a mí lo que me fascina es su escándalo.\n\nEn los años veinte, un biólogo austriaco presentó uno con callos negros en las patas delanteras como prueba de su teoría.\n\nEn 1926 lo examinaron: era tinta china inyectada. Sígueme, que hay más historias así.",
+  "queries_imagenes": [
+    "Alytes obstetricans",
+    "midwife toad eggs",
+    "Alytes obstetricans male eggs",
+    "common midwife toad",
+    "Alytes obstetricans tadpole",
+    "Alytes obstetricans Spain",
+    "Alytes cisternasii",
+    "Paul Kammerer"
+  ],
+  "titulo": "Este sapo macho lleva los huevos atados a las patas",
+  "descripcion": "El macho del sapo partero común (Alytes obstetricans) carga las puestas enrolladas en las patas hasta que eclosionan. En 1926 se descubrió que el famoso ejemplar del biólogo Paul Kammerer tenía tinta china inyectada.\n\n#sapopartero #faunaiberica #ciencia #shorts",
+  "tags": [
+    "sapo partero",
+    "alytes obstetricans",
+    "anfibios de españa",
+    "paul kammerer",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "PAPÁ CARGA LOS HUEVOS",
+  "prompt_miniatura": "a small toad with strings of yellow eggs wrapped around its hind legs on damp moss at night"
+}

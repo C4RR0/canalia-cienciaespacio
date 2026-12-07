@@ -1,0 +1,34 @@
+{
+  "id": "short_534_quelea",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "El pájaro salvaje más abundante del planeta no es el gorrión: es este, y hay unos mil quinientos millones.\n\nEs el quelea de pico rojo, de África, y vive en bandadas de millones.\n\nCome semillas de hierbas, y cuando se acaban, baja a los campos de cereal. Le llaman la langosta con plumas.\n\nLlevan décadas intentando frenarlo, sin éxito. A mí me parece una escena de Hitchcock.\n\nY cuando come, la bandada avanza rodando: los de atrás vuelan por encima de los de delante, como una ola.",
+  "queries_imagenes": [
+    "Quelea quelea",
+    "red-billed quelea flock",
+    "red-billed quelea male",
+    "Quelea quelea nest",
+    "red-billed quelea colony",
+    "Quelea quelea breeding",
+    "Quelea quelea female",
+    "red-billed quelea drinking"
+  ],
+  "titulo": "El pájaro salvaje más abundante del mundo: 1.500 millones",
+  "descripcion": "El quelea de pico rojo (Quelea quelea) es el ave salvaje más abundante del mundo, con unos 1.500 millones de adultos. En África lo llaman la langosta con plumas por los daños en los cultivos.\n\n#quelea #aves #africa #shorts",
+  "tags": [
+    "quelea",
+    "quelea de pico rojo",
+    "aves de africa",
+    "plagas",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "1.500 MILLONES",
+  "prompt_miniatura": "an enormous swirling flock of small brown birds over an African grassland, sky darkened"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_532_collalba_gris",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pájaro pesa unos veinticinco gramos y vuela catorce mil quinientos kilómetros para pasar el invierno.\n\nEs la collalba gris. Las que crían en Alaska cruzan Asia y el desierto de Arabia hasta el este de África.\n\nSe supo en 2012, con geolocalizadores diminutos, como mochilas.\n\nTardan unos tres meses. Y yo me quejo de seis horas de coche.\n\n¿Por qué no se quedan en América, mucho más cerca?\n\nPorque sus antepasados llegaron a Alaska desde Asia. Y ellas siguen volando a la misma África que ellos.",
+  "queries_imagenes": [
+    "Oenanthe oenanthe",
+    "Northern wheatear male",
+    "Northern wheatear female",
+    "Oenanthe oenanthe leucorhoa",
+    "Northern wheatear flight",
+    "Oenanthe oenanthe Alaska",
+    "Northern wheatear juvenile",
+    "Northern wheatear Spain"
+  ],
+  "titulo": "El pájaro de 25 gramos que vuela 14.500 km cada otoño",
+  "descripcion": "La collalba gris (Oenanthe oenanthe) pesa unos 25 gramos y, desde Alaska, migra unos 14.500 km hasta el este de África, una de las migraciones más largas de un pájaro cantor.\n\n#collalbagris #migracion #aves #shorts",
+  "tags": [
+    "collalba gris",
+    "oenanthe oenanthe",
+    "migracion de aves",
+    "aves de españa",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "25 GRAMOS, 14.500 KM",
+  "prompt_miniatura": "a tiny wheatear bird perched on a rock with a huge map-like landscape of continents behind it"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_538_comadreja",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "El carnívoro más pequeño del mundo puede pesar menos que un huevo de gallina.\n\nEs la comadreja. Cabe por el agujero de un ratón, y caza justo ahí: en las galerías de los topillos, incluso bajo la nieve.\n\nPierde calor muy deprisa, así que tiene que comer a menudo.\n\nY para las presas grandes tiene un truco que me parece de dibujos animados: salta, gira y hace piruetas como loca.\n\nSe ha visto a conejos quedarse mirándola. Nadie sabe del todo por qué funciona.",
+  "queries_imagenes": [
+    "Mustela nivalis",
+    "least weasel",
+    "Mustela nivalis snow",
+    "least weasel winter white",
+    "Mustela nivalis hunting",
+    "Mustela nivalis portrait",
+    "weasel burrow",
+    "Microtus arvalis"
+  ],
+  "titulo": "El carnívoro más pequeño del mundo pesa menos que un huevo",
+  "descripcion": "La comadreja (Mustela nivalis) es el carnívoro más pequeño del mundo: algunas pesan menos que un huevo. Caza dentro de las galerías de los topillos y hace una extraña danza de saltos ante sus presas.\n\n#comadreja #faunaiberica #animalesincreibles #shorts",
+  "tags": [
+    "comadreja",
+    "mustela nivalis",
+    "fauna iberica",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS PEQUEÑO QUE UN HUEVO",
+  "prompt_miniatura": "a tiny weasel standing upright in the snow next to a chicken egg for scale"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_533_pinguino_barbijo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pingüino se duerme más de diez mil veces al día. Cada sueño dura unos cuatro segundos.\n\nEs el pingüino barbijo, el de la rayita negra bajo el pico.\n\nMientras incuba no puede descuidarse: los págalos rondan buscando huevos y los vecinos se pelean por cada palmo.\n\nAsí que da cabezadas. Miles. Yo con una noche mala ya no soy persona.\n\nPero en 2023, al sumarlas, llegó la sorpresa: duerme unas once horas diarias.\n\nSi te gustan los animales que rompen las reglas, aquí tienes muchos más.",
+  "queries_imagenes": [
+    "Pygoscelis antarcticus",
+    "chinstrap penguin",
+    "chinstrap penguin colony",
+    "chinstrap penguin nest",
+    "chinstrap penguin eggs",
+    "chinstrap penguin chick",
+    "King George Island penguin",
+    "Stercorarius antarcticus"
+  ],
+  "titulo": "Este pingüino se duerme más de 10.000 veces cada día",
+  "descripcion": "El pingüino barbijo (Pygoscelis antarcticus) da más de 10.000 microsueños al día de unos 4 segundos mientras cuida el nido; sumados son unas 11 horas, según un estudio publicado en Science en 2023.\n\n#pinguino #antartida #animalesincreibles #shorts",
+  "tags": [
+    "pinguino barbijo",
+    "pygoscelis antarcticus",
+    "pinguinos",
+    "antartida",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "DUERME 4 SEGUNDOS",
+  "prompt_miniatura": "a chinstrap penguin dozing on its stone nest with eyes half closed, snowy Antarctic colony behind"
+}

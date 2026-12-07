@@ -1,0 +1,35 @@
+{
+  "id": "short_536_ganvie_lago",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "Unas veinte mil personas viven en este pueblo y casi ninguna casa toca tierra firme.\n\nEs Ganvié, en un lago de Benín. Casas, escuelas y mercados se alzan sobre pilotes, y todo se hace en barca.\n\nA mí me parece de otro planeta.\n\nNo fue por gusto: hace siglos, los guerreros del reino de Dahomey capturaban gente para venderla como esclavos.\n\nY según la tradición, su religión les prohibía luchar en el agua.\n\nAsí que la gente se refugió en el lago. Y nunca volvió a salir.",
+  "queries_imagenes": [
+    "Ganvie",
+    "Ganvié Benin",
+    "Lake Nokoue",
+    "Ganvie stilt houses",
+    "Ganvie boats",
+    "Ganvie market",
+    "Ganvie pirogue",
+    "Lake Nokoue fishermen"
+  ],
+  "titulo": "El pueblo donde 20.000 personas viven encima de un lago",
+  "descripcion": "Ganvié, en el lago Nokoué (Benín), es un pueblo de unas 20.000 personas construido sobre pilotes. Según la tradición, se fundó en el agua para escapar de los guerreros de Dahomey, que tenían prohibido luchar en ella.\n\n#ganvie #benin #lugaresincreibles #shorts",
+  "tags": [
+    "ganvie",
+    "benin",
+    "lago nokoue",
+    "pueblos sobre el agua",
+    "lugares increibles",
+    "historia",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE PISA TIERRA",
+  "prompt_miniatura": "a village of wooden stilt houses rising from a wide lake, people paddling dugout canoes between them"
+}

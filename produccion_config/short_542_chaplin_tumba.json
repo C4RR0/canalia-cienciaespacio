@@ -1,0 +1,34 @@
+{
+  "id": "short_542_chaplin_tumba",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "Dos meses después de morir, el actor más famoso del mundo desapareció de su tumba.\n\nEra Charlie Chaplin. En 1978, dos hombres se llevaron su ataúd de un cementerio de Suiza y pidieron seiscientos mil francos.\n\nSu viuda, Oona, se negó a pagar: dijo que a Charlie le habría parecido ridículo.\n\nMe encanta: ni el propio Charlot lo habría escrito mejor.\n\nLa policía vigiló cientos de cabinas telefónicas hasta pillarlos.\n\n¿Y el ataúd? Enterrado en un campo de maíz, a poco más de un kilómetro de su casa.",
+  "queries_imagenes": [
+    "Charlie Chaplin",
+    "Charlie Chaplin grave",
+    "Corsier-sur-Vevey cemetery",
+    "Oona O'Neill Chaplin",
+    "Manoir de Ban",
+    "Chaplin's World",
+    "Charlie Chaplin statue Vevey",
+    "Corsier-sur-Vevey"
+  ],
+  "titulo": "El actor más famoso del mundo desapareció de su tumba",
+  "descripcion": "En marzo de 1978 robaron el ataúd de Charlie Chaplin del cementerio de Corsier-sur-Vevey (Suiza) para pedir un rescate. Su viuda se negó a pagar y el ataúd apareció enterrado en un maizal cercano.\n\n#charliechaplin #historia #sucesos #shorts",
+  "tags": [
+    "charlie chaplin",
+    "robo del ataud de chaplin",
+    "corsier-sur-vevey",
+    "historia",
+    "sucesos increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "ROBARON SU ATAÚD",
+  "prompt_miniatura": "an empty open grave in a small Swiss cemetery at dawn, a bowler hat and cane resting on the grass"
+}

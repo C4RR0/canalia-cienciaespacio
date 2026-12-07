@@ -1,0 +1,35 @@
+{
+  "id": "short_535_rugido_leon",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El rugido de este animal se oye a ocho kilómetros y puede pasar de los ciento diez decibelios.\n\nEl truco está en sus cuerdas vocales: cuadradas y gruesas, vibran con muy poco esfuerzo.\n\nRugen machos y hembras, para avisar de que el territorio tiene dueño.\n\nLo que me parece genial se descubrió en los noventa, con altavoces en el Serengueti.\n\nLas leonas cuentan cuántos rugen al otro lado. Y solo van a pelear si ellas son más.\n\nSi te ha sorprendido, sígueme: la sabana tiene más trucos.",
+  "queries_imagenes": [
+    "Panthera leo roaring",
+    "lion roaring",
+    "lioness roaring",
+    "lion pride Serengeti",
+    "Panthera leo male",
+    "lionesses Serengeti",
+    "lion mane",
+    "Panthera leo"
+  ],
+  "titulo": "Este felino ruge tan fuerte que se le oye a 8 kilómetros",
+  "descripcion": "El rugido del león (Panthera leo) se oye a unos 8 km gracias a sus cuerdas vocales planas y gruesas. Experimentos con altavoces en el Serengueti mostraron que las leonas cuentan a sus rivales antes de enfrentarse.\n\n#leon #sabana #animalesincreibles #shorts",
+  "tags": [
+    "leon",
+    "rugido de leon",
+    "panthera leo",
+    "serengueti",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE OYE A 8 KM",
+  "prompt_miniatura": "a male lion roaring at dawn on the savanna, mist and golden light, sound waves suggested in the air"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_531_anguila_electrica",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pez lanza descargas de ochocientos sesenta voltios: casi cuatro veces un enchufe europeo.\n\nEs la anguila eléctrica del Amazonas, que ni siquiera es una anguila.\n\nEn 1800, Humboldt contó que estos peces saltaban fuera del agua para atacar caballos.\n\nSonaba a cuento de explorador. Y sinceramente, yo tampoco me lo habría creído.\n\nPero en 2016 un biólogo lo grabó: acorraladas, saltan, pegan la cabeza al intruso y la descarga le recorre el cuerpo.\n\nHumboldt tenía razón. Si te ha sorprendido, quédate: el agua dulce esconde cosas peores.",
+  "queries_imagenes": [
+    "Electrophorus electricus",
+    "electric eel",
+    "Electrophorus voltai",
+    "electric eel aquarium",
+    "Electrophorus",
+    "electric eel head",
+    "Amazon flooded forest",
+    "Alexander von Humboldt"
+  ],
+  "titulo": "Este pez da descargas de 860 voltios y salta del agua",
+  "descripcion": "La anguila eléctrica de Volta (Electrophorus voltai), del Amazonas, alcanza descargas de 860 voltios, la mayor registrada en un animal. En 2016 se confirmó que salta fuera del agua para electrocutar a sus amenazas, como contó Humboldt en 1800.\n\n#anguilaelectrica #amazonas #animalesincreibles #shorts",
+  "tags": [
+    "anguila electrica",
+    "electrophorus",
+    "peces del amazonas",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "860 VOLTIOS",
+  "prompt_miniatura": "an electric eel leaping out of murky river water with visible electric arcs, dramatic lighting"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_539_saiga",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "En tres semanas de 2015 murieron doscientos mil de estos antílopes: más de la mitad de los que existían.\n\nEs el saiga, el de la nariz enorme, que le filtra el polvo de la estepa.\n\nManadas enteras caían en horas, sin heridas ni cazadores cerca.\n\nEl culpable vivía dentro de ellos: una bacteria normalmente inofensiva que, con un calor y una humedad anormales, se volvió letal.\n\nPensé que la historia acababa ahí.\n\nPero hoy hay más de un millón. Si te gustan los finales así, quédate por aquí.",
+  "queries_imagenes": [
+    "Saiga tatarica",
+    "saiga antelope",
+    "saiga herd",
+    "saiga antelope nose",
+    "Saiga tatarica male",
+    "saiga antelope Kazakhstan",
+    "Saiga tatarica female",
+    "Kazakh steppe"
+  ],
+  "titulo": "Este antílope perdió 200.000 ejemplares en tres semanas",
+  "descripcion": "En mayo de 2015 murieron unos 200.000 saigas (Saiga tatarica) en Kazajistán por una bacteria que el calor y la humedad volvieron letal. Hoy la especie se ha recuperado y supera el millón de ejemplares.\n\n#saiga #kazajistan #animalesincreibles #shorts",
+  "tags": [
+    "saiga",
+    "antilope saiga",
+    "saiga tatarica",
+    "kazajistan",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "DESAPARECIÓ LA MITAD",
+  "prompt_miniatura": "a herd of saiga antelopes with big bulbous noses crossing a vast dusty steppe"
+}

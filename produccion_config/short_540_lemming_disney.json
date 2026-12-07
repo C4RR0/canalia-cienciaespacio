@@ -1,0 +1,34 @@
+{
+  "id": "short_540_lemming_disney",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este roedor tiene fama de tirarse en masa al mar. Pero la imagen que lo hizo famoso fue un montaje.\n\nEs el lemming. Cada pocos años su población se dispara y miles se van a buscar sitio. Algunos se ahogan cruzando ríos, sin querer.\n\nEn 1958, Disney estrenó un documental donde se lanzaban al océano.\n\nLo rodaron en Alberta, lejos de donde viven: los llevaron allí, los subieron a una plataforma giratoria con nieve y los empujaron al río.\n\nLo que me indigna: ganó el Óscar.",
+  "queries_imagenes": [
+    "Lemmus lemmus",
+    "Norway lemming",
+    "brown lemming",
+    "Lemmus trimucronatus",
+    "lemming tundra",
+    "Dicrostonyx groenlandicus",
+    "Bow River Alberta",
+    "Arctic tundra"
+  ],
+  "titulo": "Un documental de Óscar empujó a estos roedores al agua",
+  "descripcion": "El mito del suicidio en masa de los lemmings se popularizó con el documental de Disney White Wilderness (1958), que ganó el Óscar. En 1982 se reveló que los lemmings habían sido llevados a Alberta y empujados al río.\n\n#lemming #mitos #animales #shorts",
+  "tags": [
+    "lemming",
+    "mitos de animales",
+    "disney",
+    "tundra",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "FUE UN MONTAJE",
+  "prompt_miniatura": "a small furry lemming standing on a snowy cliff edge looking at a film camera"
+}
