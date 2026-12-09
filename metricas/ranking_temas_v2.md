@@ -2,11 +2,11 @@
 
 | tema | vídeos | media vistas |
 |---|---|---|
-| parasitos | 13 | 1998 |
-| animales | 172 | 1581 |
-| lugares | 85 | 1540 |
-| otros | 143 | 1325 |
-| habilidades | 26 | 1265 |
+| parasitos | 13 | 1999 |
+| animales | 174 | 1580 |
+| lugares | 87 | 1530 |
+| otros | 146 | 1327 |
+| habilidades | 26 | 1296 |
+| historia | 21 | 1127 |
 | espacio | 1 | 1106 |
-| historia | 21 | 1094 |
 | cuerpo_ciencia | 5 | 965 |

@@ -1,22 +1,22 @@
-# Enganche de los Shorts (datos del 2026-12-08)
+# Enganche de los Shorts (datos del 2026-12-09)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **49 %** (213.186 de 439.273).
-- Publicados en los últimos 7 días (8): **49 %**.
+- Canal (últimos 200 vídeos con datos): **49 %** (213.431 de 439.814).
+- Publicados en los últimos 7 días (4): **46 %**.
 
 ## Por tema
 
 | Tema | Enganche | Vistas | Vídeos |
 |---|---|---|---|
-| cuerpo_ciencia | 53 % | 2905 | 2 |
+| cuerpo_ciencia | 53 % | 2907 | 2 |
 | espacio | 53 % | 1317 | 1 |
-| animales | 49 % | 191580 | 87 |
-| lugares | 49 % | 88486 | 36 |
-| otros | 49 % | 97699 | 44 |
-| historia | 48 % | 15249 | 9 |
-| habilidades | 46 % | 20358 | 12 |
-| parasitos | 46 % | 21679 | 9 |
+| animales | 49 % | 191904 | 87 |
+| lugares | 49 % | 88527 | 36 |
+| otros | 49 % | 97837 | 44 |
+| historia | 48 % | 15252 | 9 |
+| habilidades | 46 % | 20356 | 12 |
+| parasitos | 46 % | 21714 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
@@ -24,12 +24,12 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 |---|---|---|---|---|
 | 61 % | 1609 | 34 s | otros | Este árbol africano guarda más de 100.000 litros de agua en su tronco |
 | 60 % | 1776 | 18 s | animales | Si cortas este gusano en 279 trozos, obtienes 279 gusanos |
-| 60 % | 3229 | 22 s | animales | El animal terrestre más viejo nació antes que la bombilla |
+| 60 % | 3230 | 22 s | animales | El animal terrestre más viejo nació antes que la bombilla |
 | 60 % | 1270 | 28 s | lugares | La cascada que sangra en la Antártida esconde vida de hace un millón de años |
 | 59 % | 2409 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
 | 58 % | 1898 | 19 s | animales | Esta rana esconde su sangre cuando duerme |
-| 58 % | 3317 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
-| 58 % | 2322 | 25 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
+| 58 % | 3318 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
+| 58 % | 2325 | 25 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
 | 57 % | 1922 | 13 s | animales | Este pájaro hace su nido con saliva y acaba en una sopa |
 | 57 % | 5220 | 25 s | otros | Esta hembra tuvo crías sin ningún macho |
 
