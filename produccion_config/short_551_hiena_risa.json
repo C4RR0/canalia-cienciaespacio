@@ -1,0 +1,34 @@
+{
+  "id": "short_551_hiena_risa",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Cuando este animal se ríe, en realidad está diciendo cuánto manda.\n\nEs la hiena manchada. Su famosa risa no es alegría: suele salir cuando está nerviosa o frustrada, por ejemplo al disputarse la comida.\n\nEn sus clanes mandan las hembras, que son más grandes que los machos.\n\nSinceramente, me parece una sociedad más organizada que muchas oficinas.\n\nUn estudio de dos mil diez analizó esas risas: el tono delata la edad, y otros detalles revelan si quien ríe es dominante. Sígueme para más animales así de raros.",
+  "queries_imagenes": [
+    "Crocuta crocuta",
+    "spotted hyena",
+    "spotted hyena clan",
+    "spotted hyena laughing",
+    "spotted hyena Serengeti",
+    "spotted hyena female",
+    "spotted hyena cubs",
+    "Crocuta crocuta Kenya"
+  ],
+  "titulo": "Este animal se ríe para decir quién manda en el grupo",
+  "descripcion": "La risa de la hiena manchada (Crocuta crocuta) suele aparecer cuando está frustrada. Un estudio de 2010 mostró que el tono revela la edad del animal y otros rasgos indican su rango en el clan, que dirigen las hembras.\n\n#hiena #africa #animalessalvajes #shorts",
+  "tags": [
+    "hiena manchada",
+    "crocuta crocuta",
+    "risa de hiena",
+    "animales de africa",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SU RISA ES UN CÓDIGO",
+  "prompt_miniatura": "a spotted hyena with its mouth open as if laughing, standing on golden savanna grass at dusk"
+}

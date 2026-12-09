@@ -583,3 +583,16 @@ short_539_saiga
 short_540_lemming_disney
 short_541_sapo_partero
 short_542_chaplin_tumba
+# 2026-12-09: tanda 543-554 (rutina automática), 5:1
+short_543_ligre_hercules
+short_544_manta_gigante
+short_545_pelicano_pico
+short_546_fenec
+short_547_carbonero_gramatica
+short_548_kiska_isla_vacia
+short_549_tortuga_diego
+short_550_pez_cuatro_ojos
+short_551_hiena_risa
+short_552_caracol_miami
+short_553_demonio_tasmania
+short_554_penon_velez

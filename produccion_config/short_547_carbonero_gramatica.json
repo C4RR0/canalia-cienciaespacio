@@ -1,0 +1,34 @@
+{
+  "id": "short_547_carbonero_gramatica",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro junta sus llamadas en un orden fijo, como si hiciera frases.\n\nEs el carbonero japonés. Una llamada significa «cuidado» y otra, «ven aquí».\n\nEn ese orden, los demás se acercan vigilando para echar a un intruso.\n\nUnos científicos pusieron la frase al revés por un altavoz. Y casi no reaccionaron.\n\nA mí esto me parece de otro nivel.\n\nTienen hasta una llamada para serpientes: al oírla, se acercan a mirar un simple palito que se mueve. Sígueme para más animales así de listos.",
+  "queries_imagenes": [
+    "Parus minor",
+    "Japanese tit",
+    "Japanese tit singing",
+    "Parus minor Japan",
+    "Japanese tit nest box",
+    "Parus minor perched",
+    "Japanese tit branch",
+    "Parus minor feeding"
+  ],
+  "titulo": "Este pájaro habla con frases que siguen una gramática",
+  "descripcion": "El carbonero japonés (Parus minor) combina sus llamadas en un orden fijo: si se invierte, los demás casi no reaccionan. Además tiene una llamada exclusiva para serpientes que les hace buscar formas alargadas.\n\n#carbonerojapones #pajaros #ciencia #shorts",
+  "tags": [
+    "carbonero japones",
+    "parus minor",
+    "lenguaje animal",
+    "pajaros inteligentes",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "TIENE GRAMÁTICA",
+  "prompt_miniatura": "a small black-and-white tit bird singing on a branch, its beak open, soft green background"
+}

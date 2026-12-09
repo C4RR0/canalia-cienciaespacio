@@ -1,0 +1,34 @@
+{
+  "id": "short_552_caracol_miami",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "En mil novecientos sesenta y seis, un niño volvió de Hawái a Miami con tres caracoles en el bolsillo.\n\nEran caracoles gigantes africanos, que pueden medir como una mano. Su abuela acabó soltándolos en el jardín.\n\nSiete años después había miles por el barrio. Comen cientos de plantas distintas, y hasta el yeso de las paredes, para sacar calcio.\n\nConfieso que esto me da más grima que cualquier serpiente.\n\nEliminarlos costó diez años y un millón de dólares.\n\nY en dos mil once volvieron a aparecer en Miami.",
+  "queries_imagenes": [
+    "Lissachatina fulica",
+    "Achatina fulica",
+    "giant African land snail",
+    "giant African snail on wall",
+    "Achatina fulica eating",
+    "giant African land snail hand",
+    "Lissachatina fulica shell",
+    "Achatina fulica Florida"
+  ],
+  "titulo": "Un niño trajo tres caracoles y costó diez años eliminarlos",
+  "descripcion": "En 1966, un niño llevó a Miami tres caracoles gigantes africanos (Lissachatina fulica) desde Hawái. Se convirtieron en plaga y erradicarlos costó unos diez años y un millón de dólares. En 2011 reaparecieron.\n\n#caracolgigante #especiesinvasoras #animales #shorts",
+  "tags": [
+    "caracol gigante africano",
+    "lissachatina fulica",
+    "achatina fulica",
+    "especies invasoras",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "TRES EN UN BOLSILLO",
+  "prompt_miniatura": "a huge brown striped land snail crawling up a pale house wall next to a garden"
+}

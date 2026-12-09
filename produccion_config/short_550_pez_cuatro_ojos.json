@@ -1,0 +1,34 @@
+{
+  "id": "short_550_pez_cuatro_ojos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pez mira a la vez por encima y por debajo del agua.\n\nEs el pez de cuatro ojos, de Sudamérica. Nada con los ojos medio fuera.\n\nPero solo tiene dos. Cada uno está partido por una franja y tiene dos pupilas: una para el aire y otra para el agua.\n\nAsí vigila a las aves y busca comida.\n\nPara mí, son las mejores gafas bifocales del planeta.\n\nY su cristalino es más grueso por abajo: bajo el agua hace falta más potencia para enfocar.",
+  "queries_imagenes": [
+    "Anableps anableps",
+    "four-eyed fish",
+    "Anableps eyes",
+    "four-eyed fish surface",
+    "Anableps aquarium",
+    "Anableps microlepis",
+    "Anableps dowei",
+    "Anableps anableps swimming"
+  ],
+  "titulo": "El pez que ve a la vez por encima y por debajo del agua",
+  "descripcion": "El pez de cuatro ojos (Anableps anableps) nada con los ojos a ras de superficie: cada ojo tiene dos pupilas y un cristalino más grueso por abajo para ver a la vez en el aire y bajo el agua.\n\n#pezdecuatroojos #peces #animalesraros #shorts",
+  "tags": [
+    "pez de cuatro ojos",
+    "anableps anableps",
+    "peces raros",
+    "manglares",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "VE EN DOS MUNDOS",
+  "prompt_miniatura": "a slender fish floating at the water surface with bulging eyes half above and half below the waterline"
+}

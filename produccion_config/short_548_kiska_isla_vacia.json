@@ -1,0 +1,34 @@
+{
+  "id": "short_548_kiska_isla_vacia",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "En mil novecientos cuarenta y tres, casi treinta y cinco mil soldados desembarcaron para reconquistar una isla. No encontraron a nadie.\n\nEra Kiska, en Alaska, ocupada por Japón un año antes.\n\nPasaron días buscando entre la niebla. Algunos grupos, confundidos, se dispararon entre ellos.\n\nSinceramente, me parece la batalla más absurda de la guerra.\n\nPorque casi tres semanas antes, más de cinco mil japoneses habían escapado en barco en menos de una hora, escondidos en esa misma niebla.",
+  "queries_imagenes": [
+    "Kiska",
+    "Kiska Island",
+    "Kiska landing 1943",
+    "Operation Cottage Kiska",
+    "Kiska Harbor",
+    "Aleutian Islands campaign",
+    "Kiska Island fog",
+    "Kiska 1943 troops"
+  ],
+  "titulo": "La invasión de una isla en la que ya no quedaba nadie",
+  "descripcion": "En agosto de 1943, casi 35.000 soldados de Estados Unidos y Canadá desembarcaron en Kiska (Alaska) para echar a los japoneses. Más de 5.000 habían escapado casi tres semanas antes, en menos de una hora y ocultos por la niebla.\n\n#kiska #segundaguerramundial #historia #shorts",
+  "tags": [
+    "kiska",
+    "operacion cottage",
+    "islas aleutianas",
+    "segunda guerra mundial",
+    "historia curiosa",
+    "shorts"
+  ],
+  "hook_miniatura": "NO HABÍA NADIE",
+  "prompt_miniatura": "soldiers landing from boats on a foggy rocky island beach, gray mist, 1940s military gear"
+}

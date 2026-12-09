@@ -1,0 +1,34 @@
+{
+  "id": "short_553_demonio_tasmania",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este animal estuvo a punto de desaparecer por un cáncer que se contagia, algo rarísimo en la naturaleza.\n\nEs el demonio de Tasmania. En mil novecientos noventa y seis se vieron los primeros con tumores en la cara.\n\nSe pasa con los mordiscos, y se muerden muchísimo.\n\nEn muchas zonas desapareció más del ochenta por ciento de la población.\n\nY aquí viene lo que me tiene enganchado.\n\nEn pocas generaciones, sus genes ya han empezado a cambiar para resistirlo. Sígueme, que la naturaleza siempre guarda otro giro.",
+  "queries_imagenes": [
+    "Sarcophilus harrisii",
+    "Tasmanian devil",
+    "Tasmanian devil yawning",
+    "Tasmanian devil Tasmania",
+    "Tasmanian devil young",
+    "Sarcophilus harrisii wild",
+    "Tasmanian devil sanctuary",
+    "Tasmanian devil eating"
+  ],
+  "titulo": "El animal que casi se extingue por un cáncer contagioso",
+  "descripcion": "El demonio de Tasmania (Sarcophilus harrisii) sufre desde 1996 un cáncer facial que se transmite con los mordiscos y ha hundido sus poblaciones más de un 80 % en muchas zonas. Pero ya muestra cambios genéticos que le ayudan a resistirlo.\n\n#demoniodetasmania #australia #animales #shorts",
+  "tags": [
+    "demonio de tasmania",
+    "sarcophilus harrisii",
+    "cancer contagioso",
+    "animales de australia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE ESTÁ DEFENDIENDO",
+  "prompt_miniatura": "a black marsupial with white chest stripe and red ears yawning wide on a mossy forest log"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_543_ligre_hercules",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El felino más grande del mundo no es el león ni el tigre. Es una mezcla de los dos.\n\nEs el ligre: padre león y madre tigre. Sus territorios casi no se tocan, así que solo nace en cautividad.\n\nSinceramente, me parece un animal de otro planeta.\n\nSe cree que crece tanto porque el padre le pasa genes que empujan a crecer y la madre no le pasa los que frenan.\n\nHércules, el más famoso, llegó a pesar cuatrocientos dieciocho kilos. Si te van los animales imposibles, quédate.",
+  "queries_imagenes": [
+    "liger",
+    "liger Panthera hybrid",
+    "liger zoo",
+    "Hercules liger",
+    "lion tiger hybrid",
+    "liger Myrtle Beach",
+    "liger cub",
+    "Panthera leo x Panthera tigris"
+  ],
+  "titulo": "El felino más grande del mundo no existe en la naturaleza",
+  "descripcion": "El ligre, cruce de león macho y tigresa, solo nace en cautividad y es el felino más grande del mundo: Hércules, de un parque de Estados Unidos, llegó a pesar 418 kilos.\n\n#ligre #felinos #animalesraros #shorts",
+  "tags": [
+    "ligre",
+    "hercules ligre",
+    "cruce de leon y tigre",
+    "felinos",
+    "animales raros",
+    "shorts"
+  ],
+  "hook_miniatura": "NI LEÓN NI TIGRE",
+  "prompt_miniatura": "a gigantic big cat with faint tiger stripes on a lion-like body lying on grass, a person standing beside it for scale"
+}

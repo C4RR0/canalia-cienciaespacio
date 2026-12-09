@@ -1,0 +1,34 @@
+{
+  "id": "short_544_manta_gigante",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "La raya más grande del mundo mide hasta siete metros de punta a punta. Y no muerde a nadie.\n\nEs la manta gigante. Nada con la boca abierta, filtrando plancton.\n\nTiene uno de los cerebros más grandes de los peces en proporción a su cuerpo.\n\nY lo que vino después me dejó helado.\n\nEn dos mil dieciséis pusieron un espejo en un acuario. Dos mantas empezaron a moverse delante de él de forma rara y repetida, como si comprobaran que el reflejo eran ellas.",
+  "queries_imagenes": [
+    "Mobula birostris",
+    "giant oceanic manta ray",
+    "manta ray swimming",
+    "Manta birostris",
+    "manta ray feeding",
+    "manta ray underwater",
+    "manta ray diver",
+    "manta ray cleaning station"
+  ],
+  "titulo": "La raya más grande del mundo mide siete metros de ancho",
+  "descripcion": "La manta gigante (Mobula birostris) puede medir hasta 7 metros de ancho y tiene uno de los cerebros más grandes de los peces en proporción a su cuerpo. En 2016, dos mantas de un acuario se movieron ante un espejo como si comprobaran que el reflejo eran ellas.\n\n#mantagigante #animalesmarinos #oceano #shorts",
+  "tags": [
+    "manta gigante",
+    "mobula birostris",
+    "raya manta",
+    "animales marinos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE MIRA AL ESPEJO",
+  "prompt_miniatura": "a huge manta ray gliding above a scuba diver in clear blue water, wings spread wide"
+}

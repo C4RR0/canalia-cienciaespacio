@@ -1,0 +1,34 @@
+{
+  "id": "short_545_pelicano_pico",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro tiene el pico más largo del mundo: casi medio metro.\n\nEs el pelícano australiano, y suele vivir en costas y ríos.\n\nPero muy de vez en cuando, en el desierto del interior de Australia, llueve tanto que se llena un lago gigante que casi siempre está seco.\n\nY entonces aparecen miles de pelícanos, llegados desde cientos de kilómetros, para criar allí.\n\nLo que a mí me vuela la cabeza es que nadie sabe exactamente cómo se enteran. Si te gustan estos misterios, sígueme.",
+  "queries_imagenes": [
+    "Pelecanus conspicillatus",
+    "Australian pelican",
+    "Australian pelican flying",
+    "Australian pelican bill",
+    "Lake Eyre",
+    "Kati Thanda Lake Eyre water",
+    "Australian pelican colony",
+    "Pelecanus conspicillatus flock"
+  ],
+  "titulo": "Este pájaro tiene el pico más largo del mundo: medio metro",
+  "descripcion": "El pelícano australiano (Pelecanus conspicillatus) tiene el pico más largo de todas las aves, de hasta casi medio metro. Cuando el lago Eyre se llena, miles de pelícanos llegan a criar desde cientos de kilómetros, y no se sabe bien cómo se enteran.\n\n#pelicano #avesdeaustralia #animalesraros #shorts",
+  "tags": [
+    "pelicano australiano",
+    "pelecanus conspicillatus",
+    "lago eyre",
+    "aves de australia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "¿CÓMO LO SABEN?",
+  "prompt_miniatura": "a white and black pelican with an enormous pale pink bill flying low over a desert lake at sunset"
+}

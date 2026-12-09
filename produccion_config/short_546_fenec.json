@@ -1,0 +1,34 @@
+{
+  "id": "short_546_fenec",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "El zorro más pequeño del mundo pesa poco más de un kilo y vive en el Sahara casi sin beber.\n\nEs el fénec. Pasa el día bajo tierra y sale de noche, cuando la arena se enfría.\n\nSaca casi toda el agua de lo que come.\n\nPara mí, es el animal mejor diseñado del desierto.\n\nFíjate en sus orejas: las más grandes de todos los cánidos en proporción a su cuerpo.\n\nOyen a sus presas bajo la arena. Y además le sirven de radiador para soltar calor.",
+  "queries_imagenes": [
+    "Vulpes zerda",
+    "fennec fox",
+    "fennec fox ears",
+    "fennec fox desert",
+    "fennec fox Sahara",
+    "fennec fox burrow",
+    "Vulpes zerda sand",
+    "fennec fox night"
+  ],
+  "titulo": "El zorro más pequeño del mundo casi no necesita beber agua",
+  "descripcion": "El fénec (Vulpes zerda) es el zorro más pequeño del mundo: pesa poco más de un kilo, saca casi toda el agua de la comida y sus enormes orejas le sirven para oír presas bajo la arena y para soltar calor.\n\n#fenec #sahara #animalesdeldesierto #shorts",
+  "tags": [
+    "fenec",
+    "vulpes zerda",
+    "zorro del desierto",
+    "animales del desierto",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "LAS OREJAS SON RADIADORES",
+  "prompt_miniatura": "a tiny sand-colored fox with gigantic ears sitting on a Sahara dune under a starry night"
+}

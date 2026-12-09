@@ -1,0 +1,34 @@
+{
+  "id": "short_549_tortuga_diego",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Esta tortuga es el padre de casi la mitad de su especie.\n\nSe llama Diego, una tortuga gigante de la isla Española, en Galápagos.\n\nEn los años sesenta solo quedaban catorce. Las cabras habían arrasado su isla.\n\nLas llevaron a un centro de cría y sumaron a Diego, que vivía en el zoo de San Diego.\n\nPara mí, el jubilado más trabajador del planeta.\n\nEl programa crió más de dos mil tortugas, y cerca del cuarenta por ciento son hijas suyas. Si te gustan estas historias, quédate.",
+  "queries_imagenes": [
+    "Chelonoidis hoodensis",
+    "Diego tortoise",
+    "Espanola giant tortoise",
+    "Galapagos giant tortoise",
+    "Galapagos tortoise breeding center",
+    "Espanola Island Galapagos",
+    "saddleback tortoise Galapagos",
+    "Charles Darwin Research Station tortoise"
+  ],
+  "titulo": "Esta tortuga es el padre de casi la mitad de su especie",
+  "descripcion": "Diego, una tortuga gigante de la isla Española (Galápagos), fue clave en el programa de cría que salvó a su especie cuando solo quedaban 14 ejemplares: cerca del 40 % de las más de 2.000 tortugas criadas son hijas suyas.\n\n#tortugagigante #galapagos #animales #shorts",
+  "tags": [
+    "tortuga diego",
+    "chelonoidis hoodensis",
+    "tortuga gigante de galapagos",
+    "isla espanola",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SALVÓ A SU ESPECIE",
+  "prompt_miniatura": "an old giant tortoise with a saddle-shaped shell stretching its long neck up on volcanic ground"
+}
