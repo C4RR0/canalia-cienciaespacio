@@ -1,5 +1,4 @@
 short_546_fenec
-short_548_kiska_isla_vacia
 short_549_tortuga_diego
 short_550_pez_cuatro_ojos
 short_551_hiena_risa
