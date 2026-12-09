@@ -1,4 +1,3 @@
-short_545_pelicano_pico
 short_546_fenec
 short_547_carbonero_gramatica
 short_548_kiska_isla_vacia
