@@ -1,6 +1,5 @@
 short_556_opah_sangre_caliente
 short_561_narval_colmillo
-short_564_pirana_ladra
 short_562_nictibio_ojos
 short_565_rotifero_24000
 short_563_lemur_olores
