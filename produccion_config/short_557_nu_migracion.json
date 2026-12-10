@@ -1,0 +1,34 @@
+{
+  "id": "short_557_nu_migracion",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Cada año, millón y medio de ñus dan la vuelta al Serengueti siguiendo la lluvia. Es la mayor migración de animales terrestres del planeta.\n\nPero su momento más peligroso no es cruzar los ríos.\n\nEs nacer.\n\nCientos de miles de crías llegan al mundo en unas pocas semanas. A los minutos ya están de pie, corriendo detrás de su madre.\n\nY esto me parece una genialidad: nacen casi todas a la vez para que los depredadores no den abasto. Si te gustan estas estrategias, quédate por aquí.",
+  "queries_imagenes": [
+    "Connochaetes taurinus",
+    "wildebeest migration Serengeti",
+    "wildebeest herd Masai Mara",
+    "wildebeest calf",
+    "wildebeest crossing Mara River",
+    "great migration wildebeest",
+    "blue wildebeest mother and calf",
+    "wildebeest herd plains Tanzania"
+  ],
+  "titulo": "Estos antílopes hacen la mayor migración por tierra",
+  "descripcion": "Cada año, alrededor de 1,5 millones de ñus migran entre el Serengueti (Tanzania) y el Masái Mara (Kenia): la mayor migración de animales terrestres. Cientos de miles de crías nacen casi a la vez.\n\n#ñu #serengueti #africa #shorts",
+  "tags": [
+    "ñu",
+    "Connochaetes taurinus",
+    "gran migracion",
+    "Serengueti",
+    "animales de africa",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "MILLÓN Y MEDIO",
+  "prompt_miniatura": "an endless herd of wildebeest crossing the golden Serengeti plains under a dramatic sky, a newborn calf in front",
+  "experimento": "cierre_suscripcion"
+}

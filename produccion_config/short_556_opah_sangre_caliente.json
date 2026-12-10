@@ -1,0 +1,34 @@
+{
+  "id": "short_556_opah_sangre_caliente",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez es el único que tiene todo el cuerpo caliente, incluido el corazón.\n\nEs el opah, redondo como un plato gigante. Caza a cientos de metros de profundidad, en agua helada.\n\nLos atunes calientan solo partes del cuerpo. El opah lo mantiene entero unos cinco grados por encima del agua.\n\nFabrica el calor moviendo sin parar las aletas, y lo guarda bajo la grasa.\n\nY lo que me fascina es dónde esconde su gran truco: en las branquias, justo donde cualquier otro pez pierde el calor.",
+  "queries_imagenes": [
+    "Lampris guttatus",
+    "opah fish",
+    "Lampris guttatus fish market",
+    "opah moonfish",
+    "Lampris guttatus aquarium",
+    "opah fish fins",
+    "Lampris guttatus specimen",
+    "opah fish caught"
+  ],
+  "titulo": "Este pez es el único con todo el cuerpo de sangre caliente",
+  "descripcion": "El opah (Lampris guttatus) es el primer pez conocido que mantiene todo el cuerpo, corazón incluido, unos 5 °C por encima del agua gracias al calor de sus aletas y a un intercambiador de calor en las branquias.\n\n#opah #peces #oceano #shorts",
+  "tags": [
+    "opah",
+    "Lampris guttatus",
+    "peces raros",
+    "sangre caliente",
+    "animales marinos",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "UN PEZ CALIENTE",
+  "prompt_miniatura": "a large round silver and red opah fish with crimson fins swimming in dark cold deep water",
+  "experimento": "control"
+}

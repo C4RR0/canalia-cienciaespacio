@@ -1,0 +1,34 @@
+{
+  "id": "short_559_pez_rana_rapido",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez se traga a su presa en seis milésimas de segundo, más rápido que un parpadeo.\n\nEs el pez rana. Nada tan mal que casi siempre camina por el fondo con las aletas.\n\nPor eso no persigue a nadie. Se queda quieto, disfrazado de esponja, y agita una caña que le sale de la cabeza con un cebo en la punta.\n\nPara mí es el pescador más paciente del mar. Y si pierde el cebo, le vuelve a crecer. Sígueme y te enseño más cazadores imposibles.",
+  "queries_imagenes": [
+    "Antennarius",
+    "frogfish",
+    "Antennarius commerson",
+    "Antennarius maculatus",
+    "frogfish lure",
+    "Antennarius striatus",
+    "painted frogfish",
+    "frogfish camouflage sponge"
+  ],
+  "titulo": "Este pez se traga a su presa en seis milésimas de segundo",
+  "descripcion": "El pez rana (familia Antennariidae) espera inmóvil y camuflado, atrae a sus presas con un cebo en la cabeza y se las traga en unas seis milésimas de segundo.\n\n#pezrana #peces #buceo #shorts",
+  "tags": [
+    "pez rana",
+    "Antennariidae",
+    "frogfish",
+    "peces raros",
+    "animales marinos",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "MÁS RÁPIDO QUE UN PARPADEO",
+  "prompt_miniatura": "a lumpy orange frogfish perfectly camouflaged on a coral reef, waving a small lure above its huge mouth",
+  "experimento": "cierre_suscripcion"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_564_pirana_ladra",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El pez más temido del Amazonas, cuando se enfada, ladra como un perro.\n\nEs la piraña de vientre rojo. Unos científicos belgas pusieron micrófonos en su acuario y la oyeron ladrar cuando se planta cara a cara con otra.\n\nY suena como un tambor cuando se pelean por la comida. Lo hace con unos músculos pegados a su vejiga natatoria.\n\nPero lo que me ha roto el mito es esto: van en grupo no para atacar, sino porque tienen miedo. Juntas, es más difícil que las cacen.",
+  "queries_imagenes": [
+    "Pygocentrus nattereri",
+    "red-bellied piranha",
+    "piranha school",
+    "Pygocentrus nattereri aquarium",
+    "red-bellied piranha teeth",
+    "piranha Amazon river",
+    "piranhas shoal",
+    "Pygocentrus nattereri juvenile"
+  ],
+  "titulo": "El pez más temido del Amazonas ladra como un perro",
+  "descripcion": "La piraña de vientre rojo (Pygocentrus nattereri) produce ladridos y sonidos de tambor con los músculos de su vejiga natatoria, y nada en grupo sobre todo para protegerse de sus depredadores.\n\n#piraña #amazonas #peces #shorts",
+  "tags": [
+    "piraña",
+    "Pygocentrus nattereri",
+    "peces del amazonas",
+    "amazonas",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "ESTE PEZ LADRA",
+  "prompt_miniatura": "a red-bellied piranha with an orange belly swimming in a school of piranhas in murky Amazon water",
+  "experimento": "control"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_555_albatros_viajero",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El pájaro con las alas más largas del mundo mide hasta tres metros y medio, y casi nunca aletea.\n\nEs el albatros viajero.\n\nBloquea las alas abiertas con un cierre en el hombro y planea durante horas con el viento que rebota en las olas.\n\nSinceramente, es el vuelo más elegante que conozco.\n\nPero lo increíble llega cuando el pollo deja el nido: se lanza al océano y pasa años sin pisar tierra. Si te gustan los récords del cielo, aquí hay muchos más.",
+  "queries_imagenes": [
+    "Diomedea exulans",
+    "wandering albatross flight",
+    "wandering albatross wingspan",
+    "wandering albatross South Georgia",
+    "wandering albatross chick nest",
+    "Diomedea exulans soaring over sea",
+    "albatross gliding over waves",
+    "wandering albatross pair"
+  ],
+  "titulo": "El pájaro con las alas más largas casi nunca las bate",
+  "descripcion": "El albatros viajero (Diomedea exulans) tiene la mayor envergadura de todas las aves vivas, hasta 3,5 metros, y planea durante horas casi sin batir las alas.\n\n#albatros #aves #oceano #shorts",
+  "tags": [
+    "albatros viajero",
+    "Diomedea exulans",
+    "aves marinas",
+    "records animales",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "ALAS DE TRES METROS",
+  "prompt_miniatura": "a huge white wandering albatross gliding low over stormy southern ocean waves with wings fully spread",
+  "experimento": "cierre_suscripcion"
+}

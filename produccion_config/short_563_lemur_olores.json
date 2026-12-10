@@ -1,0 +1,34 @@
+{
+  "id": "short_563_lemur_olores",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Estos primates no se pelean a golpes: se pelean a base de malos olores.\n\nSon los lémures de cola anillada, de Madagascar. Los machos tienen glándulas apestosas en las muñecas.\n\nCuando dos rivales se encuentran, se frotan la cola contra ellas y luego la agitan por encima de la cabeza, apuntando al otro. Hasta que uno se rinde.\n\nPero me encanta el giro: da igual quién gane. En su grupo mandan las hembras, y comen antes que cualquier macho. Quédate, que hay más reglas igual de locas.",
+  "queries_imagenes": [
+    "Lemur catta",
+    "ring-tailed lemur",
+    "ring-tailed lemur tail",
+    "Lemur catta group",
+    "ring-tailed lemur Madagascar",
+    "Lemur catta male",
+    "ring-tailed lemurs sunbathing",
+    "Lemur catta female with baby"
+  ],
+  "titulo": "Estos primates se pelean a base de malos olores",
+  "descripcion": "Los machos de lémur de cola anillada (Lemur catta) se enfrentan en «peleas de olor», agitando la cola impregnada con el olor de sus glándulas. Pero en el grupo mandan las hembras.\n\n#lemur #madagascar #primates #shorts",
+  "tags": [
+    "lemur de cola anillada",
+    "Lemur catta",
+    "lemures",
+    "Madagascar",
+    "primates",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "PELEAN CON OLORES",
+  "prompt_miniatura": "two ring-tailed lemurs facing each other with striped tails raised high over their heads in a dry Madagascar forest",
+  "experimento": "cierre_suscripcion"
+}

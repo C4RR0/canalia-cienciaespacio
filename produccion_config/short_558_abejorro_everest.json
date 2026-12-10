@@ -1,0 +1,34 @@
+{
+  "id": "short_558_abejorro_everest",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Una abeja de montaña consiguió volar a más de nueve mil metros. Más alto que la cima del Everest.\n\nFue en un experimento en China. Unos científicos metieron abejorros en una cámara y le fueron quitando aire, como si subieran.\n\nA esa altura queda solo un tercio del aire que respiras en la playa. Aun así, dos de ellos siguieron volando.\n\nYo daba por hecho que batirían las alas más rápido. Pues no: las movían igual de rápido, pero con un barrido mucho más amplio.",
+  "queries_imagenes": [
+    "Bombus impetuosus",
+    "bumblebee flying",
+    "Bombus in flight",
+    "bumblebee on alpine flower",
+    "Bombus high altitude",
+    "Mount Everest summit",
+    "bumblebee wings close-up",
+    "Sichuan mountains alpine meadow"
+  ],
+  "titulo": "El insecto que voló más alto que la cima del Everest",
+  "descripcion": "En un experimento de 2014, abejorros de montaña (Bombus impetuosus) capturados en China siguieron volando en una cámara que simulaba más de 9.000 metros de altura, por encima del Everest.\n\n#abejorro #abejas #everest #shorts",
+  "tags": [
+    "abejorro",
+    "Bombus impetuosus",
+    "abejas",
+    "insectos",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "MÁS ALTO QUE EL EVEREST",
+  "prompt_miniatura": "a fuzzy bumblebee flying in front of snowy Himalayan peaks in thin blue mountain air",
+  "experimento": "control"
+}

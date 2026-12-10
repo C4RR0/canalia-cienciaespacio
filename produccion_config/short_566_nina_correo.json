@@ -1,0 +1,34 @@
+{
+  "id": "short_566_nina_correo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En mil novecientos catorce, unos padres mandaron a su hija de cinco años por correo, con los sellos pegados al abrigo.\n\nSe llamaba May Pierstorff y vivía en Idaho. Querían que visitara a su abuela, pero el tren era caro.\n\nY el nuevo servicio de paquetes aceptaba envíos de unos veintidós kilos. Ella pesaba menos.\n\nPagaron cincuenta y tres centavos y viajó en el vagón del correo.\n\nY lo que más gracia me hace: no fue la primera. Un año antes, alguien ya había enviado a un bebé.",
+  "queries_imagenes": [
+    "parcel post 1914",
+    "railway post office car",
+    "Grangeville Idaho",
+    "Lewiston Idaho 1910s",
+    "mail car interior 1910s",
+    "child mailed parcel post",
+    "United States parcel post stamp 1913",
+    "postal clerk railway mail service"
+  ],
+  "titulo": "Sus padres la mandaron por correo con sellos en el abrigo",
+  "descripcion": "En 1914, May Pierstorff, de cinco años, viajó de Grangeville a Lewiston (Idaho) como paquete postal, con 53 centavos en sellos. Poco antes ya se había enviado a un bebé por correo en EE. UU.\n\n#historia #correo #curiosidades #shorts",
+  "tags": [
+    "May Pierstorff",
+    "correo",
+    "parcel post",
+    "historia",
+    "historias increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "LA ENVIARON COMO PAQUETE",
+  "prompt_miniatura": "a little girl in a 1910s coat with postage stamps on it, sitting in an old railway mail car among sacks, vintage photo style",
+  "experimento": "control"
+}

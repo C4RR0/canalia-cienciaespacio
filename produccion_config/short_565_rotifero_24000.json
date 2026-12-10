@@ -1,0 +1,34 @@
+{
+  "id": "short_565_rotifero_24000",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este animal pasó veinticuatro mil años congelado en Siberia, y volvió a moverse.\n\nEs un rotífero, un bicho de menos de un milímetro. Unos científicos rusos lo sacaron del suelo helado, lo descongelaron y empezó a nadar y a alimentarse.\n\nCuando se congeló, por ahí todavía andaban los mamuts.\n\nY para mí esto es lo más alucinante: al poco de despertar, empezó a tener crías. Sin ningún macho. En su grupo, nunca se ha encontrado uno. Sígueme si quieres más supervivientes imposibles.",
+  "queries_imagenes": [
+    "Bdelloidea",
+    "bdelloid rotifer",
+    "rotifer microscope",
+    "Rotifera",
+    "Philodina",
+    "Adineta vaga",
+    "Siberian permafrost",
+    "woolly mammoth"
+  ],
+  "titulo": "El animal que revivió tras 24.000 años congelado",
+  "descripcion": "En 2021, científicos rusos revivieron un rotífero bdeloide que llevaba unos 24.000 años congelado en el permafrost de Siberia, y se reprodujo por clonación, sin machos.\n\n#rotifero #ciencia #siberia #shorts",
+  "tags": [
+    "rotifero",
+    "Bdelloidea",
+    "permafrost",
+    "animales microscopicos",
+    "ciencia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "24.000 AÑOS DORMIDO",
+  "prompt_miniatura": "a tiny translucent rotifer under a microscope emerging from blue ice crystals",
+  "experimento": "cierre_suscripcion"
+}

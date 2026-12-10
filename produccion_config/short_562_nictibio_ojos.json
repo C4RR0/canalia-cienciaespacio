@@ -1,0 +1,34 @@
+{
+  "id": "short_562_nictibio_ojos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro pasa el día inmóvil fingiendo ser una rama rota, y aun así ve quién se acerca.\n\nEs el nictibio, de las selvas de América. Duerme de día en la punta de un tronco partido, estirado y con el pico hacia arriba.\n\nSus plumas imitan la corteza tan bien que puedes tenerlo delante y no verlo.\n\nPero cerrar los ojos lo deja indefenso.\n\nY aquí está el truco que me parece genial: en los párpados tiene pequeñas ranuras. Con los ojos cerrados, sigue vigilando.",
+  "queries_imagenes": [
+    "Nyctibius griseus",
+    "common potoo",
+    "potoo camouflage",
+    "Nyctibius griseus branch",
+    "great potoo",
+    "Nyctibius grandis",
+    "potoo on stump",
+    "Nyctibius griseus chick"
+  ],
+  "titulo": "Este pájaro ve con los ojos cerrados para parecer una rama",
+  "descripcion": "El nictibio (Nyctibius griseus) pasa el día inmóvil imitando una rama rota, y unas ranuras en sus párpados le dejan vigilar con los ojos cerrados.\n\n#nictibio #aves #camuflaje #shorts",
+  "tags": [
+    "nictibio",
+    "Nyctibius griseus",
+    "potoo",
+    "aves de america",
+    "camuflaje",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "¿VES AL PÁJARO?",
+  "prompt_miniatura": "a grey potoo bird perfectly camouflaged as a broken tree stump, sitting upright with eyes almost closed",
+  "experimento": "control"
+}

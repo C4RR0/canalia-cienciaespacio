@@ -1,0 +1,34 @@
+{
+  "id": "short_560_mclean_guerra",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "Este hombre se mudó para huir de la guerra, y la guerra terminó en su salón.\n\nWilmer McLean vivía en una granja de Virginia. En mil ochocientos sesenta y uno, la primera gran batalla de la guerra civil americana se libró en sus tierras.\n\nSe llevó a su familia a un pueblo tranquilo.\n\nCuatro años después, el general Lee firmó su rendición ante Grant en el salón de su nueva casa.\n\nY me parece una mala suerte cómica: al terminar, los oficiales se llevaron sus muebles como recuerdo.",
+  "queries_imagenes": [
+    "McLean House Appomattox",
+    "Appomattox Court House",
+    "Wilmer McLean",
+    "McLean House Manassas",
+    "Lee surrender Appomattox painting",
+    "McLean House parlor",
+    "First Battle of Bull Run",
+    "Appomattox Court House National Historical Park"
+  ],
+  "titulo": "Este hombre vio empezar y acabar una guerra en su casa",
+  "descripcion": "Wilmer McLean vio la primera gran batalla de la guerra civil americana en su granja de Manassas (1861) y, tras mudarse a Appomattox, la rendición de Lee ante Grant se firmó en su salón (1865).\n\n#historia #guerracivil #curiosidades #shorts",
+  "tags": [
+    "Wilmer McLean",
+    "Appomattox",
+    "guerra civil americana",
+    "historia",
+    "historias increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "HUYÓ Y NO SIRVIÓ",
+  "prompt_miniatura": "a 19th century brick farmhouse in Virginia with Civil War officers gathered on the porch, old photograph style",
+  "experimento": "control"
+}

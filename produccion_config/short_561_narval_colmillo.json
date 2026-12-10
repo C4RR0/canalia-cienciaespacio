@@ -1,0 +1,34 @@
+{
+  "id": "short_561_narval_colmillo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta ballena tiene un diente de hasta tres metros que le sale atravesando el labio.\n\nEs el narval, del Ártico. Ese colmillo en espiral no es un cuerno: es un diente.\n\nDurante siglos, casi nadie en Europa sabía de dónde salían. Los comerciantes los vendían como cuernos de unicornio, y valían una fortuna.\n\nA mí me encanta hasta dónde llegó el engaño: el trono de los reyes de Dinamarca está hecho con esos colmillos. Si te ha sorprendido, aquí hay historias igual de raras.",
+  "queries_imagenes": [
+    "Monodon monoceros",
+    "narwhal",
+    "narwhal tusk",
+    "narwhals Arctic",
+    "narwhal surfacing",
+    "Throne Chair of Denmark Rosenborg",
+    "narwhal tusk spiral",
+    "Monodon monoceros pod"
+  ],
+  "titulo": "Esta ballena tiene un diente de tres metros en espiral",
+  "descripcion": "El colmillo del narval (Monodon monoceros) es un diente en espiral de hasta 3 metros. En Europa se vendió durante siglos como cuerno de unicornio, y el trono danés del castillo de Rosenborg está hecho con ellos.\n\n#narval #ballenas #artico #shorts",
+  "tags": [
+    "narval",
+    "Monodon monoceros",
+    "ballenas",
+    "artico",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "NO ES UN CUERNO",
+  "prompt_miniatura": "a narwhal with a long spiral tusk surfacing between Arctic sea ice floes",
+  "experimento": "cierre_suscripcion"
+}
