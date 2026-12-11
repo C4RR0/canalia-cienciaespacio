@@ -1,22 +1,22 @@
-# Enganche de los Shorts (datos del 2026-12-10)
+# Enganche de los Shorts (datos del 2026-12-11)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **49 %** (213.567 de 440.127).
-- Publicados en los últimos 7 días (3): **47 %**.
+- Canal (últimos 200 vídeos con datos): **48 %** (213.853 de 441.192).
+- Publicados en los últimos 7 días (5): **48 %**.
 
 ## Por tema
 
 | Tema | Enganche | Vistas | Vídeos |
 |---|---|---|---|
-| cuerpo_ciencia | 53 % | 2907 | 2 |
+| cuerpo_ciencia | 53 % | 2908 | 2 |
 | espacio | 53 % | 1317 | 1 |
-| animales | 49 % | 192035 | 87 |
-| lugares | 49 % | 88577 | 36 |
-| otros | 49 % | 97939 | 44 |
-| historia | 48 % | 15255 | 9 |
+| animales | 49 % | 194931 | 89 |
+| lugares | 49 % | 86098 | 34 |
+| otros | 49 % | 99824 | 45 |
+| historia | 47 % | 14001 | 8 |
 | habilidades | 46 % | 20364 | 12 |
-| parasitos | 46 % | 21733 | 9 |
+| parasitos | 46 % | 21749 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
@@ -29,8 +29,8 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 59 % | 2409 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
 | 58 % | 1898 | 19 s | animales | Esta rana esconde su sangre cuando duerme |
 | 58 % | 3318 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
-| 58 % | 2326 | 25 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
-| 57 % | 1922 | 13 s | animales | Este pájaro hace su nido con saliva y acaba en una sopa |
+| 58 % | 2327 | 25 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
+| 57 % | 1926 | 13 s | animales | Este pájaro hace su nido con saliva y acaba en una sopa |
 | 57 % | 5220 | 25 s | otros | Esta hembra tuvo crías sin ningún macho |
 
 ## Los 10 que MENOS retienen (≥800 vistas): evitar ese tipo de tema y gancho
@@ -45,5 +45,5 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 38 % | 1318 | 19 s | lugares | La isla llena de conejos donde fabricaban gas venenoso |
 | 38 % | 1259 | 20 s | animales | Esta araña caza peces más grandes que ella sin tejer tela |
 | 38 % | 1309 | 18 s | otros | El roedor más grande del mundo pesa como una persona |
-| 38 % | 1507 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
+| 38 % | 1508 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
 | 38 % | 1663 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
