@@ -1,0 +1,34 @@
+{
+  "id": "short_572_tren_mauritania",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En el Sáhara circula uno de los trenes más largos del mundo: puede medir más de dos kilómetros.\n\nCruza Mauritania, desde las minas de hierro de Zuérat hasta el puerto de Nuadibú. Son unos setecientos kilómetros de desierto.\n\nArrastra unos doscientos vagones de mineral y, a veces, un solo vagón de pasajeros.\n\nY aquí viene lo que me parece una locura: mucha gente no paga billete.\n\nSe suben a los vagones de carga y cruzan el desierto gratis, sentados encima del mineral, cubiertos de polvo.",
+  "queries_imagenes": [
+    "Mauritania Railway",
+    "Mauritania iron ore train",
+    "train du desert Mauritanie",
+    "Zouerat train",
+    "Nouadhibou train",
+    "SNIM train",
+    "Mauritania railway passengers",
+    "Choum Mauritania train"
+  ],
+  "titulo": "El tren de dos kilómetros donde se viaja sobre el hierro",
+  "descripcion": "El tren del mineral de hierro de Mauritania, entre Zuérat y Nuadibú, es uno de los más largos del mundo: más de 2 km. Mucha gente cruza el Sáhara gratis sentada encima del mineral.\n\n#mauritania #trenes #lugaresincreibles #shorts",
+  "tags": [
+    "tren de Mauritania",
+    "Mauritania Railway",
+    "Sahara",
+    "trenes",
+    "lugares increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "2 KM DE TREN",
+  "prompt_miniatura": "an extremely long freight train crossing the Sahara desert with people sitting on top of the ore wagons, dust and sunset",
+  "experimento": "control"
+}

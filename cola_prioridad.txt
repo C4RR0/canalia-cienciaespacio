@@ -609,3 +609,16 @@ short_562_nictibio_ojos
 short_565_rotifero_24000
 short_563_lemur_olores
 short_566_nina_correo
+# 2026-12-12: tanda 567-578 (rutina automática), 5:1
+short_567_tiburon_nicole
+short_570_bagre_mekong
+short_568_tortuga_pintada
+short_577_tiburon_charretera
+short_569_ballena_franca
+short_572_tren_mauritania
+short_571_pardela_sombria
+short_574_rana_toro_africana
+short_573_ganga_agua
+short_575_grillo_topo
+short_576_raton_espinoso
+short_578_paso_dyatlov

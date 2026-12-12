@@ -1,0 +1,34 @@
+{
+  "id": "short_574_rana_toro_africana",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta rana cava canales en el barro para que sus renacuajos no se queden sin agua.\n\nEs la rana toro africana, que puede pesar más de un kilo.\n\nCon las lluvias, la hembra pone miles de huevos en charcas poco profundas. El padre se queda vigilando.\n\nPero si la charca empieza a secarse, el macho excava un canal hasta agua más profunda, y los renacuajos lo siguen.\n\nY esto me parece de película: pasa gran parte del año enterrado, dormido dentro de un capullo.",
+  "queries_imagenes": [
+    "Pyxicephalus adspersus",
+    "African bullfrog",
+    "African bullfrog male",
+    "giant pyxie frog",
+    "Pyxicephalus adspersus tadpoles",
+    "African bullfrog in water",
+    "Pyxicephalus",
+    "bullfrog Pyxicephalus pond"
+  ],
+  "titulo": "Esta rana excava canales para salvar a sus renacuajos",
+  "descripcion": "El macho de la rana toro africana (Pyxicephalus adspersus) vigila a sus renacuajos y, si la charca se seca, excava un canal hasta agua más profunda. Pasa la estación seca enterrado dentro de un capullo.\n\n#ranatoro #ranas #animales #shorts",
+  "tags": [
+    "rana toro africana",
+    "Pyxicephalus adspersus",
+    "ranas",
+    "anfibios",
+    "animales increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL PADRE QUE CAVA",
+  "prompt_miniatura": "a huge green African bullfrog sitting in a muddy drying pond surrounded by tadpoles",
+  "experimento": "control"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_569_ballena_franca",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este animal tiene los testículos más grandes del planeta: juntos pueden pesar casi una tonelada.\n\nEs la ballena franca austral, y no los tiene así por casualidad.\n\nCuando una hembra está lista, varios machos la rodean a la vez. Uno esperaría una pelea brutal.\n\nPero casi no se pelean. La competición ocurre dentro de la hembra, y gana el que más esperma aporta.\n\nSinceramente, es la forma más pacífica y más rara de ganar que he oído nunca. Si te van los récords raros, aquí tienes muchos más.",
+  "queries_imagenes": [
+    "Eubalaena australis",
+    "southern right whale",
+    "southern right whale breaching",
+    "southern right whale Peninsula Valdes",
+    "southern right whale tail",
+    "southern right whale calf",
+    "right whale callosities",
+    "Eubalaena australis Hermanus"
+  ],
+  "titulo": "Este animal tiene los testículos más grandes del planeta",
+  "descripcion": "La ballena franca austral (Eubalaena australis) tiene los testículos más grandes del reino animal: juntos pueden rozar la tonelada. Los machos compiten sin apenas pelear, mediante el esperma.\n\n#ballenas #ballenafranca #animales #shorts",
+  "tags": [
+    "ballena franca austral",
+    "Eubalaena australis",
+    "ballenas",
+    "records animales",
+    "animales increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "CASI UNA TONELADA",
+  "prompt_miniatura": "a huge southern right whale surfacing in calm ocean water next to a small boat for scale",
+  "experimento": "cierre_suscripcion"
+}

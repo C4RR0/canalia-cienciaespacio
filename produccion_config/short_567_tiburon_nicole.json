@@ -1,0 +1,34 @@
+{
+  "id": "short_567_tiburon_nicole",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este tiburón blanco cruzó el océano Índico y volvió a casa: unos veinte mil kilómetros en menos de nueve meses.\n\nLos científicos la llamaron Nicole, por Nicole Kidman. En dos mil tres le pusieron un localizador en Sudáfrica.\n\nEn noventa y nueve días llegó a Australia. Fue la primera vez que se pudo seguir a un tiburón blanco cruzando un océano.\n\nY esto me parece precioso: meses después apareció en Sudáfrica. La reconocieron por su aleta, única como una huella dactilar. Sígueme para más viajes imposibles.",
+  "queries_imagenes": [
+    "Carcharodon carcharias",
+    "great white shark",
+    "great white shark dorsal fin",
+    "white shark Gansbaai",
+    "great white shark South Africa",
+    "Carcharodon carcharias surface",
+    "great white shark swimming",
+    "Exmouth Gulf Western Australia"
+  ],
+  "titulo": "Este tiburón nadó 20.000 km en nueve meses y volvió a casa",
+  "descripcion": "Nicole, una hembra de tiburón blanco (Carcharodon carcharias) marcada en Sudáfrica en 2003, llegó a Australia en 99 días y volvió a Sudáfrica: unos 20.000 km en menos de nueve meses. La reconocieron por la forma de su aleta dorsal.\n\n#tiburonblanco #tiburones #animales #shorts",
+  "tags": [
+    "tiburon blanco",
+    "Carcharodon carcharias",
+    "migracion",
+    "tiburones",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "20.000 KM Y VOLVIÓ",
+  "prompt_miniatura": "a great white shark swimming near the surface of a deep blue ocean, dorsal fin cutting the water, dramatic light",
+  "experimento": "cierre_suscripcion"
+}

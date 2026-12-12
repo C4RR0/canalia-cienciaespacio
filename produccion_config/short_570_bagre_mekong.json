@@ -1,0 +1,34 @@
+{
+  "id": "short_570_bagre_mekong",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En dos mil cinco, unos pescadores de Tailandia sacaron del río Mekong un pez de doscientos noventa y tres kilos.\n\nEra un bagre gigante del Mekong, y se convirtió en el pez de agua dulce más grande jamás registrado.\n\nLo curioso es que este gigante no tiene dientes: de adulto come sobre todo algas y plantas.\n\nA mí me encanta que el monstruo del río sea vegetariano.\n\nPero en dos mil veintidós, en ese mismo río, apareció algo aún mayor: una raya de trescientos kilos.",
+  "queries_imagenes": [
+    "Pangasianodon gigas",
+    "Mekong giant catfish",
+    "Mekong giant catfish aquarium",
+    "giant freshwater stingray",
+    "Urogymnus polylepis",
+    "Mekong River Chiang Khong",
+    "Mekong River Stung Treng",
+    "Mekong River fishermen"
+  ],
+  "titulo": "El pez gigante de 293 kilos que no tiene ni un diente",
+  "descripcion": "En 2005 se pescó en Tailandia un bagre gigante del Mekong (Pangasianodon gigas) de 293 kg, récord de pez de agua dulce durante años. De adulto no tiene dientes y come algas. En 2022, en el mismo río, apareció una raya de agua dulce de 300 kg.\n\n#peces #rioMekong #animales #shorts",
+  "tags": [
+    "bagre gigante del Mekong",
+    "Pangasianodon gigas",
+    "peces gigantes",
+    "rio Mekong",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "293 KILOS SIN DIENTES",
+  "prompt_miniatura": "a giant grey catfish as long as a man held by fishermen on a wooden boat on a wide brown river",
+  "experimento": "control"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_571_pardela_sombria",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro pesa menos de un kilo y cada año recorre unos sesenta y cuatro mil kilómetros.\n\nEs la pardela sombría. Cría en Nueva Zelanda y luego cruza todo el Pacífico.\n\nUnos científicos le pusieron localizadores y vieron su ruta: un enorme ocho que llega hasta Japón, Alaska o California, siguiendo la comida.\n\nDespués vuelve a su colonia.\n\nY lo que me deja sin palabras: todo ese viaje lo hace en unos doscientos días. Sígueme, que de récords así voy sobrado.",
+  "queries_imagenes": [
+    "Ardenna grisea",
+    "sooty shearwater",
+    "sooty shearwater flight",
+    "Puffinus griseus",
+    "sooty shearwater flock",
+    "sooty shearwater New Zealand",
+    "shearwater over ocean",
+    "Ardenna grisea at sea"
+  ],
+  "titulo": "Este pájaro de menos de un kilo vuela 64.000 km al año",
+  "descripcion": "La pardela sombría (Ardenna grisea) cría en Nueva Zelanda y recorre unos 64.000 km cada año en un gran ocho por el Pacífico hasta Japón, Alaska o California, en unos 200 días.\n\n#aves #migracion #animales #shorts",
+  "tags": [
+    "pardela sombria",
+    "Ardenna grisea",
+    "migracion de aves",
+    "aves marinas",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "64.000 KM CADA AÑO",
+  "prompt_miniatura": "a dark seabird gliding low over huge Pacific ocean waves at sunset",
+  "experimento": "cierre_suscripcion"
+}

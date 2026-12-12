@@ -1,0 +1,34 @@
+{
+  "id": "short_576_raton_espinoso",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este ratón puede perder trozos enormes de piel para escapar de un depredador, y le vuelven a crecer.\n\nEs el ratón espinoso africano. Su piel es tan frágil que se rompe con muy poca fuerza.\n\nSi algo lo atrapa, la piel cede y el ratón huye.\n\nEn casi todos los mamíferos, algo así deja cicatriz. Pero a él le sale piel nueva, con pelo incluido.\n\nSinceramente, me parece un superpoder de cómic. Y si tiene un agujero en la oreja, también se le cierra del todo.",
+  "queries_imagenes": [
+    "Acomys cahirinus",
+    "African spiny mouse",
+    "Acomys",
+    "Cairo spiny mouse",
+    "spiny mouse",
+    "Acomys dimidiatus",
+    "Acomys kempi",
+    "Acomys russatus"
+  ],
+  "titulo": "Este ratón pierde la piel al escapar y le vuelve a crecer",
+  "descripcion": "El ratón espinoso africano (Acomys) tiene una piel tan frágil que se suelta al atraparlo, y luego la regenera sin cicatriz y con pelo. También cierra por completo agujeros en las orejas.\n\n#ratonespinoso #regeneracion #animales #shorts",
+  "tags": [
+    "raton espinoso",
+    "Acomys",
+    "regeneracion",
+    "mamiferos",
+    "animales increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SE REGENERA ENTERO",
+  "prompt_miniatura": "a small brown spiny mouse with big ears on sandy rocks, looking at the camera",
+  "experimento": "control"
+}

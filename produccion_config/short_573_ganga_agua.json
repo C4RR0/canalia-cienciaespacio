@@ -1,0 +1,34 @@
+{
+  "id": "short_573_ganga_agua",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro vuela decenas de kilómetros para llevar agua a sus crías empapada en sus plumas.\n\nEs la ganga, un ave de desiertos y estepas. Sus polluelos nacen lejos del agua.\n\nPor eso el macho va a la charca, se mete hasta la barriga.\n\nSus plumas del vientre retienen el agua como una esponja, y al volver los polluelos beben directamente de ellas.\n\nPara mí es el padre más currante del mundo animal. Y en España viven dos especies. Sígueme para conocer más vecinos así.",
+  "queries_imagenes": [
+    "Pterocles",
+    "sandgrouse",
+    "Pterocles alchata",
+    "Pterocles orientalis",
+    "Namaqua sandgrouse",
+    "Pterocles namaqua drinking",
+    "sandgrouse waterhole",
+    "sandgrouse chicks"
+  ],
+  "titulo": "Este pájaro moja sus plumas para dar de beber a sus crías",
+  "descripcion": "El macho de la ganga (Pterocles) moja las plumas del vientre en charcas lejanas y vuelve volando para que sus polluelos beban de ellas. En España viven la ganga ibérica y la ganga ortega.\n\n#ganga #aves #animales #shorts",
+  "tags": [
+    "ganga",
+    "Pterocles",
+    "ganga iberica",
+    "ganga ortega",
+    "aves",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "LES LLEVA EL AGUA ASÍ",
+  "prompt_miniatura": "a sandgrouse bird standing belly-deep in a desert waterhole soaking its feathers, golden light",
+  "experimento": "cierre_suscripcion"
+}

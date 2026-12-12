@@ -1,0 +1,34 @@
+{
+  "id": "short_568_tortuga_pintada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta tortuga pasa más de tres meses bajo el hielo sin respirar ni una vez.\n\nEs la tortuga pintada, de Norteamérica. Cuando su charca se congela, se queda en el fondo, en agua helada y casi sin oxígeno.\n\nCualquier otro reptil se ahogaría. Ella baja su ritmo al mínimo y espera.\n\nPero hay un problema: sin oxígeno, su cuerpo se va llenando de ácido.\n\nY su solución me parece la más ingeniosa del mundo animal: su caparazón suelta minerales que neutralizan ese ácido. Lleva el antiácido puesto.",
+  "queries_imagenes": [
+    "Chrysemys picta",
+    "painted turtle",
+    "Chrysemys picta bellii",
+    "painted turtle basking",
+    "painted turtle pond",
+    "eastern painted turtle",
+    "painted turtle shell",
+    "frozen pond winter"
+  ],
+  "titulo": "Esta tortuga aguanta más de tres meses sin respirar",
+  "descripcion": "La tortuga pintada (Chrysemys picta) puede pasar más de tres meses bajo el hielo, en agua sin oxígeno. Su caparazón libera minerales que neutralizan el ácido que se acumula en su cuerpo.\n\n#tortugapintada #tortugas #animales #shorts",
+  "tags": [
+    "tortuga pintada",
+    "Chrysemys picta",
+    "tortugas",
+    "animales increibles",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "3 MESES SIN AIRE",
+  "prompt_miniatura": "a colorful painted turtle resting at the bottom of a frozen pond under a layer of ice, blue cold light",
+  "experimento": "control"
+}

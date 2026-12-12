@@ -1,0 +1,34 @@
+{
+  "id": "short_575_grillo_topo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este insecto excava su propio megáfono bajo tierra para que las hembras lo oigan desde lejos.\n\nEs el grillo topo, al que en muchos pueblos de España llaman alacrán cebollero. Excava con patas como palas.\n\nEl macho canta para atraer pareja, pero es pequeño y su canto no llega lejos.\n\nPor eso cava la entrada de su galería con forma de trompeta, y esa galería multiplica la potencia de su canto.\n\nA mí me parece ingeniería de primera. Aquí tienes muchos más bichos así de listos.",
+  "queries_imagenes": [
+    "Gryllotalpa gryllotalpa",
+    "mole cricket",
+    "European mole cricket",
+    "Gryllotalpa",
+    "mole cricket front legs",
+    "Gryllotalpa digging",
+    "mole cricket burrow",
+    "Gryllotalpidae"
+  ],
+  "titulo": "Este bicho construye un megáfono bajo tierra para ligar",
+  "descripcion": "El grillo topo o alacrán cebollero (Gryllotalpa gryllotalpa) excava la entrada de su galería con forma de trompeta, y la galería amplifica su canto para atraer a las hembras.\n\n#grillotopo #insectos #animales #shorts",
+  "tags": [
+    "grillo topo",
+    "Gryllotalpa gryllotalpa",
+    "alacran cebollero",
+    "insectos",
+    "animales increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SU CASA ES UN ALTAVOZ",
+  "prompt_miniatura": "a mole cricket with shovel-like front legs at the trumpet-shaped entrance of its burrow in moist soil, close-up",
+  "experimento": "cierre_suscripcion"
+}

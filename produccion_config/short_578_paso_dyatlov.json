@@ -1,0 +1,34 @@
+{
+  "id": "short_578_paso_dyatlov",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En mil novecientos cincuenta y nueve, nueve montañeros rajaron su tienda desde dentro y huyeron de noche por la nieve, casi descalzos.\n\nEran expertos, liderados por Ígor Diátlov, en los montes Urales. Ninguno volvió.\n\nDurante sesenta años hubo teorías para todo: pruebas militares, yetis, extraterrestres.\n\nEn dos mil veintiuno, dos científicos de Suiza propusieron la explicación más sólida: un pequeño alud sobre la tienda.\n\nY lo que me parece increíble es cómo lo comprobaron: con una simulación de nieve inspirada en la película Frozen.",
+  "queries_imagenes": [
+    "Dyatlov Pass incident",
+    "Dyatlov Pass",
+    "Igor Dyatlov",
+    "Dyatlov group tent 1959",
+    "Kholat Syakhl",
+    "Dyatlov Pass memorial",
+    "Northern Ural mountains winter",
+    "Dyatlov expedition 1959"
+  ],
+  "titulo": "Nueve montañeros huyeron descalzos de su tienda de noche",
+  "descripcion": "En 1959, nueve montañeros liderados por Ígor Diátlov abandonaron su tienda en los Urales y ninguno sobrevivió. En 2021, un estudio explicó el suceso con un pequeño alud, usando una simulación de nieve inspirada en la de Frozen.\n\n#pasodiatlov #misterios #historia #shorts",
+  "tags": [
+    "Paso Diatlov",
+    "Dyatlov Pass",
+    "misterios",
+    "historia",
+    "Urales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "NADIE SABÍA POR QUÉ",
+  "prompt_miniatura": "an abandoned torn tent half buried in snow on a dark mountain slope at night, Ural mountains, 1950s photo style",
+  "experimento": "control"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_577_tiburon_charretera",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este tiburón camina con sus aletas de una charca a otra cuando baja la marea.\n\nEs el tiburón charretera, de los arrecifes de Australia.\n\nCuando el mar se retira, queda atrapado en charcas calientes con muy poco oxígeno.\n\nÉl reduce el latido de su corazón y aguanta. Y si la charca no le sirve, se va andando.\n\nYo pensaba que esto era único. Pero en dos mil veinte se describieron cuatro especies nuevas de tiburones que caminan. Sígueme para más peces que rompen las reglas.",
+  "queries_imagenes": [
+    "Hemiscyllium ocellatum",
+    "epaulette shark",
+    "epaulette shark walking",
+    "epaulette shark reef",
+    "Hemiscyllium",
+    "walking shark",
+    "epaulette shark aquarium",
+    "Hemiscyllium halmahera"
+  ],
+  "titulo": "El tiburón que camina por el arrecife cuando baja la marea",
+  "descripcion": "El tiburón charretera (Hemiscyllium ocellatum) camina con sus aletas entre charcas cuando baja la marea y aguanta con muy poco oxígeno. En 2020 se describieron cuatro especies nuevas de tiburones caminantes.\n\n#tiburones #oceano #animales #shorts",
+  "tags": [
+    "tiburon charretera",
+    "Hemiscyllium ocellatum",
+    "tiburones",
+    "peces",
+    "animales increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "UN TIBURÓN CON PATAS",
+  "prompt_miniatura": "a small spotted shark walking on its fins across a shallow coral reef tide pool",
+  "experimento": "cierre_suscripcion"
+}
