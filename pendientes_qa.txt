@@ -4,7 +4,6 @@ short_576_raton_espinoso
 short_578_paso_dyatlov
 short_580_foca_capuchina
 short_583_pavon_nocturno
-short_585_herrerillo_leche
 short_586_avispa_caras
 short_587_arana_embudo
 short_588_abejaruco_aguijon
