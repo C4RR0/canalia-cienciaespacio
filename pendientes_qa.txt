@@ -5,7 +5,6 @@ short_578_paso_dyatlov
 short_580_foca_capuchina
 short_583_pavon_nocturno
 short_586_avispa_caras
-short_587_arana_embudo
 short_588_abejaruco_aguijon
 short_589_elefante_coreano
 short_590_ryugyong_hotel
