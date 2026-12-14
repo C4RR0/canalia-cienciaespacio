@@ -2,7 +2,6 @@ short_556_opah_sangre_caliente
 short_574_rana_toro_africana
 short_576_raton_espinoso
 short_578_paso_dyatlov
-short_579_chocha_lenta
 short_580_foca_capuchina
 short_581_rorcual_canto
 short_582_reyezuelo_folio
