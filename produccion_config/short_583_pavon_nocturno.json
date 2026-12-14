@@ -1,0 +1,34 @@
+{
+  "id": "short_583_pavon_nocturno",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "La polilla más grande de Europa mide hasta quince centímetros de ala a ala. Y vive en España.\n\nEs el gran pavón nocturno. De adulta no tiene boca funcional: vive unos días para buscar pareja.\n\nUna vida para una sola cita. A mí me parece tan triste como romántico.\n\nUna hembra salió del capullo en el estudio del naturalista Jean Henri Fabre.\n\nHoras después, decenas de machos entraron por las ventanas buscándola. La habían olido desde lejos.\n\nSi te ha sorprendido, sígueme.",
+  "queries_imagenes": [
+    "Saturnia pyri",
+    "giant peacock moth",
+    "Saturnia pyri male",
+    "Saturnia pyri antennae",
+    "giant peacock moth wings",
+    "Saturnia pyri caterpillar",
+    "Saturnia pyri cocoon",
+    "Jean-Henri Fabre"
+  ],
+  "titulo": "Esta polilla de España es la más grande de Europa",
+  "descripcion": "El gran pavón nocturno (Saturnia pyri) es la polilla más grande de Europa: hasta 15 cm de envergadura. El naturalista Fabre vio cómo decenas de machos invadían su casa atraídos por una sola hembra.\n\n#granpavon #polillas #insectos #shorts",
+  "tags": [
+    "gran pavon nocturno",
+    "polillas",
+    "insectos de españa",
+    "records animales",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS GRANDE QUE TU MANO",
+  "prompt_miniatura": "a giant moth with eye spots on its wings resting on a stone wall at night, lamp light",
+  "experimento": "cierre_suscripcion"
+}

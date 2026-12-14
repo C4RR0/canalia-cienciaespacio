@@ -1,0 +1,35 @@
+{
+  "id": "short_590_ryugyong_hotel",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En Corea del Norte hay un hotel de ciento cinco plantas que lleva casi cuarenta años sin huéspedes.\n\nEs el hotel Ryugyong, en Pionyang. Se empezó en mil novecientos ochenta y siete para ser el más alto del mundo.\n\nCayó la Unión Soviética, se acabó el dinero y las obras pararon.\n\nDurante dieciséis años fue una pirámide de hormigón con una grúa oxidada encima.\n\nPara mí, el edificio más extraño del planeta.\n\nHoy está cubierto de cristal y se ilumina. Pero por dentro, que se sepa, sigue vacío.",
+  "queries_imagenes": [
+    "Ryugyong Hotel",
+    "Ryugyong Hotel Pyongyang",
+    "Ryugyong Hotel construction",
+    "Ryugyong Hotel night",
+    "Ryugyong Hotel 2012",
+    "Pyongyang skyline",
+    "Ryugyong Hotel crane",
+    "Ryugyong Hotel glass facade"
+  ],
+  "titulo": "El hotel de 105 plantas que nunca ha tenido un huésped",
+  "descripcion": "El hotel Ryugyong de Pionyang (Corea del Norte), de 105 plantas y 330 metros, se empezó en 1987, estuvo parado 16 años y, que se sepa, nunca ha abierto.\n\n#ryugyong #coreadelnorte #lugaresincreibles #shorts",
+  "tags": [
+    "hotel ryugyong",
+    "corea del norte",
+    "pionyang",
+    "lugares increibles",
+    "edificios abandonados",
+    "historias increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE HA DORMIDO AQUÍ",
+  "prompt_miniatura": "a giant pyramid-shaped skyscraper with a rusty crane on top over a grey city skyline",
+  "experimento": "control"
+}

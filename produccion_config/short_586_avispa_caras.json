@@ -1,0 +1,34 @@
+{
+  "id": "short_586_avispa_caras",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta avispa reconoce la cara de cada una de sus compañeras de nido, como tú a tus amigos.\n\nEs una avispa papelera de Norteamérica, y cada una tiene en la cara un dibujo distinto.\n\nEn sus nidos, varias hembras se pelean por ser la reina. Recordar quién te ganó ahorra peleas.\n\nLa científica Elizabeth Tibbetts quiso comprobarlo, y les pintó la cara a algunas.\n\nY el resultado me parece casi humano.\n\nAl volver al nido, las demás las trataban como a extrañas y las recibían con agresividad.",
+  "queries_imagenes": [
+    "Polistes fuscatus",
+    "Polistes fuscatus face",
+    "Polistes fuscatus nest",
+    "northern paper wasp",
+    "paper wasp nest",
+    "Polistes fuscatus queen",
+    "paper wasp face closeup",
+    "Polistes nest comb"
+  ],
+  "titulo": "Esta avispa reconoce la cara de cada compañera",
+  "descripcion": "La avispa papelera Polistes fuscatus reconoce a cada compañera por el dibujo de su cara; si se lo pintan, las demás la tratan como a una extraña.\n\n#avispas #insectos #animalesinteligentes #shorts",
+  "tags": [
+    "avispa papelera",
+    "avispas",
+    "insectos",
+    "animales inteligentes",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "RECUERDA TU CARA",
+  "prompt_miniatura": "close-up of a paper wasp face with yellow and brown markings on a paper nest",
+  "experimento": "control"
+}

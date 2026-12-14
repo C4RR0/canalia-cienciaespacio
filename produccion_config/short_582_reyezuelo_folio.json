@@ -1,0 +1,34 @@
+{
+  "id": "short_582_reyezuelo_folio",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El pájaro más pequeño de Europa pesa unos cinco gramos, lo mismo que un folio. Y aun así cruza el mar del Norte.\n\nEs el reyezuelo sencillo. Cada otoño, muchos salen de Escandinavia y vuelan de noche sobre el mar, sin sitio donde posarse.\n\nYo no me imagino ese viaje con ese cuerpo.\n\nLlegan a la costa británica agotados, a menudo a la vez que las becadas.\n\nPor eso los pescadores creían que cruzaban el mar montados a lomos de ellas. Los llamaban pilotos de becada.",
+  "queries_imagenes": [
+    "Regulus regulus",
+    "goldcrest",
+    "goldcrest bird",
+    "goldcrest branch",
+    "Regulus regulus male",
+    "goldcrest hand",
+    "goldcrest conifer",
+    "Eurasian woodcock"
+  ],
+  "titulo": "El pájaro más pequeño de Europa pesa lo que un folio",
+  "descripcion": "El reyezuelo sencillo (Regulus regulus) es el pájaro más pequeño de Europa, con unos 5 gramos, y cada otoño muchos cruzan el mar del Norte.\n\n#reyezuelo #aves #migracion #shorts",
+  "tags": [
+    "reyezuelo sencillo",
+    "pajaros",
+    "migracion de aves",
+    "aves de europa",
+    "records animales",
+    "shorts"
+  ],
+  "hook_miniatura": "PESA COMO UN FOLIO",
+  "prompt_miniatura": "a tiny goldcrest bird with a yellow crest perched on a pine branch, fog over the sea behind",
+  "experimento": "control"
+}

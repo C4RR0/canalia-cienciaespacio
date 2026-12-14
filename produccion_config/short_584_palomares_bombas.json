@@ -1,0 +1,35 @@
+{
+  "id": "short_584_palomares_bombas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En mil novecientos sesenta y seis, cuatro bombas de hidrógeno cayeron sobre un pueblo de Almería.\n\nUn bombardero estadounidense chocó con su avión cisterna sobre Palomares.\n\nTres bombas cayeron en tierra. La cuarta se perdió en el mar.\n\nTardaron ochenta días en sacarla, gracias a un pescador que vio caer el paracaídas.\n\nPara calmar a todos, el ministro Fraga se bañó en la playa ante las cámaras.\n\nY lo que me deja helado: dos soltaron plutonio, y parte de aquellas tierras sigue vallada hoy.",
+  "queries_imagenes": [
+    "Palomares incident",
+    "Palomares Almeria",
+    "B28 nuclear bomb",
+    "Palomares hydrogen bomb recovery",
+    "Boeing B-52G Stratofortress",
+    "DSV Alvin",
+    "KC-135 Stratotanker refueling B-52",
+    "Cuevas del Almanzora"
+  ],
+  "titulo": "El pueblo de España donde cayeron cuatro bombas nucleares",
+  "descripcion": "El 17 de enero de 1966 un B-52 chocó con su avión cisterna sobre Palomares (Almería) y cayeron cuatro bombas de hidrógeno. La del mar tardó 80 días en recuperarse.\n\n#palomares #historiadeespaña #guerrafria #shorts",
+  "tags": [
+    "palomares",
+    "bombas de palomares",
+    "historia de españa",
+    "guerra fria",
+    "almeria",
+    "historias increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "CAYERON 4 BOMBAS",
+  "prompt_miniatura": "a 1960s Spanish fishing village on the coast with a white parachute falling into the sea, bomber plane in the sky",
+  "experimento": "control"
+}

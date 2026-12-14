@@ -1,0 +1,35 @@
+{
+  "id": "short_581_rorcual_canto",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El canto de esta ballena es tan potente que atraviesa el fondo del mar y se mete en la roca.\n\nEs el rorcual común, el segundo animal más grande del planeta.\n\nUnos sismólogos pusieron sensores en el Pacífico para estudiar terremotos. Pero se colaba un ruido grave: ballenas.\n\nY lo que me parece genial es que, en vez de borrarlo, lo aprovecharon.\n\nSu eco les dejó ver capas de roca a más de dos kilómetros bajo el fondo.\n\nSi te gustan estas sorpresas, el canal está lleno.",
+  "queries_imagenes": [
+    "Balaenoptera physalus",
+    "fin whale",
+    "fin whale surfacing",
+    "fin whale blow",
+    "fin whale aerial",
+    "Balaenoptera physalus Mediterranean",
+    "ocean bottom seismometer",
+    "fin whale swimming"
+  ],
+  "titulo": "El canto de esta ballena atraviesa el fondo del mar",
+  "descripcion": "Los cantos del rorcual común (Balaenoptera physalus), el segundo animal más grande del planeta, se usaron en 2021 para ver capas de roca a más de 2 km bajo el fondo del Pacífico.\n\n#rorcualcomun #ballenas #oceano #shorts",
+  "tags": [
+    "rorcual comun",
+    "ballenas",
+    "canto de ballena",
+    "oceano",
+    "records animales",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SU CANTO ATRAVIESA ROCA",
+  "prompt_miniatura": "a huge fin whale swimming over the dark ocean floor, sound waves going down into layers of rock",
+  "experimento": "cierre_suscripcion"
+}

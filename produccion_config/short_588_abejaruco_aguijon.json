@@ -1,0 +1,34 @@
+{
+  "id": "short_588_abejaruco_aguijon",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro caza abejas al vuelo y les quita el aguijón antes de tragárselas.\n\nEs el abejaruco, y cada verano llena de colores el campo español.\n\nLa atrapa en el aire, vuelve a su rama y la frota contra la madera hasta que suelta el aguijón y el veneno. Solo entonces se la traga.\n\nPara mí, es el pájaro más bonito de España.\n\nY su nido es un túnel de hasta metro y medio que excava él mismo en un talud de tierra.",
+  "queries_imagenes": [
+    "Merops apiaster",
+    "European bee-eater",
+    "European bee-eater with bee",
+    "Merops apiaster bee",
+    "bee-eater perch",
+    "Merops apiaster colony",
+    "bee-eater nest burrow",
+    "Merops apiaster flight"
+  ],
+  "titulo": "Este pájaro caza abejas y les quita el aguijón",
+  "descripcion": "El abejaruco europeo (Merops apiaster) caza abejas en vuelo y las golpea y frota contra una rama para quitarles el aguijón y el veneno antes de tragárselas.\n\n#abejaruco #avesdeespaña #naturaleza #shorts",
+  "tags": [
+    "abejaruco",
+    "aves de españa",
+    "pajaros",
+    "abejas",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SIN AGUIJÓN",
+  "prompt_miniatura": "a colorful bee-eater bird on a branch holding a bee in its beak, warm summer light",
+  "experimento": "control"
+}

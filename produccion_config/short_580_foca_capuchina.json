@@ -1,0 +1,34 @@
+{
+  "id": "short_580_foca_capuchina",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta cría de foca dobla su peso en solo cuatro días. Y entonces su madre se marcha.\n\nEs la foca capuchina, y tiene la lactancia más corta de todos los mamíferos.\n\nLa madre pare sobre hielo a la deriva, que puede romperse en cualquier momento.\n\nPor eso su leche tiene más grasa que la nata: la cría engorda siete kilos al día.\n\nA mí me parece una crianza durísima, pero perfecta.\n\nY el padre, mientras, infla un globo rojo que le sale por la nariz.",
+  "queries_imagenes": [
+    "Cystophora cristata",
+    "hooded seal",
+    "hooded seal pup",
+    "hooded seal ice",
+    "hooded seal male",
+    "Cystophora cristata pup",
+    "hooded seal nasal sac",
+    "Arctic pack ice seal"
+  ],
+  "titulo": "Esta foca da de mamar solo 4 días y luego se marcha",
+  "descripcion": "La foca capuchina (Cystophora cristata) tiene la lactancia más corta de los mamíferos: unos 4 días, en los que la cría dobla su peso.\n\n#focacapuchina #artico #animalescuriosos #shorts",
+  "tags": [
+    "foca capuchina",
+    "focas",
+    "animales del artico",
+    "records animales",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SOLO 4 DÍAS",
+  "prompt_miniatura": "a fat seal pup lying alone on drifting Arctic sea ice, mother swimming away in the background",
+  "experimento": "control"
+}

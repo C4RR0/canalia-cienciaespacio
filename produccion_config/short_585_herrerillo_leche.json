@@ -1,0 +1,34 @@
+{
+  "id": "short_585_herrerillo_leche",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro aprendió a abrir botellas de leche, y el truco se extendió por todo un país.\n\nPasó en Inglaterra, donde el lechero dejaba las botellas en la puerta.\n\nEn mil novecientos veintiuno vieron a unos herrerillos romper la tapa y beber.\n\nLos demás los imitaron, y en pocos años lo hacían por toda Gran Bretaña.\n\nPara mí es lo más parecido a una moda viral en la naturaleza.\n\nY no buscaban la leche: solo la nata que flotaba arriba.\n\nSígueme: hay animales aún más listos.",
+  "queries_imagenes": [
+    "Cyanistes caeruleus",
+    "Eurasian blue tit",
+    "blue tit milk bottle",
+    "blue tit perched",
+    "Cyanistes caeruleus feeding",
+    "milk bottles doorstep",
+    "blue tit garden",
+    "great tit milk bottle"
+  ],
+  "titulo": "Este pájaro aprendió a abrir botellas de leche",
+  "descripcion": "Desde 1921, los herrerillos (Cyanistes caeruleus) de Gran Bretaña aprendieron a abrir las botellas de leche de las puertas para beber la nata, y la costumbre se extendió por todo el país.\n\n#herrerillo #aves #animalesinteligentes #shorts",
+  "tags": [
+    "herrerillo",
+    "pajaros listos",
+    "aves",
+    "animales inteligentes",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ROBABA EN TU PUERTA",
+  "prompt_miniatura": "a small blue and yellow bird pecking through the foil cap of a glass milk bottle on a doorstep",
+  "experimento": "cierre_suscripcion"
+}

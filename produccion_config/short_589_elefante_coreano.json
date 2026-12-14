@@ -1,0 +1,34 @@
+{
+  "id": "short_589_elefante_coreano",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este elefante aprendió a decir cinco palabras en coreano, y los coreanos le entienden.\n\nSe llama Koshik, de un zoo de Corea del Sur.\n\nPara lograrlo, se mete la punta de la trompa en la boca y modula el sonido.\n\nDice hola, siéntate, no, túmbate y bien.\n\nYo llevo años con el inglés y no sueno tan natural.\n\nY los científicos creen saber por qué: de joven pasó años como único elefante del zoo, rodeado solo de humanos.\n\nSi te ha tocado la fibra, aquí hay más.",
+  "queries_imagenes": [
+    "Elephas maximus",
+    "Asian elephant",
+    "Asian elephant trunk mouth",
+    "Everland",
+    "Asian elephant zoo",
+    "Elephas maximus calf",
+    "Asian elephant trunk closeup",
+    "Asian elephant keeper"
+  ],
+  "titulo": "El elefante que aprendió a hablar coreano con la trompa",
+  "descripcion": "Koshik, un elefante asiático de un zoo de Corea del Sur, imita cinco palabras en coreano metiéndose la trompa en la boca. Pasó años como único elefante del zoo.\n\n#elefantes #animalesinteligentes #corea #shorts",
+  "tags": [
+    "koshik",
+    "elefante asiatico",
+    "elefantes",
+    "animales inteligentes",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "HABLA COREANO",
+  "prompt_miniatura": "an Asian elephant in a zoo putting the tip of its trunk inside its mouth, a keeper listening nearby",
+  "experimento": "cierre_suscripcion"
+}

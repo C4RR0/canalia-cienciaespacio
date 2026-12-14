@@ -622,3 +622,16 @@ short_573_ganga_agua
 short_575_grillo_topo
 short_576_raton_espinoso
 short_578_paso_dyatlov
+# 2026-12-14: tanda 579-590 (rutina automática), 5:1
+short_579_chocha_lenta
+short_580_foca_capuchina
+short_581_rorcual_canto
+short_585_herrerillo_leche
+short_582_reyezuelo_folio
+short_584_palomares_bombas
+short_586_avispa_caras
+short_583_pavon_nocturno
+short_587_arana_embudo
+short_589_elefante_coreano
+short_588_abejaruco_aguijon
+short_590_ryugyong_hotel

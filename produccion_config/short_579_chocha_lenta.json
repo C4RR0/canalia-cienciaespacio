@@ -1,0 +1,34 @@
+{
+  "id": "short_579_chocha_lenta",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El pájaro que vuela más despacio del mundo va a ocho kilómetros por hora: más lento que tú trotando.\n\nEs la chocha americana, prima de la becada.\n\nY para mí tiene el cortejo más elegante del bosque: sube en espiral al atardecer y baja en zigzag.\n\nPero lo que la ha hecho famosa en internet es su forma de andar: se balancea adelante y atrás, como si bailara.\n\nSi te ha sacado una sonrisa, quédate: aquí hay más.",
+  "queries_imagenes": [
+    "Scolopax minor",
+    "American woodcock",
+    "American woodcock walking",
+    "Scolopax minor ground",
+    "American woodcock flight",
+    "American woodcock eye",
+    "American woodcock forest floor",
+    "Scolopax minor bird"
+  ],
+  "titulo": "El pájaro que vuela más despacio va a 8 km por hora",
+  "descripcion": "La chocha americana (Scolopax minor) tiene el vuelo más lento medido en un ave, unos 8 km/h, y se ha hecho famosa por su forma de caminar balanceándose.\n\n#chochaamericana #aves #animalescuriosos #shorts",
+  "tags": [
+    "chocha americana",
+    "becada",
+    "aves raras",
+    "records animales",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS LENTO QUE TÚ",
+  "prompt_miniatura": "an American woodcock walking on fallen leaves in a forest, rocking its body, soft morning light",
+  "experimento": "cierre_suscripcion"
+}

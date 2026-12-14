@@ -1,0 +1,34 @@
+{
+  "id": "short_587_arana_embudo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En Australia piden a la gente que atrape viva una de las arañas más peligrosas del mundo.\n\nEs la araña de embudo de Sídney. Desde que hay antídoto, en mil novecientos ochenta y uno, nadie ha muerto por ella.\n\nPero el antídoto se fabrica ordeñando arañas vivas. Por eso piden a los vecinos que las lleven.\n\nYo no me acercaría ni con un tarro.\n\nY lo más raro: a perros y gatos apenas les afecta. A los primates, como nosotros, sí.\n\nSi te ha erizado la piel, quédate.",
+  "queries_imagenes": [
+    "Atrax robustus",
+    "Sydney funnel-web spider",
+    "Atrax robustus male",
+    "funnel-web spider fangs",
+    "Sydney funnel-web spider burrow",
+    "Atrax robustus female",
+    "funnel-web spider venom milking",
+    "Australian Reptile Park"
+  ],
+  "titulo": "Esta araña es tan peligrosa que piden a la gente cazarla",
+  "descripcion": "Para fabricar el antídoto contra la araña de embudo de Sídney (Atrax robustus) hace falta veneno de arañas vivas, así que en Australia piden a la gente que las atrape y las entregue.\n\n#arañas #australia #animalespeligrosos #shorts",
+  "tags": [
+    "araña de embudo de sidney",
+    "arañas",
+    "australia",
+    "animales peligrosos",
+    "animales curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "PIDEN QUE LA CACES",
+  "prompt_miniatura": "a large glossy black spider in a glass jar held by a gloved hand, Australian garden background",
+  "experimento": "cierre_suscripcion"
+}
