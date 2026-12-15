@@ -3,6 +3,5 @@ short_574_rana_toro_africana
 short_578_paso_dyatlov
 short_580_foca_capuchina
 short_586_avispa_caras
-short_588_abejaruco_aguijon
 short_589_elefante_coreano
 short_590_ryugyong_hotel
