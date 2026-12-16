@@ -1,0 +1,34 @@
+{
+  "id": "short_602_cerro_potosi",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "Una sola montaña de Bolivia llenó de plata a todo un imperio, y hoy todavía se sigue excavando.\n\nEs el Cerro Rico de Potosí. Desde 1545 se sacó tanta plata que nació una expresión: vale un Potosí.\n\nEstá tan agujereada por dentro que su cima se ha hundido.\n\nAun así, miles de mineros siguen bajando cada día.\n\nY lo que más me impresiona es su ritual.\n\nAntes de entrar, le dejan hojas de coca y cigarros al Tío, el dueño del subsuelo.\n\nSi te gustan estos lugares, sígueme.",
+  "queries_imagenes": [
+    "Cerro Rico Potosi",
+    "Potosi Bolivia",
+    "Potosi mine",
+    "miners Cerro Rico",
+    "El Tio Potosi mine",
+    "Casa de la Moneda Potosi",
+    "Potosi city view",
+    "Cerro Rico mountain"
+  ],
+  "titulo": "La montaña que pagó un imperio y sigue llena de mineros",
+  "descripcion": "El Cerro Rico de Potosí (Bolivia) se explota desde 1545 y dio origen a la expresión «vale un Potosí». Hoy miles de mineros siguen entrando y dejan ofrendas al Tío.\n\n#potosi #bolivia #historia #shorts",
+  "tags": [
+    "cerro rico de potosi",
+    "potosi",
+    "bolivia",
+    "historia",
+    "lugares increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "LA MONTAÑA DE PLATA",
+  "prompt_miniatura": "a red barren mountain above an old colonial city at high altitude, a miner with a helmet lamp at a tunnel entrance",
+  "experimento": "cierre_suscripcion"
+}

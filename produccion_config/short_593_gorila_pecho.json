@@ -1,0 +1,34 @@
+{
+  "id": "short_593_gorila_pecho",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Cuando este animal se golpea el pecho, el sonido se oye a más de un kilómetro.\n\nEs el gorila de montaña. Y casi todo lo que creemos de ese gesto está mal.\n\nNo usa los puños: usa las manos ahuecadas.\n\nY no es solo una amenaza. Es un anuncio: sirve para atraer hembras y avisar a los rivales.\n\nY unos científicos en Ruanda descubrieron algo que me parece precioso.\n\nCuanto más grande es el macho, más grave suena su pecho.\n\nNo puede mentir sobre su tamaño.",
+  "queries_imagenes": [
+    "Gorilla beringei beringei",
+    "mountain gorilla silverback",
+    "gorilla chest beating",
+    "mountain gorilla Rwanda",
+    "Volcanoes National Park gorilla",
+    "silverback gorilla",
+    "mountain gorilla Bwindi",
+    "gorilla beating chest"
+  ],
+  "titulo": "Este simio se golpea el pecho y se le oye a un kilómetro",
+  "descripcion": "El gorila de montaña (Gorilla beringei beringei) se golpea el pecho con las manos ahuecadas y el sonido se oye a más de un kilómetro. Un estudio en Ruanda vio que los machos más grandes suenan más grave.\n\n#gorila #gorilademontaña #primates #shorts",
+  "tags": [
+    "gorila de montaña",
+    "gorila",
+    "primates",
+    "animales de africa",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE OYE A UN KILÓMETRO",
+  "prompt_miniatura": "a huge silverback gorilla beating its chest in a misty green rainforest",
+  "experimento": "control"
+}

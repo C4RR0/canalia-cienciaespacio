@@ -1,0 +1,34 @@
+{
+  "id": "short_597_rana_ojos_rojos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Estos renacuajos todavía no han nacido, pero si una serpiente ataca su huevo, escapan en segundos.\n\nSon de la rana de ojos rojos, de Centroamérica. Pone los huevos en hojas que cuelgan sobre una charca.\n\nAhí cazan las serpientes.\n\nPero en cuanto notan esas sacudidas, los embriones rompen el huevo días antes de tiempo y caen al agua.\n\nY esto me deja sin palabras: la lluvia también sacude los huevos, y con ella no salen.\n\nDistinguen una serpiente de una tormenta sin haber nacido.",
+  "queries_imagenes": [
+    "Agalychnis callidryas",
+    "red-eyed tree frog",
+    "Agalychnis callidryas eggs",
+    "red-eyed tree frog eggs leaf",
+    "Agalychnis callidryas tadpole",
+    "red-eyed tree frog Costa Rica",
+    "Leptodeira septentrionalis",
+    "red-eyed tree frog on leaf"
+  ],
+  "titulo": "Estos renacuajos escapan del huevo si notan una serpiente",
+  "descripcion": "Los embriones de la rana de ojos rojos (Agalychnis callidryas) salen del huevo antes de tiempo cuando una serpiente ataca la puesta, y distinguen esas vibraciones de las de la lluvia.\n\n#ranadeojosrojos #anfibios #animalesincreibles #shorts",
+  "tags": [
+    "rana de ojos rojos",
+    "agalychnis callidryas",
+    "ranas",
+    "anfibios",
+    "animales increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "HUYEN SIN HABER NACIDO",
+  "prompt_miniatura": "a cluster of translucent frog eggs on a green leaf above a pond, a bright red-eyed tree frog beside them",
+  "experimento": "control"
+}

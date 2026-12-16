@@ -1,0 +1,34 @@
+{
+  "id": "short_595_lobo_viajero",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este lobo caminó más de mil seiscientos kilómetros solo, buscando pareja.\n\nNació en 2009 en el noreste de Oregón, en Estados Unidos. Llevaba un collar con GPS, así que se siguió cada paso.\n\nEn 2011 dejó su manada y echó a andar hacia el sur, por montañas, bosques y carreteras.\n\nEn diciembre entró en California, donde no se veía un lobo salvaje desde 1924. Unos niños lo bautizaron Journey: viaje.\n\nA mí esta historia me puede.\n\nPorque tres años después, por fin, encontró una hembra y tuvo cachorros.",
+  "queries_imagenes": [
+    "Canis lupus",
+    "gray wolf",
+    "OR-7 wolf",
+    "gray wolf Oregon",
+    "wolf pups",
+    "gray wolf walking",
+    "Canis lupus forest",
+    "wolf Cascade Range"
+  ],
+  "titulo": "Este lobo caminó 1.600 km solo para encontrar pareja",
+  "descripcion": "El lobo OR-7 (Journey) salió de su manada en Oregón en 2011, recorrió más de 1.600 km y fue el primer lobo salvaje en California desde 1924. En 2014 formó pareja y tuvo cachorros.\n\n#lobo #lobogris #animalessalvajes #shorts",
+  "tags": [
+    "lobo gris",
+    "lobo OR-7",
+    "lobos",
+    "animales salvajes",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "1.600 KM BUSCANDO AMOR",
+  "prompt_miniatura": "a lone gray wolf walking along a forest ridge at dusk, mountains in the distance",
+  "experimento": "control"
+}

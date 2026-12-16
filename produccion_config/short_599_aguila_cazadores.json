@@ -1,0 +1,34 @@
+{
+  "id": "short_599_aguila_cazadores",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En las montañas de Mongolia, hay hombres que cazan zorros con un águila de hasta dos metros de alas.\n\nSon cazadores kazajos, y es una tradición de siglos.\n\nCrían un águila real joven y la llevan en el brazo a caballo, apoyada en la silla porque pesa demasiado.\n\nCasi siempre son hembras, más grandes y fuertes que los machos.\n\nPasan años juntos, cazando cada invierno.\n\nY aquí viene lo que me rompe: tras unos diez años, la sueltan en la montaña para que críe en libertad.",
+  "queries_imagenes": [
+    "Kazakh eagle hunter",
+    "Golden Eagle Festival Mongolia",
+    "Aquila chrysaetos",
+    "golden eagle flight",
+    "berkutchi",
+    "eagle hunter Bayan-Olgii",
+    "golden eagle portrait",
+    "Kazakh eagle hunter horse"
+  ],
+  "titulo": "Esta águila caza zorros con un hombre y luego la liberan",
+  "descripcion": "Los cazadores kazajos de Mongolia cazan zorros con águilas reales (Aquila chrysaetos), casi siempre hembras, y tras unos diez años las devuelven a la naturaleza.\n\n#aguilareal #mongolia #cetreria #shorts",
+  "tags": [
+    "aguila real",
+    "cazadores kazajos",
+    "mongolia",
+    "cetreria",
+    "aves rapaces",
+    "shorts"
+  ],
+  "hook_miniatura": "DIEZ AÑOS Y LA SUELTA",
+  "prompt_miniatura": "a Kazakh hunter on horseback in snowy mountains with a huge golden eagle on his arm, wings spread",
+  "experimento": "control"
+}

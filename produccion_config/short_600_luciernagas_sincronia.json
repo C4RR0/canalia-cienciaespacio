@@ -1,0 +1,34 @@
+{
+  "id": "short_600_luciernagas_sincronia",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En un bosque de Tennessee, miles de luciérnagas se encienden y se apagan todas a la vez.\n\nUna vecina, Lynn Faust, lo veía desde niña. Para su familia era lo normal cada principio de verano.\n\nHasta que leyó que, según los expertos, en América no existían luciérnagas así.\n\nEscribió para decirles que se equivocaban. Vinieron, lo vieron, y tenía razón.\n\nMe encanta cuando a los expertos los corrige una vecina.\n\nHoy, para verlas, hay que ganar un sorteo.\n\nSi quieres más cosas así de increíbles, quédate.",
+  "queries_imagenes": [
+    "Photinus carolinus",
+    "synchronous fireflies",
+    "fireflies Great Smoky Mountains",
+    "Elkmont Great Smoky Mountains",
+    "firefly Lampyridae",
+    "fireflies forest night",
+    "firefly long exposure",
+    "Great Smoky Mountains forest"
+  ],
+  "titulo": "Estas luciérnagas brillan todas a la vez y nadie lo creía",
+  "descripcion": "Las luciérnagas sincrónicas (Photinus carolinus) de las Great Smoky Mountains se encienden a la vez. Los científicos no lo confirmaron hasta que una vecina, Lynn Faust, les escribió.\n\n#luciernagas #naturaleza #insectos #shorts",
+  "tags": [
+    "luciernagas sincronicas",
+    "photinus carolinus",
+    "luciernagas",
+    "insectos",
+    "naturaleza",
+    "shorts"
+  ],
+  "hook_miniatura": "TODAS A LA VEZ",
+  "prompt_miniatura": "thousands of fireflies glowing in perfect unison in a dark forest at night",
+  "experimento": "cierre_suscripcion"
+}

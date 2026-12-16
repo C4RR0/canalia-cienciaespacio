@@ -1,0 +1,34 @@
+{
+  "id": "short_598_manati_sirenas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En enero de 1493, Cristóbal Colón escribió en su diario que había visto tres sirenas.\n\nNavegaba cerca de la actual República Dominicana.\n\nY anotó, decepcionado, que no eran tan hermosas como las pintan, y que tenían algo de hombre en la cara.\n\nEran manatíes. Animales que pueden pasar de media tonelada y que pastan hierba bajo el agua.\n\nY sinceramente, entiendo su decepción.\n\nPero lo mejor se supo mucho después: su pariente vivo más cercano es el elefante.\n\nSi te gustan estas historias, aquí hay más.",
+  "queries_imagenes": [
+    "Trichechus manatus",
+    "West Indian manatee",
+    "manatee underwater",
+    "manatee face",
+    "Antillean manatee",
+    "manatee seagrass",
+    "Trichechus manatus Florida",
+    "manatee swimming"
+  ],
+  "titulo": "Este navegante vio tres sirenas y escribió que eran feas",
+  "descripcion": "En enero de 1493 Colón anotó que vio tres «sirenas» que no eran tan hermosas como las pintan: eran manatíes (Trichechus manatus), cuyo pariente vivo más cercano es el elefante.\n\n#manati #sirenas #historia #shorts",
+  "tags": [
+    "manati",
+    "sirenas",
+    "cristobal colon",
+    "animales marinos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "LAS SIRENAS ERAN ESTO",
+  "prompt_miniatura": "a large grey manatee face close up in clear blue Caribbean water, an old sailing ship silhouette above",
+  "experimento": "cierre_suscripcion"
+}

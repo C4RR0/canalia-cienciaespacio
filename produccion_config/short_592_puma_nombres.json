@@ -1,0 +1,34 @@
+{
+  "id": "short_592_puma_nombres",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este felino tiene más de cuarenta nombres solo en inglés, y eso es un récord mundial.\n\nEs el puma. León de montaña, pantera, catamount, cougar...\n\n¿Por qué tantos? Porque vive desde el Yukón, en Canadá, hasta el sur de los Andes. Ningún gran mamífero salvaje de América ocupa tanto terreno.\n\nY cada pueblo que se lo encontraba le puso el suyo.\n\nLo que más me gusta: siendo tan grande, no ruge. Ronronea como un gato.\n\nSi te ha gustado, aquí hay más bichos así.",
+  "queries_imagenes": [
+    "Puma concolor",
+    "cougar",
+    "mountain lion",
+    "Puma concolor Patagonia",
+    "cougar Torres del Paine",
+    "cougar resting",
+    "mountain lion California",
+    "Puma concolor portrait"
+  ],
+  "titulo": "Este felino tiene más de 40 nombres y es un récord mundial",
+  "descripcion": "El puma (Puma concolor) tiene más de 40 nombres en inglés, un récord, y vive desde el Yukón (Canadá) hasta el sur de los Andes. No ruge: ronronea.\n\n#puma #felinos #animalessalvajes #shorts",
+  "tags": [
+    "puma",
+    "leon de montaña",
+    "felinos",
+    "animales de america",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "40 NOMBRES PARA UN GATO",
+  "prompt_miniatura": "a cougar sitting on a rocky ridge with snowy mountains behind it, looking at the camera",
+  "experimento": "cierre_suscripcion"
+}

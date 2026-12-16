@@ -635,3 +635,16 @@ short_587_arana_embudo
 short_589_elefante_coreano
 short_588_abejaruco_aguijon
 short_590_ryugyong_hotel
+# 2026-12-16: tanda 591-602 (rutina automática), 5:1
+short_591_impala_salto
+short_594_liebre_boxeo
+short_592_puma_nombres
+short_597_rana_ojos_rojos
+short_593_gorila_pecho
+short_596_iquitos_sin_carretera
+short_595_lobo_viajero
+short_599_aguila_cazadores
+short_598_manati_sirenas
+short_600_luciernagas_sincronia
+short_601_morsa_dientes
+short_602_cerro_potosi

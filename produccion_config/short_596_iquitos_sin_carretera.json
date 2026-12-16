@@ -1,0 +1,34 @@
+{
+  "id": "short_596_iquitos_sin_carretera",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "Más de cuatrocientas mil personas viven en una ciudad a la que no llega ninguna carretera.\n\nEs Iquitos, en plena Amazonía peruana. Solo se llega en avión o tras días de barco por el río.\n\nCon el caucho se hizo tan rica que trajo de Europa casas de hierro, por piezas.\n\nEn su barrio de Belén, muchas casas flotan y suben con el río.\n\nY lo que más me sorprende: sus calles están llenas de motocarros. Todos llegaron en barco.\n\nSi te gustan los sitios imposibles, quédate.",
+  "queries_imagenes": [
+    "Iquitos",
+    "Iquitos Peru street",
+    "Belen Iquitos floating houses",
+    "Iquitos mototaxi",
+    "Casa de Fierro Iquitos",
+    "Amazon River Iquitos boats",
+    "Iquitos Plaza de Armas",
+    "Iquitos port"
+  ],
+  "titulo": "La mayor ciudad del mundo a la que no llega una carretera",
+  "descripcion": "Iquitos (Perú), con más de 400.000 habitantes, es la mayor ciudad del mundo a la que no llega ninguna carretera: solo se accede en avión o por el Amazonas.\n\n#iquitos #peru #lugaresincreibles #shorts",
+  "tags": [
+    "iquitos",
+    "peru",
+    "amazonas",
+    "lugares increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NINGUNA CARRETERA LLEGA",
+  "prompt_miniatura": "a dense riverside city in the middle of the Amazon jungle, wooden floating houses and boats, no roads in sight",
+  "experimento": "cierre_suscripcion"
+}

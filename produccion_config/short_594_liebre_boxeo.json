@@ -1,0 +1,34 @@
+{
+  "id": "short_594_liebre_boxeo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Cada primavera, en los campos de Europa, dos animales se ponen de pie y se pegan a puñetazos.\n\nSon liebres. Durante siglos se creyó que eran machos peleando por una hembra.\n\nPero unos biólogos se fijaron mejor. Casi siempre, quien da los golpes es la hembra.\n\nUn macho la agobia, y ella se gira y lo frena a guantazos.\n\nMe encanta que nos hayamos equivocado tanto tiempo.\n\nY para conquistarla, tendrá que seguirla a setenta kilómetros por hora.\n\nSi quieres más historias del campo, sígueme.",
+  "queries_imagenes": [
+    "Lepus europaeus",
+    "boxing hares",
+    "European hare boxing",
+    "brown hare",
+    "hares fighting",
+    "European hare running",
+    "Lepus europaeus field",
+    "brown hare spring"
+  ],
+  "titulo": "Estos dos animales boxean de pie y no son dos machos",
+  "descripcion": "Las liebres europeas (Lepus europaeus) que «boxean» en primavera no suelen ser dos machos: casi siempre es una hembra frenando a un macho insistente. Pueden correr a unos 70 km/h.\n\n#liebre #animalesdeespaña #naturaleza #shorts",
+  "tags": [
+    "liebre europea",
+    "liebre",
+    "animales de españa",
+    "fauna iberica",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO SON DOS MACHOS",
+  "prompt_miniatura": "two brown hares standing on hind legs boxing each other in a green spring field",
+  "experimento": "cierre_suscripcion"
+}

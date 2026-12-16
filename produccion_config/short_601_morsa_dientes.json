@@ -1,0 +1,34 @@
+{
+  "id": "short_601_morsa_dientes",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Su nombre científico significa, literalmente, el que camina con los dientes.\n\nEs la morsa. Sus colmillos pueden medir casi un metro, y los clava en el hielo para subirse a él, porque un macho puede pasar de una tonelada.\n\nPero su verdadero talento, y es mi favorito, está bajo el agua.\n\nBusca almejas a oscuras en el fondo, palpando con cientos de bigotes.\n\nNo rompe las conchas: sorbe lo de dentro, como una aspiradora.\n\nAsí puede tragarse miles de almejas en una sola comida.",
+  "queries_imagenes": [
+    "Odobenus rosmarus",
+    "walrus",
+    "walrus tusks",
+    "walrus on ice",
+    "walrus herd",
+    "walrus underwater",
+    "walrus Svalbard",
+    "walrus whiskers"
+  ],
+  "titulo": "Este animal usa sus colmillos para caminar sobre el hielo",
+  "descripcion": "El nombre científico de la morsa (Odobenus rosmarus) significa «el que camina con los dientes»: usa sus colmillos para subirse al hielo. Sorbe las almejas y puede comerse miles en una sola comida.\n\n#morsa #animalesmarinos #artico #shorts",
+  "tags": [
+    "morsa",
+    "odobenus rosmarus",
+    "animales marinos",
+    "artico",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CAMINA CON LOS DIENTES",
+  "prompt_miniatura": "a huge walrus pulling itself onto an ice floe using its long tusks, arctic sea",
+  "experimento": "control"
+}

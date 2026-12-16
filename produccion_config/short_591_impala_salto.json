@@ -1,0 +1,34 @@
+{
+  "id": "short_591_impala_salto",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este antílope puede saltar diez metros de largo y tres de alto de un solo brinco.\n\nEs el impala, de África. Y no salta por deporte: tiene a media sabana detrás.\n\nCuando uno se acerca, la manada no huye en fila. Explota.\n\nDecenas de impalas saltan a la vez, en todas direcciones, por encima de arbustos y hasta de otros impalas.\n\nY yo, sinceramente, no sabría a cuál perseguir.\n\nEse es el truco: que el cazador no sepa a quién elegir.",
+  "queries_imagenes": [
+    "Aepyceros melampus",
+    "impala jumping",
+    "impala leaping",
+    "impala herd",
+    "impala running",
+    "Aepyceros melampus male",
+    "impala Kruger",
+    "impala herd savanna"
+  ],
+  "titulo": "Este antílope salta 10 metros de un solo brinco",
+  "descripcion": "El impala (Aepyceros melampus) puede saltar hasta 10 metros de largo y 3 de alto. Cuando huye, la manada salta en todas direcciones para desconcertar al depredador.\n\n#impala #animalesdeafrica #animalesincreibles #shorts",
+  "tags": [
+    "impala",
+    "antilope",
+    "animales de africa",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "10 METROS DE UN SALTO",
+  "prompt_miniatura": "an impala antelope frozen mid-leap high over a bush on the African savanna, golden light",
+  "experimento": "control"
+}
