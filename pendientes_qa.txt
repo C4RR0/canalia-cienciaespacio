@@ -3,7 +3,6 @@ short_578_paso_dyatlov
 short_580_foca_capuchina
 short_586_avispa_caras
 short_594_liebre_boxeo
-short_595_lobo_viajero
 short_596_iquitos_sin_carretera
 short_597_rana_ojos_rojos
 short_598_manati_sirenas
