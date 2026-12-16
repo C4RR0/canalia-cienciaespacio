@@ -5,4 +5,3 @@ short_594_liebre_boxeo
 short_596_iquitos_sin_carretera
 short_597_rana_ojos_rojos
 short_601_morsa_dientes
-short_602_cerro_potosi
