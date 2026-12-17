@@ -1,6 +1,5 @@
 short_606_bogavante_abono
 short_607_tiburon_peregrino
-short_608_tregua_navidad
 short_610_urraca_espejo
 short_611_grajo_piedras
 short_612_pez_espada_ojos
