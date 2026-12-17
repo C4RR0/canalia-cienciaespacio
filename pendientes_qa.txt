@@ -3,7 +3,6 @@ short_580_foca_capuchina
 short_586_avispa_caras
 short_594_liebre_boxeo
 short_596_iquitos_sin_carretera
-short_601_morsa_dientes
 short_603_cuitlacoche_cantos
 short_604_carpintero_bellotero
 short_605_cacatua_cookie
