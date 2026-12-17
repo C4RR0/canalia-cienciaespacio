@@ -2,7 +2,6 @@ short_578_paso_dyatlov
 short_580_foca_capuchina
 short_586_avispa_caras
 short_594_liebre_boxeo
-short_603_cuitlacoche_cantos
 short_604_carpintero_bellotero
 short_605_cacatua_cookie
 short_606_bogavante_abono
