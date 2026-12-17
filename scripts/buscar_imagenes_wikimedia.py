@@ -70,10 +70,15 @@ def buscar_archivo(query: str, intentos: int = 4, excluir: set | None = None) ->
             time.sleep(intento * 8)
             continue
         resp.raise_for_status()
-        data = resp.json()
+        r = resp.json()
+        if "error" in r:
+            # Buscador saturado: contesta 200 con un error, que no es "sin resultados" (17/12/2026)
+            time.sleep(intento * 8)
+            continue
+        data = r
         break
     if data is None:
-        raise requests.exceptions.RequestException(f"429 persistente para: {query}")
+        raise requests.exceptions.RequestException(f"Commons saturado para: {query}")
     pages = data.get("query", {}).get("pages", {})
     if not pages:
         return None

@@ -113,15 +113,37 @@ def juzgar(imgs: list, cfg: dict) -> list[dict]:
             for x, y in zip(a, b)]
 
 
+def _api_commons(params: dict) -> dict | None:
+    """Consulta a Commons con reintentos. OJO: cuando el buscador está saturado
+    contesta 200 con {"error": "cirrussearch-too-busy-error"}; antes se leía como
+    "no hay fotos" y el Short se quedaba atascado en la QA (17/12/2026)."""
+    for intento in range(3):
+        if intento:
+            time.sleep(10 * intento)
+        try:
+            r = requests.get(COMMONS, headers=H, timeout=30,
+                             params={"action": "query", "format": "json", **params}).json()
+        except (requests.RequestException, ValueError):
+            continue
+        if "error" not in r:
+            return r.get("query", {})
+    return None
+
+
 def candidatas_commons(query: str, vistas: set) -> list[str]:
-    """Títulos de ficheros de Commons para la búsqueda (solo imágenes de mapa de bits)."""
-    try:
-        r = requests.get(COMMONS, headers=H, timeout=30, params={
-            "action": "query", "format": "json", "list": "search", "srnamespace": 6,
-            "srsearch": f"{query} filetype:bitmap", "srlimit": 8}).json()
-    except (requests.RequestException, ValueError):
-        return []
-    return [s["title"] for s in r.get("query", {}).get("search", []) if s["title"] not in vistas]
+    """Títulos de ficheros de Commons para la búsqueda (solo imágenes de mapa de bits).
+    Si el buscador no contesta, se prueba la categoría con ese mismo nombre."""
+    r = _api_commons({"list": "search", "srnamespace": 6,
+                      "srsearch": f"{query} filetype:bitmap", "srlimit": 8})
+    if r is None:
+        print(f"  Commons saturado con '{query}': se prueba su categoría")
+        r = _api_commons({"list": "categorymembers", "cmtype": "file", "cmlimit": 20,
+                          "cmtitle": f"Category:{query}"}) or {}
+        titulos = [s["title"] for s in r.get("categorymembers", [])
+                   if s["title"].lower().endswith((".jpg", ".jpeg", ".png"))]
+    else:
+        titulos = [s["title"] for s in r.get("search", [])]
+    return [t for t in titulos if t not in vistas]
 
 
 def descargar_commons(titulo: str) -> Image.Image | None:
