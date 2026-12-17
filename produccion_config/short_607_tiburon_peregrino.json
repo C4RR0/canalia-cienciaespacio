@@ -1,0 +1,35 @@
+{
+  "id": "short_607_tiburon_peregrino",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este tiburón filtra unas dos mil toneladas de agua cada hora, solo para alimentarse de bichos diminutos.\n\nEs el tiburón peregrino, el segundo pez más grande del mundo. Nada despacio con su boca de casi un metro abierta, colando plancton.\n\nDurante años tuvo un misterio: en invierno desaparecía.\n\nAlgunos científicos llegaron a pensar que hibernaba en el fondo del mar.\n\nYo me lo habría creído sin dudar.\n\nPero los localizadores revelaron que bajan a aguas profundas y siguen viajando.\n\nSi te gustan los gigantes del mar, sígueme.",
+  "queries_imagenes": [
+    "Cetorhinus maximus",
+    "basking shark",
+    "basking shark feeding",
+    "basking shark open mouth",
+    "basking shark surface fin",
+    "basking shark underwater",
+    "basking shark Ireland",
+    "Cetorhinus maximus swimming"
+  ],
+  "titulo": "Este tiburón filtra 2.000 toneladas de agua cada hora",
+  "descripcion": "El tiburón peregrino (Cetorhinus maximus), el segundo pez más grande del mundo, filtra unas 2.000 toneladas de agua por hora para comer plancton.\n\n#tiburones #oceano #animales #shorts",
+  "tags": [
+    "tiburon peregrino",
+    "cetorhinus maximus",
+    "tiburones",
+    "animales marinos",
+    "oceano",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "BOCA DE UN METRO",
+  "prompt_miniatura": "a huge shark swimming near the surface with its enormous mouth wide open, filtering water, green sea",
+  "experimento": "cierre_suscripcion"
+}

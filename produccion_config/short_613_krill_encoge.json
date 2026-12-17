@@ -1,0 +1,35 @@
+{
+  "id": "short_613_krill_encoge",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este bicho aguanta más de doscientos días sin probar bocado, y lo consigue haciéndose más pequeño.\n\nEs el krill antártico, un crustáceo de unos seis centímetros del que dependen ballenas, focas y pingüinos.\n\nEn invierno la comida desaparece bajo el hielo.\n\nPero el krill no adelgaza como nosotros: muda el caparazón y sale más pequeño, una y otra vez.\n\nMe parece el truco más elegante del océano.\n\nY cuando vuelve la comida, vuelve a crecer.\n\nSi esto te ha volado la cabeza, aquí hay mucho más.",
+  "queries_imagenes": [
+    "Euphausia superba",
+    "Antarctic krill",
+    "krill swarm",
+    "Antarctic krill close up",
+    "krill",
+    "humpback whale feeding krill",
+    "Adelie penguin Antarctica",
+    "Euphausia superba swimming"
+  ],
+  "titulo": "Este bicho encoge para sobrevivir 200 días sin comer",
+  "descripcion": "El krill antártico (Euphausia superba) puede sobrevivir más de 200 días sin comer encogiendo en cada muda, y vuelve a crecer cuando hay alimento.\n\n#krill #antartida #oceano #shorts",
+  "tags": [
+    "krill antartico",
+    "euphausia superba",
+    "krill",
+    "antartida",
+    "animales marinos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE HACE PEQUEÑO",
+  "prompt_miniatura": "a translucent orange shrimp-like crustacean glowing in dark icy water, swarms behind it",
+  "experimento": "cierre_suscripcion"
+}

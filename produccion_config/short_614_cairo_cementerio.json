@@ -1,0 +1,35 @@
+{
+  "id": "short_614_cairo_cementerio",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En El Cairo hay miles de personas que viven dentro de un cementerio.\n\nEs la Ciudad de los Muertos, una necrópolis de varios kilómetros.\n\nMuchas tumbas son como pequeñas casas, con patio y habitaciones. Y ahí viven familias enteras, con luz, tiendas y niños jugando entre lápidas.\n\nMuchos llegaron como guardianes de las tumbas, y sus hijos y nietos se quedaron.\n\nYo no sé si podría dormir tranquilo ahí.\n\nY los dueños de las tumbas siguen viniendo de visita a la que es su casa.",
+  "queries_imagenes": [
+    "City of the Dead Cairo",
+    "Cairo Necropolis",
+    "Qarafa Cairo",
+    "Northern Cemetery Cairo",
+    "City of the Dead Cairo houses",
+    "Cairo cemetery residents",
+    "Mausoleum Cairo Northern Cemetery",
+    "Cairo City of the Dead street"
+  ],
+  "titulo": "El cementerio donde viven miles de personas entre tumbas",
+  "descripcion": "La Ciudad de los Muertos (El Cairo, Egipto) es una necrópolis de varios kilómetros donde miles de personas viven en tumbas convertidas en casas, muchas de ellas familias de guardianes.\n\n#elcairo #egipto #lugaresincreibles #shorts",
+  "tags": [
+    "ciudad de los muertos",
+    "el cairo",
+    "egipto",
+    "necropolis",
+    "lugares increibles",
+    "historia",
+    "shorts"
+  ],
+  "hook_miniatura": "VIVEN ENTRE TUMBAS",
+  "prompt_miniatura": "a dusty old cemetery of domed stone mausoleums with laundry hanging and children playing between the tombs, Cairo",
+  "experimento": "control"
+}

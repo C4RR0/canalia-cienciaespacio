@@ -1,0 +1,35 @@
+{
+  "id": "short_605_cacatua_cookie",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este loro llegó a un zoo en mil novecientos treinta y cuatro, y seguía vivo en dos mil dieciséis.\n\nSe llamaba Cookie, una cacatúa rosada australiana del zoo de Brookfield, en Chicago.\n\nLlegó con un año, cuando el zoo abría sus puertas.\n\nVio pasar cuidadores y visitantes durante décadas, hasta ser el último animal de aquel primer zoo.\n\nMe parece precioso y un poco triste a la vez.\n\nMurió con ochenta y tres años: el loro más viejo jamás registrado.\n\nSi te gustan estos récords, sígueme.",
+  "queries_imagenes": [
+    "Lophochroa leadbeateri",
+    "Major Mitchell's cockatoo",
+    "Cookie cockatoo Brookfield Zoo",
+    "pink cockatoo crest",
+    "Major Mitchell's cockatoo crest raised",
+    "Brookfield Zoo",
+    "Lophochroa leadbeateri flying",
+    "pink cockatoo Australia"
+  ],
+  "titulo": "Este loro llegó a un zoo en 1934 y vivió hasta 2016",
+  "descripcion": "Cookie, una cacatúa rosada (Lophochroa leadbeateri) del zoo de Brookfield (Chicago), vivió 83 años y es el loro más longevo registrado según Guinness.\n\n#loros #animales #records #shorts",
+  "tags": [
+    "cookie cacatua",
+    "cacatua rosada",
+    "loro mas viejo",
+    "zoo de brookfield",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "83 AÑOS EN EL ZOO",
+  "prompt_miniatura": "a pink and white cockatoo with a raised red and yellow crest, elderly, perched in a zoo",
+  "experimento": "cierre_suscripcion"
+}

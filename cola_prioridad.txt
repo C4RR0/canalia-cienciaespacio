@@ -648,3 +648,16 @@ short_598_manati_sirenas
 short_600_luciernagas_sincronia
 short_601_morsa_dientes
 short_602_cerro_potosi
+# 2026-12-17: tanda 603-614 (rutina automática), 5:1
+short_603_cuitlacoche_cantos
+short_604_carpintero_bellotero
+short_605_cacatua_cookie
+short_609_nerpa_baikal
+short_606_bogavante_abono
+short_608_tregua_navidad
+short_607_tiburon_peregrino
+short_610_urraca_espejo
+short_611_grajo_piedras
+short_612_pez_espada_ojos
+short_613_krill_encoge
+short_614_cairo_cementerio

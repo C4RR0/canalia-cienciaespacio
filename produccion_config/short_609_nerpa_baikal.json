@@ -1,0 +1,35 @@
+{
+  "id": "short_609_nerpa_baikal",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta foca vive en un lago a más de mil kilómetros del mar, y nadie sabe bien cómo llegó.\n\nEs la nerpa, la única especie de foca exclusiva de agua dulce.\n\nVive en el Baikal, en Siberia, el lago más profundo del planeta.\n\nEn invierno el lago se congela, pero ella abre agujeros con las uñas para respirar.\n\nMe parece una superviviente increíble.\n\nSe cree que llegó remontando ríos desde el Ártico hace miles de años.\n\nSi te gustan estos misterios, sígueme.",
+  "queries_imagenes": [
+    "Pusa sibirica",
+    "Baikal seal",
+    "Baikal seal on ice",
+    "Lake Baikal",
+    "Lake Baikal ice",
+    "Baikal seal swimming",
+    "nerpa Baikal",
+    "Lake Baikal winter"
+  ],
+  "titulo": "La foca que vive en un lago a más de 1.000 km del mar",
+  "descripcion": "La nerpa (Pusa sibirica) es la única especie de foca exclusivamente de agua dulce. Vive en el lago Baikal (Siberia), el más profundo del mundo, a más de mil kilómetros del mar.\n\n#focas #baikal #animales #shorts",
+  "tags": [
+    "nerpa",
+    "pusa sibirica",
+    "foca del baikal",
+    "lago baikal",
+    "siberia",
+    "animales increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "PERDIDA EN UN LAGO",
+  "prompt_miniatura": "a round grey seal with big dark eyes resting on blue ice of a frozen lake surrounded by mountains",
+  "experimento": "cierre_suscripcion"
+}

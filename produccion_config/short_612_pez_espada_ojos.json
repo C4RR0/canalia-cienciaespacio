@@ -1,0 +1,35 @@
+{
+  "id": "short_612_pez_espada_ojos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez lleva una calefacción solo para calentarse los ojos.\n\nEs el pez espada. Caza en aguas profundas y frías, donde la vista de cualquier pez se vuelve lenta.\n\nPor eso tiene junto a los ojos un músculo especial que no sirve para moverse: solo produce calor.\n\nCalienta ojos y cerebro hasta quince grados por encima del agua.\n\nAsí distingue mejor los movimientos rápidos de sus presas.\n\nA mí me parece un invento de ciencia ficción.\n\nY de adulto, no tiene ni dientes ni escamas.",
+  "queries_imagenes": [
+    "Xiphias gladius",
+    "swordfish",
+    "swordfish swimming",
+    "swordfish underwater",
+    "swordfish eye",
+    "Xiphias gladius fish",
+    "swordfish bill",
+    "swordfish ocean"
+  ],
+  "titulo": "Este pez tiene una calefacción solo para sus ojos",
+  "descripcion": "El pez espada (Xiphias gladius) tiene un órgano calefactor junto a los ojos que calienta ojos y cerebro hasta 10-15 grados por encima del agua para ver mejor en el frío.\n\n#pezespada #oceano #animales #shorts",
+  "tags": [
+    "pez espada",
+    "xiphias gladius",
+    "peces",
+    "animales marinos",
+    "oceano",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "OJOS CON CALEFACCIÓN",
+  "prompt_miniatura": "a large swordfish swimming in deep dark blue water, its big eye glowing warm orange",
+  "experimento": "control"
+}

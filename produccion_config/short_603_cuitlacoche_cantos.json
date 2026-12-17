@@ -1,0 +1,35 @@
+{
+  "id": "short_603_cuitlacoche_cantos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro se sabe más de mil cien canciones distintas.\n\nEs el cuitlacoche rojizo, de Norteamérica, y tiene uno de los repertorios más grandes de todas las aves.\n\nEn primavera, el macho canta desde lo alto de un árbol para conquistar a una hembra.\n\nPero tiene una manía: casi siempre repite cada frase dos veces.\n\nSinceramente, yo no me sé ni diez canciones enteras.\n\nY el giro: algunas de esas frases las ha copiado de otros pájaros.\n\nSi te gustan estos genios con plumas, quédate.",
+  "queries_imagenes": [
+    "Toxostoma rufum",
+    "brown thrasher singing",
+    "brown thrasher",
+    "Toxostoma rufum perched",
+    "brown thrasher bird Georgia",
+    "brown thrasher nest",
+    "Toxostoma rufum ground",
+    "brown thrasher close up"
+  ],
+  "titulo": "Este pájaro se sabe más de 1.100 canciones distintas",
+  "descripcion": "El cuitlacoche rojizo (Toxostoma rufum) de Norteamérica tiene uno de los mayores repertorios de canto de las aves: más de 1.100 tipos de canción, y repite cada frase dos veces.\n\n#aves #pajaros #animales #shorts",
+  "tags": [
+    "cuitlacoche rojizo",
+    "toxostoma rufum",
+    "aves cantoras",
+    "canto de aves",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "1.100 CANCIONES",
+  "prompt_miniatura": "a rufous brown songbird with yellow eyes singing on top of a tree branch, open beak, spring morning",
+  "experimento": "cierre_suscripcion"
+}

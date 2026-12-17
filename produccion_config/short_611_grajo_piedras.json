@@ -1,0 +1,35 @@
+{
+  "id": "short_611_grajo_piedras",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro tira piedras al agua para subir su nivel y alcanzar la comida.\n\nEs el grajo. En un experimento de dos mil nueve le dieron un tubo con agua y un gusano flotando, fuera del alcance de su pico.\n\nEchó piedras una a una hasta que el gusano subió. Y eligió primero las grandes.\n\nMe fascina que sea justo lo que cuenta una fábula de Esopo.\n\nY el giro: en libertad, los grajos no usan herramientas.\n\nSi te gustan los animales listos, aquí hay más.",
+  "queries_imagenes": [
+    "Corvus frugilegus",
+    "rook bird",
+    "rook Corvus frugilegus close up",
+    "rookery",
+    "rook flying",
+    "rooks in field",
+    "Corvus frugilegus portrait",
+    "rook bird nest"
+  ],
+  "titulo": "Este pájaro sube el nivel del agua tirando piedras",
+  "descripcion": "El grajo (Corvus frugilegus) resolvió en un experimento de 2009 el problema de la fábula de Esopo: echó piedras en un tubo con agua hasta alcanzar un gusano flotante.\n\n#grajo #aves #animalesinteligentes #shorts",
+  "tags": [
+    "grajo",
+    "corvus frugilegus",
+    "corvidos",
+    "aves inteligentes",
+    "fabula de esopo",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS LISTO QUE TÚ",
+  "prompt_miniatura": "a black bird with a pale beak dropping a stone into a glass tube of water with a worm floating inside",
+  "experimento": "cierre_suscripcion"
+}

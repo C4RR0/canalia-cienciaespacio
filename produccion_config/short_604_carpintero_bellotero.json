@@ -1,0 +1,35 @@
+{
+  "id": "short_604_carpintero_bellotero",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta familia de pájaros llena un solo árbol con hasta cincuenta mil agujeros.\n\nEs el carpintero bellotero, de California y México. Su objetivo: sobrevivir al invierno.\n\nPor eso taladran el tronco y meten una bellota en cada agujero, bien encajada.\n\nPero hay un problema: las bellotas se secan y encogen.\n\nAsí que las revisan y las cambian a agujeros más pequeños.\n\nA mí me cuesta ordenar la nevera, y ellos controlan miles.\n\nY cuando no encuentran árbol, usan los postes de la luz.",
+  "queries_imagenes": [
+    "Melanerpes formicivorus",
+    "acorn woodpecker granary tree",
+    "acorn woodpecker acorns",
+    "acorn woodpecker",
+    "Melanerpes formicivorus granary",
+    "acorn woodpecker utility pole",
+    "acorn woodpecker California",
+    "acorn storage tree woodpecker"
+  ],
+  "titulo": "Estos pájaros hacen 50.000 agujeros en un solo árbol",
+  "descripcion": "El carpintero bellotero (Melanerpes formicivorus) guarda bellotas en agujeros que taladra en un mismo árbol: un solo granero puede tener hasta 50.000 agujeros.\n\n#pajaros #aves #animales #shorts",
+  "tags": [
+    "carpintero bellotero",
+    "melanerpes formicivorus",
+    "pajaro carpintero",
+    "aves de mexico",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UN ÁRBOL DESPENSA",
+  "prompt_miniatura": "a woodpecker with a red cap clinging to a tree trunk covered in thousands of holes, each filled with an acorn",
+  "experimento": "control"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_608_tregua_navidad",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En la Navidad de mil novecientos catorce, soldados que llevaban meses disparándose salieron de las trincheras a darse la mano.\n\nFue en el frente occidental de la Primera Guerra Mundial. La noche del veinticuatro, los alemanes pusieron velas y árboles en sus trincheras y empezaron a cantar.\n\nLos británicos respondieron con sus propios villancicos.\n\nAl día siguiente se intercambiaron tabaco y comida, y enterraron juntos a sus caídos.\n\nMe pone la piel de gallina cada vez que lo leo.\n\nUn año después, los mandos lo prohibieron.",
+  "queries_imagenes": [
+    "Christmas truce 1914",
+    "Christmas truce",
+    "British and German soldiers 1914 truce",
+    "Western Front trenches 1914",
+    "no man's land 1914",
+    "Christmas truce memorial",
+    "Flanders trenches World War I",
+    "German soldiers Christmas 1914"
+  ],
+  "titulo": "Dos ejércitos en guerra celebraron juntos la Navidad",
+  "descripcion": "En la tregua de Navidad de 1914, soldados británicos y alemanes del frente occidental salieron de las trincheras, cantaron villancicos e intercambiaron regalos en plena Primera Guerra Mundial.\n\n#historia #navidad #primeraguerramundial #shorts",
+  "tags": [
+    "tregua de navidad",
+    "tregua de navidad 1914",
+    "primera guerra mundial",
+    "historia",
+    "navidad",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ENEMIGOS POR UNA NOCHE",
+  "prompt_miniatura": "soldiers from two armies shaking hands in a snowy no man's land between trenches, candles and a small Christmas tree, 1914",
+  "experimento": "control"
+}

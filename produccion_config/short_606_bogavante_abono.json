@@ -1,0 +1,35 @@
+{
+  "id": "short_606_bogavante_abono",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este marisco de lujo antes se echaba a los campos como abono.\n\nEs el bogavante americano. En la época colonial abundaba tanto en Norteamérica que se usaba para abonar la tierra y como cebo.\n\nHoy se paga caro, y casi ninguno llega a viejo.\n\nPero el que lo consigue tiene una ventaja: nunca deja de crecer. Cambia de caparazón y sale mayor.\n\nY la verdad, me alegro por los que se libran.\n\nEl más grande registrado pesaba veinte kilos y se pescó en Nueva Escocia.",
+  "queries_imagenes": [
+    "Homarus americanus",
+    "American lobster",
+    "American lobster underwater",
+    "Homarus americanus seabed",
+    "lobster trap Maine",
+    "giant lobster",
+    "American lobster molting",
+    "lobster boat Nova Scotia"
+  ],
+  "titulo": "Este marisco de lujo antes se tiraba al campo como abono",
+  "descripcion": "El bogavante americano (Homarus americanus) era tan abundante en la época colonial que se usaba como abono y cebo. Nunca deja de crecer: el mayor registrado pesó unos 20 kilos (Nueva Escocia, 1977).\n\n#bogavante #marisco #animales #shorts",
+  "tags": [
+    "bogavante americano",
+    "homarus americanus",
+    "langosta",
+    "marisco",
+    "animales marinos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ANTES ERA ABONO",
+  "prompt_miniatura": "a giant dark blue-green lobster on the rocky seabed raising its huge claws, next to a farm field",
+  "experimento": "control"
+}

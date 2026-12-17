@@ -1,0 +1,35 @@
+{
+  "id": "short_610_urraca_espejo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro se mira al espejo y sabe que es él.\n\nParece fácil, pero casi ningún animal lo consigue.\n\nEn dos mil ocho, unos científicos alemanes pusieron a unas urracas una pegatina de color en el cuello, que solo podían ver en el espejo.\n\nAl verse reflejadas, intentaron quitársela.\n\nHasta entonces, se creía que eso era cosa de grandes simios, delfines y elefantes.\n\nSinceramente, yo por las mañanas tardo más en reconocerme.\n\nFue el primer animal no mamífero en superar la prueba.",
+  "queries_imagenes": [
+    "Pica pica",
+    "Eurasian magpie",
+    "magpie mirror",
+    "Eurasian magpie close up",
+    "Pica pica flying",
+    "magpie on grass",
+    "Pica pica perched",
+    "magpie bird Europe"
+  ],
+  "titulo": "Este pájaro se mira al espejo y sabe que es él",
+  "descripcion": "La urraca común (Pica pica) fue en 2008 el primer animal no mamífero en superar la prueba del espejo: intentaba quitarse una marca que solo veía reflejada.\n\n#urraca #aves #animales #shorts",
+  "tags": [
+    "urraca",
+    "pica pica",
+    "prueba del espejo",
+    "aves inteligentes",
+    "animales inteligentes",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE RECONOCE",
+  "prompt_miniatura": "a black and white bird with a long iridescent tail looking at its reflection in a mirror",
+  "experimento": "control"
+}
