@@ -1,4 +1,3 @@
-short_586_avispa_caras
 short_604_carpintero_bellotero
 short_605_cacatua_cookie
 short_606_bogavante_abono
