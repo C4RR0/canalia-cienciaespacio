@@ -1,6 +1,5 @@
 short_615_agachadiza_vuelo
 short_618_tortuga_pacifico
-short_619_garrobo_veloz
 short_620_foca_hablaba
 short_621_guacharo_cueva
 short_622_caracal_salto
