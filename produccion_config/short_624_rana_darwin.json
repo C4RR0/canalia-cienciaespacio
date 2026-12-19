@@ -1,0 +1,34 @@
+{
+  "id": "short_624_rana_darwin",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta rana macho cría a sus hijos dentro de su propia garganta.\n\nEs la rana de Darwin, de los bosques de Chile y Argentina. La descubrió Darwin en su viaje en el Beagle.\n\nLa hembra pone los huevos y el macho los vigila.\n\nCuando las larvas se mueven, se las mete en la boca. Pero no se las traga: van a su saco vocal.\n\nA mí me parece la paternidad más extrema del reino animal.\n\nSemanas después, el padre abre la boca y salen ranitas completas.",
+  "queries_imagenes": [
+    "Rhinoderma darwinii",
+    "Darwin's frog",
+    "Rhinoderma darwinii male",
+    "Darwin's frog Chile",
+    "Rhinoderma",
+    "Rhinoderma darwinii leaf",
+    "Darwin's frog Rhinoderma darwinii Chiloe",
+    "Valdivian temperate rainforest"
+  ],
+  "titulo": "Esta rana macho cría a sus hijos dentro de la garganta",
+  "descripcion": "La rana de Darwin (Rhinoderma darwinii), de Chile y Argentina, descubierta por Charles Darwin: el macho cría a los renacuajos en su saco vocal y salen por su boca ya convertidos en ranitas.\n\n#ranadedarwin #anfibios #animalesraros #shorts",
+  "tags": [
+    "rana de darwin",
+    "rhinoderma darwinii",
+    "anfibios",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SUS HIJOS SALEN DE SU BOCA",
+  "prompt_miniatura": "a tiny leaf-shaped green frog on moss with small froglets coming out of its mouth"
+}

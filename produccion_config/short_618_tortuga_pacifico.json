@@ -1,0 +1,35 @@
+{
+  "id": "short_618_tortuga_pacifico",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta tortuga cruzó el océano Pacífico entero, de México a Japón, y la siguieron por satélite.\n\nSe llamaba Adelita. Era una tortuga boba que había pasado años en cautividad en Baja California.\n\nEn mil novecientos noventa y seis la soltaron con un transmisor en el caparazón.\n\nYo habría apostado a que se quedaba en la costa.\n\nNadó más de diez mil kilómetros en poco más de un año.\n\nY confirmó algo increíble: las tortugas bobas que nacen en Japón cruzan medio planeta para crecer frente a México.",
+  "queries_imagenes": [
+    "Caretta caretta",
+    "loggerhead sea turtle",
+    "Caretta caretta swimming",
+    "loggerhead turtle Japan",
+    "loggerhead turtle Baja California",
+    "Caretta caretta hatchling",
+    "loggerhead turtle satellite tag",
+    "Caretta caretta underwater"
+  ],
+  "titulo": "Esta tortuga cruzó el Pacífico entero de México a Japón",
+  "descripcion": "Adelita, una tortuga boba (Caretta caretta) liberada en Baja California en 1996, fue seguida por satélite hasta Japón: más de 10.000 km en poco más de un año.\n\n#tortugaboba #oceanopacifico #tortugasmarinas #shorts",
+  "tags": [
+    "tortuga boba",
+    "caretta caretta",
+    "adelita tortuga",
+    "tortugas marinas",
+    "oceano pacifico",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "DE MÉXICO A JAPÓN",
+  "prompt_miniatura": "a loggerhead sea turtle with a small satellite tag swimming across the open blue ocean"
+}

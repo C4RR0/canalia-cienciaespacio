@@ -1,0 +1,35 @@
+{
+  "id": "short_616_correlimos_luna",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pajarito ha volado más kilómetros que la distancia a la Luna.\n\nEs un correlimos gordo, y le llaman B noventa y cinco por su anilla. Se la pusieron en Argentina en mil novecientos noventa y cinco.\n\nCada año iba de Tierra del Fuego al Ártico y volvía. Unos treinta mil kilómetros.\n\nMientras, su especie se hundía y muchos compañeros no regresaban.\n\nPara mí, es el atleta más infravalorado del planeta.\n\nPorque él siguió volviendo. La última vez que lo vieron tenía más de veinte años.",
+  "queries_imagenes": [
+    "Calidris canutus rufa",
+    "red knot bird",
+    "Calidris canutus flock",
+    "red knot Delaware Bay",
+    "red knot horseshoe crab eggs",
+    "Calidris canutus breeding plumage",
+    "red knot band leg flag",
+    "Calidris canutus flight"
+  ],
+  "titulo": "El pájaro que ha volado más que la distancia hasta la Luna",
+  "descripcion": "B95, un correlimos gordo (Calidris canutus rufa) anillado en Argentina en 1995, migró durante más de 20 años entre Tierra del Fuego y el Ártico: más distancia que hasta la Luna.\n\n#correlimos #avesmigratorias #records #shorts",
+  "tags": [
+    "correlimos gordo",
+    "B95 moonbird",
+    "calidris canutus",
+    "aves migratorias",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS LEJOS QUE LA LUNA",
+  "prompt_miniatura": "a small shorebird with a leg band standing on a beach under a huge full moon"
+}

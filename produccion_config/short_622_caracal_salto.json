@@ -1,0 +1,35 @@
+{
+  "id": "short_622_caracal_salto",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este gato salta tres metros en vertical y atrapa pájaros en pleno vuelo.\n\nEs el caracal, de África y Asia. Su nombre viene del turco y significa oreja negra, por esos mechones tan raros.\n\nEspera agachado junto a una bandada. Cuando los pájaros despegan, salta y los derriba de un manotazo.\n\nYo no he visto nada tan elegante y tan injusto al mismo tiempo.\n\nPor eso, hace siglos, en la India y en Persia los entrenaban para cazar aves, como si fueran halcones.",
+  "queries_imagenes": [
+    "Caracal caracal",
+    "caracal jumping",
+    "caracal ears",
+    "caracal hunting",
+    "Caracal caracal Africa",
+    "caracal cat",
+    "Caracal caracal portrait",
+    "caracal leap"
+  ],
+  "titulo": "Este gato salta 3 metros y caza pájaros en pleno vuelo",
+  "descripcion": "El caracal (Caracal caracal), felino de África y Asia, salta unos 3 metros en vertical para atrapar aves al vuelo. En la India y Persia se entrenaba para cazar aves.\n\n#caracal #felinos #animalessalvajes #shorts",
+  "tags": [
+    "caracal",
+    "caracal caracal",
+    "felinos",
+    "gatos salvajes",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "3 METROS DE SALTO",
+  "prompt_miniatura": "a wild cat with black ear tufts leaping high into the air towards a flock of birds"
+}

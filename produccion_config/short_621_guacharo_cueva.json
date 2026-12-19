@@ -1,0 +1,35 @@
+{
+  "id": "short_621_guacharo_cueva",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro vive en cuevas totalmente oscuras y se orienta con chasquidos, como un murciélago.\n\nEs el guácharo, de Sudamérica, y solo sale de noche a buscar frutos.\n\nLanza clics que nosotros podemos oír y escucha cómo rebotan en la roca.\n\nY la fruta la encuentra por el olor, algo rarísimo en un pájaro.\n\nUn pájaro con sónar: me parece más de ciencia ficción que cualquier película.\n\nPero lo más loco son sus crías: engordan tanto que pesan más que sus padres.\n\nSígueme si quieres más rarezas así.",
+  "queries_imagenes": [
+    "Steatornis caripensis",
+    "oilbird",
+    "oilbird cave",
+    "Cueva del Guacharo",
+    "Steatornis caripensis nest",
+    "oilbird Trinidad",
+    "Steatornis caripensis flight",
+    "oilbird roosting"
+  ],
+  "titulo": "El pájaro que vive en cuevas oscuras y se guía con clics",
+  "descripcion": "El guácharo (Steatornis caripensis) vive en cuevas de Sudamérica, se orienta en la oscuridad con chasquidos audibles, como un murciélago, y encuentra la fruta por el olfato.\n\n#guacharo #aves #ecolocalizacion #shorts",
+  "tags": [
+    "guacharo",
+    "steatornis caripensis",
+    "oilbird",
+    "ecolocalizacion",
+    "aves raras",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "VE CON EL OÍDO",
+  "prompt_miniatura": "a brown nocturnal bird with glowing eyes flying inside a dark cave with sound waves around it"
+}

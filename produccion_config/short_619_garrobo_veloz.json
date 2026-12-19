@@ -1,0 +1,35 @@
+{
+  "id": "short_619_garrobo_veloz",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El lagarto más rápido del mundo corre a casi treinta y cinco kilómetros por hora.\n\nEs el garrobo, o iguana de cola espinosa, y vive desde México hasta Panamá.\n\nPasa las mañanas tumbado al sol, porque sin calor no puede correr.\n\nPero cuando aparece un halcón, sale disparado hacia su madriguera.\n\nYo pensaba que un lagarto tan grande sería torpe. Error total.\n\nY si lo atrapan por la cola, la suelta y escapa.\n\nSi te ha sorprendido, aquí tienes muchos más récords.",
+  "queries_imagenes": [
+    "Ctenosaura similis",
+    "black spiny-tailed iguana",
+    "Ctenosaura similis running",
+    "Ctenosaura similis Costa Rica",
+    "spiny-tailed iguana basking",
+    "Ctenosaura similis juvenile",
+    "Ctenosaura similis Mexico",
+    "Ctenosaura similis rock"
+  ],
+  "titulo": "El lagarto más rápido del mundo corre a casi 35 km/h",
+  "descripcion": "El garrobo o iguana de cola espinosa (Ctenosaura similis), de México a Panamá, es el lagarto más rápido registrado: casi 35 km/h.\n\n#garrobo #iguana #records #shorts",
+  "tags": [
+    "garrobo",
+    "ctenosaura similis",
+    "iguana de cola espinosa",
+    "reptiles",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE LO ALCANZA",
+  "prompt_miniatura": "a large spiny-tailed iguana sprinting across hot rocks with dust flying behind it"
+}

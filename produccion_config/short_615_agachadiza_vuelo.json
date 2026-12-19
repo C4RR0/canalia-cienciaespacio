@@ -1,0 +1,34 @@
+{
+  "id": "short_615_agachadiza_vuelo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro regordete vuela seis mil ochocientos kilómetros sin parar.\n\nEs la agachadiza real. Cría en los pantanos de Suecia y pasa el invierno en el centro de África.\n\nEn medio está el Sahara, y casi todas las aves migratorias paran a comer. Ella no.\n\nSinceramente, viendo esas patitas cortas y esa barriga, yo no le habría dado ni para cruzar un río.\n\nPero unos científicos suecos le pusieron sensores: lo hizo en unos cuatro días.\n\nSi te gustan los récords imposibles, quédate por aquí.",
+  "queries_imagenes": [
+    "Gallinago media",
+    "great snipe",
+    "Gallinago media flight",
+    "great snipe Norway",
+    "Gallinago media lek",
+    "great snipe bird",
+    "Gallinago media Sweden",
+    "Gallinago media portrait"
+  ],
+  "titulo": "Este pájaro regordete vuela 6.800 km sin parar en 4 días",
+  "descripcion": "La agachadiza real (Gallinago media) vuela de Suecia al centro de África sin escalas: hasta 6.800 km en unos cuatro días, según científicos de la Universidad de Lund.\n\n#agachadizareal #avesmigratorias #records #shorts",
+  "tags": [
+    "agachadiza real",
+    "gallinago media",
+    "aves migratorias",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "6.800 KM SIN PARAR",
+  "prompt_miniatura": "a plump brown wading bird with a long bill flying over the Sahara desert at dusk"
+}

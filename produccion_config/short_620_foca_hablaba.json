@@ -1,0 +1,34 @@
+{
+  "id": "short_620_foca_hablaba",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta foca aprendió a decir frases en inglés, como una persona.\n\nSe llamaba Hoover. La encontraron huérfana en Maine, Estados Unidos, en mil novecientos setenta y uno.\n\nUn pescador la crió en casa. Comía tanto que la llamaron como la marca de aspiradoras.\n\nLuego la llevaron a un acuario de Boston. Y allí empezó a hablar: decía su nombre y cosas como «¡sal de ahí!».\n\nTe juro que al oírlo pensé que era un montaje.\n\nPero lo más inquietante: hablaba con el mismo acento que el pescador.",
+  "queries_imagenes": [
+    "Phoca vitulina",
+    "harbor seal",
+    "harbor seal pup",
+    "Phoca vitulina Maine",
+    "New England Aquarium",
+    "harbor seal face",
+    "Phoca vitulina swimming",
+    "harbor seal head"
+  ],
+  "titulo": "Esta foca aprendió a hablar con el acento de su dueño",
+  "descripcion": "Hoover fue una foca común (Phoca vitulina) rescatada en Maine en 1971. En el New England Aquarium de Boston imitaba frases en inglés con el acento del hombre que la crió.\n\n#foca #animalesqueimitan #hoover #shorts",
+  "tags": [
+    "foca hoover",
+    "foca comun",
+    "phoca vitulina",
+    "animales que hablan",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "¡HABLA COMO NOSOTROS!",
+  "prompt_miniatura": "a harbor seal with its head out of the water and mouth open as if talking, aquarium background"
+}

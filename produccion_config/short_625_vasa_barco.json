@@ -1,0 +1,35 @@
+{
+  "id": "short_625_vasa_barco",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este barco de guerra se hundió en su primer viaje, a poco más de un kilómetro del puerto.\n\nEra el Vasa, del rey de Suecia, con sesenta y cuatro cañones.\n\nPero pesaba demasiado arriba. Antes de zarpar, treinta marineros corrieron de un lado a otro. Se balanceó tanto que pararon.\n\nZarpó igual, en mil seiscientos veintiocho. Una ráfaga de viento lo tumbó.\n\nLo que me fascina: lo sacaron casi intacto en mil novecientos sesenta y uno, y hoy se visita.\n\nAquí hay más historias así.",
+  "queries_imagenes": [
+    "Vasa ship",
+    "Vasa museum",
+    "Vasamuseet Stockholm",
+    "Vasa ship stern",
+    "Vasa ship model",
+    "Vasa ship cannon",
+    "Vasa ship sculptures",
+    "Vasa museum interior"
+  ],
+  "titulo": "Este barco de guerra se hundió nada más salir del puerto",
+  "descripcion": "El Vasa, buque de guerra sueco de 64 cañones, se hundió en 1628 en su viaje inaugural a poco más de 1 km del puerto de Estocolmo. Reflotado en 1961, hoy se visita en el museo Vasa.\n\n#vasa #historia #estocolmo #shorts",
+  "tags": [
+    "barco vasa",
+    "vasa",
+    "historia de suecia",
+    "naufragios",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE HUNDIÓ EN MINUTOS",
+  "prompt_miniatura": "a huge ornate 17th century wooden warship tilting and sinking in a harbor in front of a crowd"
+}

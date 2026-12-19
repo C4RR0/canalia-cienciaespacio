@@ -1,0 +1,35 @@
+{
+  "id": "short_626_ejercito_terracota",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "Unos campesinos chinos cavaban un pozo y encontraron un ejército de unos ocho mil soldados de barro.\n\nFue en mil novecientos setenta y cuatro. Eran guerreros a tamaño real, enterrados hace más de dos mil doscientos años junto al primer emperador de China.\n\nArqueros, generales, caballos y carros. Al sacarlos, su pintura se descascarillaba en minutos.\n\nPero lo que a mí me pone los pelos de punta es lo que falta.\n\nLa tumba del emperador sigue sin abrirse. Y la tierra que la cubre tiene muchísimo mercurio.",
+  "queries_imagenes": [
+    "Terracotta Army",
+    "Terracotta Army Xi'an",
+    "terracotta warriors pit 1",
+    "terracotta warrior face",
+    "Terracotta Army horses",
+    "Qin Shi Huang mausoleum",
+    "terracotta kneeling archer",
+    "Terracotta Army chariot"
+  ],
+  "titulo": "Unos campesinos cavaban un pozo y hallaron 8.000 soldados",
+  "descripcion": "Los guerreros de terracota de Xi'an (China) se encontraron en 1974 cuando unos campesinos cavaban un pozo. La tumba del primer emperador, Qin Shi Huang, sigue sin abrirse.\n\n#guerrerosdeterracota #china #historia #shorts",
+  "tags": [
+    "guerreros de terracota",
+    "ejercito de terracota",
+    "qin shi huang",
+    "china",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UN EJÉRCITO BAJO EL CAMPO",
+  "prompt_miniatura": "farmers with shovels discovering rows of life-size clay soldiers in a dusty pit"
+}

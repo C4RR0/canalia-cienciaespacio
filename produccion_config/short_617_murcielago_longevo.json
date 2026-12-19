@@ -1,0 +1,35 @@
+{
+  "id": "short_617_murcielago_longevo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este murciélago pesa unos siete gramos y puede vivir más de cuarenta años.\n\nEs el murciélago de Brandt. Un ratón de su tamaño apenas vive dos o tres años.\n\nParte de su truco: hibernar meses con el cuerpo casi apagado.\n\nA mí me parece una burla a todas las reglas de la biología.\n\nEn Siberia, unos científicos anillaron uno en mil novecientos sesenta y cuatro.\n\nY en dos mil cinco lo volvieron a capturar. Seguía vivo, cuarenta y un años después.\n\nSi te gustan estos récords, sígueme.",
+  "queries_imagenes": [
+    "Myotis brandtii",
+    "Brandt's bat",
+    "Myotis brandtii hibernation",
+    "Myotis mystacinus",
+    "Myotis hibernating cave",
+    "Myotis brandtii flight",
+    "Brandt's bat roost",
+    "whiskered bat"
+  ],
+  "titulo": "Este murciélago pesa 7 gramos y puede vivir 41 años",
+  "descripcion": "El murciélago de Brandt (Myotis brandtii) pesa unos 7 gramos y tiene el récord de longevidad de su tamaño: un macho anillado en Siberia fue recapturado vivo 41 años después.\n\n#murcielago #longevidad #records #shorts",
+  "tags": [
+    "murcielago de brandt",
+    "myotis brandtii",
+    "murcielagos",
+    "longevidad",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "41 AÑOS CON 7 GRAMOS",
+  "prompt_miniatura": "a tiny brown bat hanging in a cave next to a birthday cake with many candles"
+}

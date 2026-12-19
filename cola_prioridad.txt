@@ -661,3 +661,16 @@ short_611_grajo_piedras
 short_612_pez_espada_ojos
 short_613_krill_encoge
 short_614_cairo_cementerio
+# 2026-12-19: tanda 615-626 (rutina automática), 5:1
+short_615_agachadiza_vuelo
+short_616_correlimos_luna
+short_617_murcielago_longevo
+short_619_garrobo_veloz
+short_618_tortuga_pacifico
+short_626_ejercito_terracota
+short_622_caracal_salto
+short_621_guacharo_cueva
+short_620_foca_hablaba
+short_623_carricero_africa
+short_624_rana_darwin
+short_625_vasa_barco

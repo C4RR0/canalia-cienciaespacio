@@ -1,0 +1,34 @@
+{
+  "id": "short_623_carricero_africa",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro europeo canta con las voces de decenas de aves africanas.\n\nEs el carricero políglota. Cada macho imita, de media, a unas setenta y cinco especies.\n\nUna investigadora belga los grabó durante años: más de cien de las especies que copian son africanas.\n\nLos jóvenes pasan su primer invierno allí y lo memorizan todo.\n\nMe encanta: es como volver de vacaciones con acento extranjero.\n\nY gracias a esas imitaciones se supo en qué zona de África pasaban el invierno.\n\nSi te ha gustado, sígueme para más.",
+  "queries_imagenes": [
+    "Acrocephalus palustris",
+    "marsh warbler",
+    "marsh warbler singing",
+    "Acrocephalus palustris singing",
+    "marsh warbler nest",
+    "Acrocephalus palustris reed",
+    "marsh warbler bird",
+    "Acrocephalus palustris juvenile"
+  ],
+  "titulo": "Este pájaro europeo canta con las voces de aves africanas",
+  "descripcion": "El carricero políglota (Acrocephalus palustris) imita de media unas 75 especies, más de cien de ellas africanas, que aprende en sus cuarteles de invierno en África.\n\n#carricero #cantodeaves #aves #shorts",
+  "tags": [
+    "carricero politlota",
+    "acrocephalus palustris",
+    "canto de aves",
+    "aves que imitan",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CANTA EN AFRICANO",
+  "prompt_miniatura": "a small brown songbird singing on a reed with ghostly African birds appearing in its song"
+}
