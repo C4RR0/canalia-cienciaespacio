@@ -1,9 +1,9 @@
-# Enganche de los Shorts (datos del 2026-12-18)
+# Enganche de los Shorts (datos del 2026-12-19)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **48 %** (216.757 de 447.580).
-- Publicados en los últimos 7 días (5): **52 %**.
+- Canal (últimos 200 vídeos con datos): **48 %** (217.351 de 448.492).
+- Publicados en los últimos 7 días (4): **53 %**.
 
 ## Por tema
 
@@ -11,18 +11,18 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 |---|---|---|---|
 | espacio | 53 % | 1317 | 1 |
 | cuerpo_ciencia | 52 % | 1633 | 1 |
-| animales | 49 % | 197255 | 89 |
-| lugares | 48 % | 84083 | 32 |
-| otros | 48 % | 109566 | 50 |
+| animales | 49 % | 199310 | 90 |
+| lugares | 48 % | 84115 | 32 |
+| otros | 48 % | 108375 | 49 |
 | historia | 47 % | 14005 | 8 |
 | habilidades | 46 % | 17811 | 10 |
-| parasitos | 45 % | 21910 | 9 |
+| parasitos | 45 % | 21926 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
 | Enganche | Vistas | Media vista | Tema | Título |
 |---|---|---|---|---|
-| 61 % | 1609 | 34 s | otros | Este árbol africano guarda más de 100.000 litros de agua en su tronco |
+| 61 % | 1610 | 34 s | otros | Este árbol africano guarda más de 100.000 litros de agua en su tronco |
 | 60 % | 1779 | 18 s | animales | Si cortas este gusano en 279 trozos, obtienes 279 gusanos |
 | 60 % | 3231 | 22 s | animales | El animal terrestre más viejo nació antes que la bombilla |
 | 59 % | 2412 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
@@ -31,19 +31,19 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 58 % | 2339 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
 | 57 % | 1932 | 13 s | animales | Este pájaro hace su nido con saliva y acaba en una sopa |
 | 57 % | 5220 | 25 s | otros | Esta hembra tuvo crías sin ningún macho |
-| 57 % | 1970 | 22 s | otros | Este buitre chocó con un avión a 11.300 metros de altura |
+| 57 % | 1971 | 22 s | otros | Este buitre chocó con un avión a 11.300 metros de altura |
 
 ## Los 10 que MENOS retienen (≥800 vistas): evitar ese tipo de tema y gancho
 
 | Enganche | Vistas | Media vista | Tema | Título |
 |---|---|---|---|---|
 | 34 % | 1450 | 20 s | otros | Para el macho de esta especie, aparearse puede ser lo último que haga |
-| 36 % | 1495 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
+| 36 % | 1500 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
 | 36 % | 1563 | 23 s | animales | Este pájaro casi se muere todas las noches |
-| 36 % | 1365 | 15 s | otros | La muerde una cascabel y se la come sin inmutarse |
+| 36 % | 1366 | 15 s | otros | La muerde una cascabel y se la come sin inmutarse |
 | 37 % | 1444 | 24 s | historia | Siguió en guerra 29 años después de que terminara |
 | 38 % | 1318 | 19 s | lugares | La isla llena de conejos donde fabricaban gas venenoso |
-| 38 % | 1725 | 22 s | otros | Tres presos escaparon con cucharas y nunca los encontraron |
+| 38 % | 1728 | 22 s | otros | Tres presos escaparon con cucharas y nunca los encontraron |
 | 38 % | 1310 | 18 s | otros | El roedor más grande del mundo pesa como una persona |
 | 38 % | 1511 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
-| 38 % | 1664 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
+| 38 % | 1665 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
