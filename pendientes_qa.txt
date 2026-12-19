@@ -1,6 +1,5 @@
 short_615_agachadiza_vuelo
 short_618_tortuga_pacifico
-short_622_caracal_salto
 short_623_carricero_africa
 short_624_rana_darwin
 short_625_vasa_barco
