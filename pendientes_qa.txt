@@ -1,5 +1,4 @@
 short_627_arao_buceo
-short_628_arana_seda_dorada
 short_629_cerdo_hormiguero
 short_630_cangrejo_marmol
 short_631_gloton_viaje
