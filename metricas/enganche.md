@@ -1,9 +1,9 @@
-# Enganche de los Shorts (datos del 2026-12-20)
+# Enganche de los Shorts (datos del 2026-12-21)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **48 %** (217.851 de 449.427).
-- Publicados en los últimos 7 días (5): **51 %**.
+- Canal (últimos 200 vídeos con datos): **48 %** (217.983 de 449.704).
+- Publicados en los últimos 7 días (4): **49 %**.
 
 ## Por tema
 
@@ -11,12 +11,12 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 |---|---|---|---|
 | espacio | 53 % | 1317 | 1 |
 | cuerpo_ciencia | 52 % | 1633 | 1 |
-| animales | 49 % | 202750 | 92 |
-| lugares | 48 % | 84132 | 32 |
-| otros | 48 % | 105839 | 47 |
+| animales | 49 % | 202935 | 92 |
+| lugares | 48 % | 84146 | 32 |
+| otros | 48 % | 105901 | 47 |
 | historia | 47 % | 14005 | 8 |
-| habilidades | 46 % | 17816 | 10 |
-| parasitos | 45 % | 21935 | 9 |
+| habilidades | 46 % | 17817 | 10 |
+| parasitos | 45 % | 21950 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
@@ -39,7 +39,7 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 |---|---|---|---|---|
 | 34 % | 1450 | 20 s | otros | Para el macho de esta especie, aparearse puede ser lo último que haga |
 | 36 % | 1563 | 23 s | animales | Este pájaro casi se muere todas las noches |
-| 36 % | 1504 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
+| 36 % | 1506 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
 | 36 % | 1367 | 15 s | otros | La muerde una cascabel y se la come sin inmutarse |
 | 37 % | 1444 | 24 s | historia | Siguió en guerra 29 años después de que terminara |
 | 38 % | 1318 | 19 s | lugares | La isla llena de conejos donde fabricaban gas venenoso |
