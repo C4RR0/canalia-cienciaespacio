@@ -1,6 +1,5 @@
 short_627_arao_buceo
 short_629_cerdo_hormiguero
-short_630_cangrejo_marmol
 short_631_gloton_viaje
 short_632_puercoespin_puas
 short_633_langosta_conga
