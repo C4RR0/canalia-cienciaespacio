@@ -1,0 +1,35 @@
+{
+  "id": "short_627_arao_buceo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro baja a más de doscientos metros bajo el mar. Y luego sale volando.\n\nEs el arao de Brünnich, del Ártico. Bucea batiendo las alas, como si volara bajo el agua.\n\nPero unas alas buenas para nadar son malas para volar: cortas, y hay que batirlas sin descanso.\n\nSu gasto al volar es el más alto medido en un vertebrado.\n\nEsto me vuela la cabeza: los científicos creen que los pingüinos pasaron por lo mismo. Y eligieron el agua. Si te gustan estos récords, quédate.",
+  "queries_imagenes": [
+    "Uria lomvia",
+    "thick-billed murre",
+    "thick-billed murre flying",
+    "Brünnich's guillemot colony",
+    "Uria lomvia Svalbard",
+    "thick-billed murre swimming",
+    "Uria lomvia cliff",
+    "thick-billed murre fish"
+  ],
+  "titulo": "Este pájaro bucea a 200 metros y luego sale volando",
+  "descripcion": "El arao de Brünnich (Uria lomvia) bucea a más de 200 metros y tiene el gasto de energía en vuelo más alto medido en un vertebrado.\n\n#arao #avesmarinas #artico #shorts",
+  "tags": [
+    "arao de brunnich",
+    "uria lomvia",
+    "aves marinas",
+    "artico",
+    "animales record",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "BUCEA Y LUEGO VUELA",
+  "prompt_miniatura": "a black and white seabird diving deep underwater with bubbles, then bursting out flying from the sea surface"
+}

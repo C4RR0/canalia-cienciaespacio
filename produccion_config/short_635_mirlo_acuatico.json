@@ -1,0 +1,35 @@
+{
+  "id": "short_635_mirlo_acuatico",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro cantor camina por el fondo de los ríos. Bajo el agua y contra la corriente.\n\nEs el mirlo acuático, de los ríos de montaña de España.\n\nBusca larvas bajo las piedras, pero el agua helada querría arrastrarlo.\n\nPor eso abre las alas, se agarra con las patas y avanza paso a paso.\n\nSus plumas densas le hacen de traje, y un párpado transparente, de gafas.\n\nA mí me parece increíble: es pariente de los gorriones, no de los patos. Sígueme para más rarezas cercanas.",
+  "queries_imagenes": [
+    "Cinclus cinclus",
+    "white-throated dipper",
+    "Cinclus cinclus river",
+    "dipper underwater",
+    "white-throated dipper feeding",
+    "Cinclus cinclus stone",
+    "dipper bird stream",
+    "Cinclus cinclus juvenile"
+  ],
+  "titulo": "Este pájaro cantor camina por el fondo de los ríos",
+  "descripcion": "El mirlo acuático (Cinclus cinclus) es un pájaro cantor que camina y bucea por el fondo de los ríos de montaña, también en España.\n\n#mirloacuatico #avesdeespaña #naturaleza #shorts",
+  "tags": [
+    "mirlo acuatico",
+    "cinclus cinclus",
+    "aves de españa",
+    "pajaros",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CAMINA BAJO EL AGUA",
+  "prompt_miniatura": "a small brown and white songbird walking on the stony bottom of a clear mountain river underwater"
+}

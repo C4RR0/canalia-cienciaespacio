@@ -1,0 +1,35 @@
+{
+  "id": "short_633_langosta_conga",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Cada otoño, miles de langostas cruzan el fondo del mar en fila, como una conga.\n\nEs la langosta espinosa del Caribe. Tras las primeras tormentas frías, deja el arrecife hacia aguas más hondas.\n\nCada una toca con las antenas a la de delante. Así gastan menos y van más protegidas.\n\nPero no tiene pinzas. ¿Cómo se defiende?\n\nChirría frotando la base de las antenas, como un arco de violín.\n\nMe encanta esto: funciona hasta recién mudada, con el caparazón blando. Aquí verás más bichos con trucos así.",
+  "queries_imagenes": [
+    "Panulirus argus",
+    "Caribbean spiny lobster",
+    "spiny lobster migration",
+    "spiny lobster queue",
+    "Panulirus argus reef",
+    "Caribbean spiny lobster antennae",
+    "spiny lobster line",
+    "Panulirus argus Florida"
+  ],
+  "titulo": "Esta langosta sin pinzas marcha en fila como una conga",
+  "descripcion": "La langosta espinosa del Caribe (Panulirus argus) migra en otoño en largas filas por el fondo del mar y se defiende chirriando con las antenas, como un violín.\n\n#langosta #caribe #mar #shorts",
+  "tags": [
+    "langosta espinosa",
+    "panulirus argus",
+    "langosta del caribe",
+    "animales marinos",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "EN FILA POR EL MAR",
+  "prompt_miniatura": "a long single-file line of spiny lobsters marching across a sandy seabed, each touching the one in front with its antennae"
+}

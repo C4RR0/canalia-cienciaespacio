@@ -1,0 +1,35 @@
+{
+  "id": "short_636_abubilla_huevos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pájaro unta sus huevos con bacterias a propósito. Y gracias a eso nacen más pollos.\n\nEs la abubilla, la del penacho. Anida en huecos sucios, donde una infección puede arruinar la puesta.\n\nPor eso, en la época de cría, una glándula de la cola de la hembra fabrica un líquido oscuro y apestoso, lleno de bacterias que frenan a las peligrosas.\n\nCon el pico lo extiende por los huevos.\n\nLo descubrieron en Granada. Y me encanta el detalle final: la cáscara tiene hoyitos hechos para guardarlo.",
+  "queries_imagenes": [
+    "Upupa epops",
+    "Eurasian hoopoe",
+    "hoopoe nest",
+    "Upupa epops crest",
+    "hoopoe feeding chicks",
+    "hoopoe Spain",
+    "Upupa epops flight",
+    "hoopoe tree hole"
+  ],
+  "titulo": "Este pájaro unta sus huevos con bacterias para salvarlos",
+  "descripcion": "La hembra de abubilla (Upupa epops) unta sus huevos con una secreción llena de bacterias beneficiosas que los protege de infecciones, según investigadores de Granada.\n\n#abubilla #avesdeespaña #naturaleza #shorts",
+  "tags": [
+    "abubilla",
+    "upupa epops",
+    "aves de españa",
+    "pajaros",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "HUEVOS CON BACTERIAS",
+  "prompt_miniatura": "a hoopoe with raised orange crest inside a tree hole nest beside its eggs"
+}

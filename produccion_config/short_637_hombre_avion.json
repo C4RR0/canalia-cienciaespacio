@@ -1,0 +1,35 @@
+{
+  "id": "short_637_hombre_avion",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "Un francés se comió un avión entero. Tardó unos dos años, trocito a trocito.\n\nSe llamaba Michel Lotito. Tenía un trastorno que le empujaba a comer cosas que no son comida.\n\nY lo convirtió en espectáculo: cortaba bicicletas y televisores en pedacitos, y se los tragaba con agua y aceite.\n\nYo me pregunto quién le regaló el avión.\n\nSu estómago tenía las paredes más gruesas de lo normal.\n\nEl Libro Guinness le dio una placa de latón. Se la comió. Sígueme para más historias así de locas.",
+  "queries_imagenes": [
+    "Michel Lotito",
+    "Cessna 150",
+    "Cessna 150 aircraft",
+    "Cessna 150 parked",
+    "old bicycle",
+    "Cessna 150 cockpit",
+    "brass plaque",
+    "Grenoble"
+  ],
+  "titulo": "Este hombre se comió un avión entero durante dos años",
+  "descripcion": "Michel Lotito, «Monsieur Mangetout», se comió una avioneta Cessna 150 entre 1978 y 1980, además de bicicletas y televisores.\n\n#michellotito #historiasreales #record #shorts",
+  "tags": [
+    "michel lotito",
+    "monsieur mangetout",
+    "cessna 150",
+    "historias reales",
+    "records",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE COMIÓ UN AVIÓN",
+  "prompt_miniatura": "a man sitting at a dinner table with a knife and fork in front of a small white light aircraft cut into pieces"
+}

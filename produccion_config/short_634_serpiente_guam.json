@@ -1,0 +1,35 @@
+{
+  "id": "short_634_serpiente_guam",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta serpiente llegó a una isla escondida en un barco y dejó sus bosques casi sin pájaros.\n\nFue en Guam, en el Pacífico, tras la Segunda Guerra Mundial.\n\nAllí no tenía enemigos. Se multiplicó y fue vaciando nidos, especie tras especie.\n\nHoy esos bosques callan. Y las serpientes trepan a los cables y provocan apagones.\n\nLo que hizo Estados Unidos me parece de película.\n\nLanzó desde helicópteros ratones muertos rellenos de paracetamol. A nosotros nos quita el dolor. A ellas, las envenena.",
+  "queries_imagenes": [
+    "Boiga irregularis",
+    "brown tree snake",
+    "brown tree snake Guam",
+    "Boiga irregularis tree",
+    "Guam forest",
+    "brown tree snake power line",
+    "Guam rail",
+    "Guam island"
+  ],
+  "titulo": "Esta serpiente dejó sin pájaros los bosques de una isla",
+  "descripcion": "La serpiente arbórea marrón (Boiga irregularis) llegó a Guam tras la Segunda Guerra Mundial y acabó con casi todas sus aves de bosque. Para frenarla se lanzaron ratones con paracetamol.\n\n#serpiente #guam #especiesinvasoras #shorts",
+  "tags": [
+    "serpiente arborea marron",
+    "boiga irregularis",
+    "guam",
+    "especies invasoras",
+    "animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "BOSQUES EN SILENCIO",
+  "prompt_miniatura": "a brown tree snake coiled on a branch in a silent tropical forest with empty bird nests"
+}

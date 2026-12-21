@@ -1,0 +1,35 @@
+{
+  "id": "short_631_gloton_viaje",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Un animal de unos quince kilos recorrió ochocientos kilómetros y apareció donde no se veía uno en noventa años.\n\nEs el glotón, el miembro terrestre más grande de la familia de las comadrejas.\n\nEn dos mil nueve, le pusieron un collar con GPS a un macho joven en Wyoming, Estados Unidos.\n\nSe fue al sur. Cruzó valles, montañas y una autopista.\n\nYo daba por hecho que se perdería.\n\nLlegó a Colorado, donde no se confirmaba un glotón desde mil novecientos diecinueve. Sígueme si te gustan los viajes imposibles.",
+  "queries_imagenes": [
+    "Gulo gulo",
+    "wolverine",
+    "wolverine snow",
+    "Gulo gulo luscus",
+    "wolverine running",
+    "wolverine mountains",
+    "Rocky Mountain National Park",
+    "Grand Teton National Park"
+  ],
+  "titulo": "Este animal de 15 kilos recorrió 800 km por las montañas",
+  "descripcion": "En 2009, un glotón (Gulo gulo) con collar GPS viajó unos 800 km desde Wyoming hasta Colorado, donde no se confirmaba uno desde 1919.\n\n#gloton #wolverine #animales #shorts",
+  "tags": [
+    "gloton",
+    "gulo gulo",
+    "wolverine",
+    "animales",
+    "animales record",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "800 KM SOLO",
+  "prompt_miniatura": "a wolverine walking alone across snowy mountain ridges with a long trail of footprints behind it"
+}

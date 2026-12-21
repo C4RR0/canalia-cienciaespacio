@@ -1,0 +1,35 @@
+{
+  "id": "short_629_cerdo_hormiguero",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este animal es el único superviviente de un orden de mamíferos. No le queda ningún pariente cercano.\n\nEs el cerdo hormiguero, de África. De noche cava y traga termitas.\n\nPero en las zonas secas le falta agua. Ahí entra su socio más raro: una planta que esconde su fruto bajo tierra.\n\nÉl lo desentierra para beber, y luego entierra sus cacas con las semillas.\n\nMe parece el trato más elegante de la sabana. La planta se llama, literalmente, pepino del cerdo hormiguero. Sígueme para más socios raros.",
+  "queries_imagenes": [
+    "Orycteropus afer",
+    "aardvark",
+    "aardvark burrow",
+    "aardvark night",
+    "Orycteropus afer digging",
+    "Cucumis humifructus",
+    "aardvark termite mound",
+    "aardvark Africa"
+  ],
+  "titulo": "Este animal es el último superviviente de su grupo entero",
+  "descripcion": "El cerdo hormiguero (Orycteropus afer) es la única especie viva de su orden. Una planta, el pepino del cerdo hormiguero, depende de él para sacar su fruto de bajo tierra.\n\n#cerdohormiguero #animalesdeafrica #naturaleza #shorts",
+  "tags": [
+    "cerdo hormiguero",
+    "orycteropus afer",
+    "aardvark",
+    "animales de africa",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO LE QUEDA FAMILIA",
+  "prompt_miniatura": "an aardvark digging at night in African savanna with a small melon-like fruit half buried in the soil"
+}

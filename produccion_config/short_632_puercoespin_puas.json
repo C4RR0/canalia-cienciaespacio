@@ -1,0 +1,35 @@
+{
+  "id": "short_632_puercoespin_puas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este roedor lleva unas treinta mil púas encima. Y a veces se las clava él mismo.\n\nEs el puercoespín de Norteamérica. No lanza las púas: se sueltan al tocarlas, y tienen ganchitos que las anclan.\n\nPero vive en los árboles, comiendo corteza. Y es bastante torpe.\n\nSe cae. Más de lo que imaginas.\n\nUn biólogo descubrió el truco: sus púas están cubiertas de unas grasas que frenan a las bacterias.\n\nUn antibiótico de serie, por si se pincha. Me parece de genio.",
+  "queries_imagenes": [
+    "Erethizon dorsatum",
+    "North American porcupine",
+    "porcupine in tree",
+    "porcupine quills",
+    "Erethizon dorsatum climbing",
+    "porcupine eating bark",
+    "North American porcupine quills close",
+    "porcupine winter"
+  ],
+  "titulo": "Este roedor tiene 30.000 púas y a veces se pincha solo",
+  "descripcion": "El puercoespín norteamericano (Erethizon dorsatum) tiene unas 30.000 púas cubiertas de ácidos grasos que frenan a las bacterias, útil porque a menudo se cae de los árboles.\n\n#puercoespin #animales #naturaleza #shorts",
+  "tags": [
+    "puercoespin",
+    "erethizon dorsatum",
+    "puercoespin norteamericano",
+    "animales",
+    "animales record",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE PINCHA SOLO",
+  "prompt_miniatura": "a North American porcupine clinging clumsily to a tree branch with its quills raised"
+}

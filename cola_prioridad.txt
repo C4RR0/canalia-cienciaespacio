@@ -674,3 +674,16 @@ short_620_foca_hablaba
 short_623_carricero_africa
 short_624_rana_darwin
 short_625_vasa_barco
+# 2026-12-21: tanda 627-638 (rutina automática), 5:1
+short_627_arao_buceo
+short_631_gloton_viaje
+short_628_arana_seda_dorada
+short_632_puercoespin_puas
+short_630_cangrejo_marmol
+short_637_hombre_avion
+short_629_cerdo_hormiguero
+short_633_langosta_conga
+short_634_serpiente_guam
+short_635_mirlo_acuatico
+short_636_abubilla_huevos
+short_638_muerto_huelva

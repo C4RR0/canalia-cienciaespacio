@@ -1,0 +1,35 @@
+{
+  "id": "short_628_arana_seda_dorada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Para tejer una sola capa dorada hicieron falta más de un millón de arañas.\n\nPasó en Madagascar. Dos hombres querían hacer tela con seda de araña, algo casi imposible.\n\nEl problema: estas arañas no se pueden criar juntas. No se soportan.\n\nAsí que cada día atrapaban arañas en el campo, les sacaban el hilo con una maquinita de manivela y luego las soltaban.\n\nTardaron años.\n\nYo daba por hecho que el hilo estaba teñido. Pues no. Ese oro es el color natural de su seda.",
+  "queries_imagenes": [
+    "Trichonephila inaurata madagascariensis",
+    "Nephila madagascariensis",
+    "golden silk orb-weaver web",
+    "golden spider silk cape",
+    "golden orb weaver Madagascar",
+    "Nephila web golden",
+    "Trichonephila inaurata",
+    "spider silk textile"
+  ],
+  "titulo": "Esta araña teje hilo dorado y crearon una capa con él",
+  "descripcion": "En Madagascar se tejió una capa con la seda dorada natural de más de un millón de arañas tejedoras de seda dorada (Trichonephila inaurata madagascariensis), que se soltaban tras sacarles el hilo.\n\n#araña #madagascar #sedadearaña #shorts",
+  "tags": [
+    "araña de seda dorada",
+    "nephila",
+    "madagascar",
+    "seda de araña",
+    "animales record",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UN MILLÓN DE ARAÑAS",
+  "prompt_miniatura": "a shimmering golden cape woven from spider silk next to a large golden orb-weaver spider on its web"
+}

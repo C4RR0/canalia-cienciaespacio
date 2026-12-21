@@ -1,0 +1,35 @@
+{
+  "id": "short_638_muerto_huelva",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "control",
+  "guion": "En mil novecientos cuarenta y tres, un pescador de Huelva encontró en el mar a un oficial británico muerto, con un maletín encadenado.\n\nDentro había cartas secretas: los aliados desembarcarían en Grecia.\n\nLos alemanes recibieron copias y movieron tropas.\n\nPero el desembarco fue en Sicilia. Era un engaño.\n\nEl muerto ni siquiera era oficial: era un vagabundo galés.\n\nY esto me remueve: lo enterraron en Huelva con el nombre falso. Su nombre real no llegó a la lápida hasta mil novecientos noventa y ocho.",
+  "queries_imagenes": [
+    "Operation Mincemeat",
+    "Glyndwr Michael grave Huelva",
+    "HMS Seraph",
+    "Ewen Montagu",
+    "Punta Umbría beach",
+    "Huelva cemetery",
+    "Operation Mincemeat documents",
+    "Allied invasion of Sicily 1943"
+  ],
+  "titulo": "El muerto que llegó a una playa española y engañó a Hitler",
+  "descripcion": "La Operación Carne Picada (Mincemeat): en 1943 apareció en Huelva el cadáver de un falso oficial británico con cartas que engañaron a los alemanes sobre el desembarco en Sicilia.\n\n#operacionmincemeat #historia #segundaguerramundial #shorts",
+  "tags": [
+    "operacion mincemeat",
+    "operacion carne picada",
+    "huelva",
+    "segunda guerra mundial",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UN MUERTO CON UN PLAN",
+  "prompt_miniatura": "a fisherman on a Spanish beach at dawn finding a man in a military life jacket with a briefcase chained to him"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_630_cangrejo_marmol",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este cangrejo de río no tiene machos. Nunca se ha encontrado ninguno.\n\nApareció en mil novecientos noventa y cinco, en acuarios de Alemania. Un aficionado vio que su cangrejo se llenaba de crías sin pareja.\n\nTodas eran hembras. Y todas, copias genéticas de la madre.\n\nLa gente las regaló, las vendió y algunas acabaron en ríos y lagos.\n\nSinceramente, me inquieta que basten una sola hembra y un descuido para empezar una invasión.\n\nHoy hay millones en Madagascar. Y según su genoma, todas descienden de un único ejemplar.",
+  "queries_imagenes": [
+    "Procambarus virginalis",
+    "marbled crayfish",
+    "Marmorkrebs",
+    "Procambarus virginalis Madagascar",
+    "marbled crayfish aquarium",
+    "Procambarus fallax forma virginalis",
+    "marbled crayfish eggs",
+    "crayfish Madagascar market"
+  ],
+  "titulo": "Este cangrejo no tiene machos y todos son la misma hembra",
+  "descripcion": "El cangrejo mármol (Procambarus virginalis) se reproduce sin machos: todos son clones. Apareció en acuarios alemanes en 1995 y hoy invade Madagascar.\n\n#cangrejomarmol #especiesinvasoras #naturaleza #shorts",
+  "tags": [
+    "cangrejo marmol",
+    "procambarus virginalis",
+    "marmorkrebs",
+    "especies invasoras",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NINGÚN MACHO",
+  "prompt_miniatura": "a marbled crayfish in an aquarium surrounded by many identical tiny baby crayfish"
+}
