@@ -1,6 +1,5 @@
 short_627_arao_buceo
 short_629_cerdo_hormiguero
-short_634_serpiente_guam
 short_635_mirlo_acuatico
 short_636_abubilla_huevos
 short_637_hombre_avion
