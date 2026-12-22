@@ -1,5 +1,4 @@
 short_639_ave_paraiso_negro
-short_641_escarabajo_escalera
 short_642_oso_malayo
 short_643_pulpo_paul
 short_644_coyote_tejon
