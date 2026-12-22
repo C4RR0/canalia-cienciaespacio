@@ -1,6 +1,5 @@
 short_639_ave_paraiso_negro
 short_645_bosque_torcido
 short_646_delfines_pescadores
-short_648_cernicalo_ultravioleta
 short_649_patos_salto
 short_650_cerebro_einstein
