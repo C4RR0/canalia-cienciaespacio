@@ -1,0 +1,34 @@
+{
+  "id": "short_641_escarabajo_escalera",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este escarabajo pasó al menos cincuenta y un años dentro de la madera de una escalera.\n\nEn 1983, en una casa inglesa, salió de un peldaño un escarabajo verde metálico.\n\nEra un bupréstido dorado, de los bosques del oeste de Norteamérica.\n\nSu larva vive dentro de la madera. Si esta se seca, crece muchísimo más despacio. Pero no muere.\n\nMe encanta imaginarla masticando mientras la familia subía y bajaba.\n\nEsa madera había cruzado el océano con ella dentro. Si te gustan bichos así de tercos, aquí hay más.",
+  "queries_imagenes": [
+    "Buprestis aurulenta",
+    "golden buprestid",
+    "Buprestis aurulenta beetle",
+    "Buprestidae",
+    "jewel beetle",
+    "Buprestis",
+    "wooden staircase",
+    "Douglas fir forest"
+  ],
+  "titulo": "Este escarabajo vivió 51 años dentro de una escalera",
+  "descripcion": "El bupréstido dorado (Buprestis aurulenta) tiene el récord de insecto más longevo: en 1983 uno salió de una escalera en Inglaterra tras al menos 51 años como larva dentro de la madera.\n\n#escarabajo #insectos #records #shorts",
+  "tags": [
+    "bupréstido dorado",
+    "buprestis aurulenta",
+    "escarabajo",
+    "insectos",
+    "récords animales",
+    "shorts"
+  ],
+  "hook_miniatura": "51 AÑOS ESCONDIDO",
+  "prompt_miniatura": "a metallic green jewel beetle emerging from a hole in an old wooden stair step",
+  "experimento": "cierre_suscripcion"
+}

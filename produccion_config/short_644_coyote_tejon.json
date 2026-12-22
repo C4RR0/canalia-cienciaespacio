@@ -1,0 +1,34 @@
+{
+  "id": "short_644_coyote_tejon",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Un coyote y un tejón, rivales por la misma comida, a veces cazan juntos.\n\nEl coyote corre pero no excava; el tejón excava pero corre despacio.\n\nJuntos, la presa no tiene salida: si se esconde bajo tierra, la saca el tejón. Si huye, la alcanza el coyote.\n\nEn 2020, una cámara grabó a un coyote esperando a un tejón para cruzar juntos un túnel.\n\nY lo que a mí me derrite: mientras espera, el coyote da botes como un cachorro para que el tejón lo siga.",
+  "queries_imagenes": [
+    "Canis latrans",
+    "Taxidea taxus",
+    "American badger",
+    "coyote",
+    "coyote and badger",
+    "American badger digging",
+    "coyote hunting",
+    "Urocitellus ground squirrel"
+  ],
+  "titulo": "Estos dos depredadores rivales se alían para cazar juntos",
+  "descripcion": "Coyotes (Canis latrans) y tejones americanos (Taxidea taxus) a veces cazan juntos ardillas de tierra: el tejón excava y el coyote persigue a las que huyen. En 2020 se grabó a una pareja cruzando un túnel en California.\n\n#coyote #tejon #animales #shorts",
+  "tags": [
+    "coyote",
+    "tejón americano",
+    "coyote y tejón",
+    "animales que cooperan",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ENEMIGOS Y SOCIOS",
+  "prompt_miniatura": "a coyote and an American badger walking side by side across a grassy prairie at dusk",
+  "experimento": "control"
+}

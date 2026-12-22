@@ -1,0 +1,34 @@
+{
+  "id": "short_643_pulpo_paul",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pulpo acertó los ocho partidos que pronosticó en el Mundial de 2010.\n\nSe llamaba Paul y vivía en Alemania.\n\nLe ponían dos cajas con comida y una bandera cada una. La que abría primero, ganaba.\n\nEn semifinales eligió a España, contra su propia afición. Y acertó. Luego, también la final.\n\nYo no creo en pulpos adivinos, pero ese verano cualquiera habría dudado.\n\nLo mejor: dos años antes, en la final de la Eurocopa, eligió a Alemania contra España. Y falló. Si te van estas historias, quédate.",
+  "queries_imagenes": [
+    "Paul the Octopus",
+    "Octopus vulgaris",
+    "common octopus",
+    "Sea Life Oberhausen",
+    "2010 FIFA World Cup final",
+    "octopus aquarium",
+    "Octopus vulgaris aquarium",
+    "Soccer City Johannesburg"
+  ],
+  "titulo": "Este pulpo acertó los ocho partidos del Mundial de 2010",
+  "descripcion": "El pulpo Paul, del Sea Life de Oberhausen (Alemania), acertó los 8 partidos que pronosticó en el Mundial de 2010, incluida la final que ganó España. En la final de la Eurocopa 2008 había fallado.\n\n#pulpopaul #mundial2010 #pulpo #shorts",
+  "tags": [
+    "pulpo paul",
+    "mundial 2010",
+    "pulpo",
+    "españa campeona",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "8 DE 8",
+  "prompt_miniatura": "an octopus in an aquarium choosing between two transparent boxes with Spain and Germany flags",
+  "experimento": "cierre_suscripcion"
+}

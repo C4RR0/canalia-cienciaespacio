@@ -687,3 +687,17 @@ short_634_serpiente_guam
 short_635_mirlo_acuatico
 short_636_abubilla_huevos
 short_638_muerto_huelva
+
+# 2026-12-22: tanda 639-650 (rutina automática), 5:1
+short_639_ave_paraiso_negro
+short_640_libelula_cazadora
+short_641_escarabajo_escalera
+short_642_oso_malayo
+short_644_coyote_tejon
+short_645_bosque_torcido
+short_643_pulpo_paul
+short_646_delfines_pescadores
+short_647_pitohui_venenoso
+short_649_patos_salto
+short_648_cernicalo_ultravioleta
+short_650_cerebro_einstein

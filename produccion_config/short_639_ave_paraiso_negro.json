@@ -1,0 +1,34 @@
+{
+  "id": "short_639_ave_paraiso_negro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro tiene plumas tan negras que absorben el noventa y nueve coma noventa y cinco por ciento de la luz.\n\nEs el ave del paraíso soberbia, de Nueva Guinea.\n\nEl macho quiere destacar en una selva oscura.\n\nAbre una capa negra y enseña un escudo azul que, a su lado, parece encendido.\n\nMe parece el truco más elegante de la naturaleza.\n\nY no es un tinte: son diminutas estructuras que atrapan la luz. Si te ha sorprendido, aquí hay cosas más raras.",
+  "queries_imagenes": [
+    "Lophorina superba",
+    "superb bird-of-paradise",
+    "Lophorina superba male display",
+    "superb bird-of-paradise male",
+    "Lophorina",
+    "Paradisaeidae New Guinea",
+    "bird-of-paradise display",
+    "New Guinea rainforest"
+  ],
+  "titulo": "Este pájaro tiene plumas que absorben el 99,95 % de la luz",
+  "descripcion": "El ave del paraíso soberbia (Lophorina superba) de Nueva Guinea tiene plumas ultranegras que absorben hasta el 99,95 % de la luz gracias a microestructuras (McCoy et al., 2018).\n\n#avedelparaiso #aves #animalesraros #shorts",
+  "tags": [
+    "ave del paraiso soberbia",
+    "ave del paraiso",
+    "plumas ultranegras",
+    "aves de nueva guinea",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS NEGRO QUE EL NEGRO",
+  "prompt_miniatura": "a superb bird-of-paradise male displaying its ultra-black oval cape and bright blue breast shield in a dark rainforest",
+  "experimento": "cierre_suscripcion"
+}

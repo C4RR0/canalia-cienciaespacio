@@ -1,0 +1,34 @@
+{
+  "id": "short_640_libelula_cazadora",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este insecto atrapa más del noventa por ciento de las presas que persigue.\n\nEs la libélula, y caza en pleno vuelo a insectos que esquivan.\n\nPero no los persigue sin más: calcula hacia dónde irá la presa y vuela directa a cortarle el paso, como un misil.\n\nMueve cada una de sus cuatro alas por separado.\n\nTe confieso que, si yo fuera un mosquito, no dormiría tranquilo.\n\nY todo eso lo calcula con un cerebro más pequeño que un grano de arroz.",
+  "queries_imagenes": [
+    "dragonfly in flight",
+    "Libellulidae",
+    "Erythemis simplicicollis",
+    "dragonfly compound eyes",
+    "dragonfly wings",
+    "Anax imperator flying",
+    "Libellula depressa",
+    "dragonfly perched"
+  ],
+  "titulo": "Este insecto atrapa más del 90 % de las presas que ataca",
+  "descripcion": "Las libélulas atrapan más del 90 % de las presas que persiguen: predicen la trayectoria del insecto y vuelan a interceptarlo.\n\n#libelula #insectos #animales #shorts",
+  "tags": [
+    "libelula",
+    "libelulas",
+    "insectos",
+    "depredadores",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO FALLA NUNCA",
+  "prompt_miniatura": "close-up of a dragonfly in mid-flight with huge compound eyes and four transparent wings, sunlight over a pond",
+  "experimento": "control"
+}

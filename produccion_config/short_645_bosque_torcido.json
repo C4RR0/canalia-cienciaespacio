@@ -1,0 +1,34 @@
+{
+  "id": "short_645_bosque_torcido",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En un bosque de Polonia hay unos cuatrocientos pinos doblados en forma de gancho, y nadie sabe por qué.\n\nLos plantaron hacia 1930, cerca de Gryfino.\n\nTodos se tuercen junto al suelo y luego suben rectos. Casi todos apuntan al norte. Y los pinos de alrededor crecen normales.\n\nSe habla de nieve, de tanques o de carpinteros que querían madera curva. Nada está demostrado.\n\nPara mí, lo inquietante es que alguien lo sabía y se llevó el secreto. Si te gustan los misterios, aquí hay más.",
+  "queries_imagenes": [
+    "Krzywy Las",
+    "Crooked Forest Gryfino",
+    "Crooked Forest Poland",
+    "Krzywy Las Nowe Czarnowo",
+    "Crooked Forest pine trees",
+    "Krzywy Las winter",
+    "Gryfino",
+    "Pinus sylvestris forest Poland"
+  ],
+  "titulo": "El bosque de pinos doblados que nadie sabe explicar",
+  "descripcion": "El Bosque Torcido (Krzywy Las), cerca de Gryfino (Polonia), tiene unos 400 pinos plantados hacia 1930 que se doblan junto al suelo, casi todos hacia el norte. Nadie sabe por qué.\n\n#bosquetorcido #polonia #misterios #shorts",
+  "tags": [
+    "bosque torcido",
+    "krzywy las",
+    "polonia",
+    "misterios sin resolver",
+    "lugares increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE SABE POR QUÉ",
+  "prompt_miniatura": "a forest of pine trees all bent sharply at the base in the same direction, misty morning light",
+  "experimento": "cierre_suscripcion"
+}

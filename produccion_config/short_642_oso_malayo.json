@@ -1,0 +1,34 @@
+{
+  "id": "short_642_oso_malayo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En 2023, medio internet acusó a un zoo de China de tener a una persona disfrazada de oso.\n\nEra Angela, una osa malaya del zoo de Hangzhou. Se ponía de pie con los brazos colgando, como un vecino aburrido.\n\nEl zoo tuvo que aclarar en público que no era ningún disfraz.\n\nY la confusión tiene sentido: es el oso más pequeño del mundo, y de pie parece una persona bajita.\n\nYo también habría dudado.\n\nSu arma secreta: una lengua de más de veinte centímetros para sacar miel.",
+  "queries_imagenes": [
+    "Helarctos malayanus",
+    "sun bear",
+    "sun bear standing",
+    "Malayan sun bear",
+    "sun bear tongue",
+    "Helarctos malayanus zoo",
+    "sun bear climbing",
+    "Hangzhou Zoo"
+  ],
+  "titulo": "Este oso camina tan humano que creían que era un disfraz",
+  "descripcion": "El oso malayo (Helarctos malayanus) es el oso más pequeño del mundo. En 2023 la osa Angela del zoo de Hangzhou se hizo viral porque muchos creían que era una persona disfrazada.\n\n#osomalayo #osos #animales #shorts",
+  "tags": [
+    "oso malayo",
+    "helarctos malayanus",
+    "osos",
+    "animales virales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "¿UNA PERSONA DISFRAZADA?",
+  "prompt_miniatura": "a small sun bear standing upright on two legs like a person, looking at the camera in a zoo enclosure",
+  "experimento": "control"
+}

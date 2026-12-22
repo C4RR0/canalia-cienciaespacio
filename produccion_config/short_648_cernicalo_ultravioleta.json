@@ -1,0 +1,34 @@
+{
+  "id": "short_648_cernicalo_ultravioleta",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pequeño halcón encuentra a sus presas siguiendo rastros de orina que tú no podrías ver.\n\nEs el cernícalo vulgar, el que se queda quieto en el aire junto a las carreteras.\n\nBusca topillos escondidos en la hierba, casi invisibles desde arriba.\n\nPero marcan sus caminos con orina, y esa orina refleja la luz ultravioleta. El cernícalo ve esa luz.\n\nLo demostraron en Finlandia en 1995, y a mí me parece un superpoder de película.\n\nPara él, el campo está lleno de caminos que brillan.",
+  "queries_imagenes": [
+    "Falco tinnunculus",
+    "common kestrel hovering",
+    "Falco tinnunculus hovering",
+    "kestrel hunting",
+    "Microtus agrestis",
+    "field vole",
+    "common kestrel male",
+    "kestrel perched"
+  ],
+  "titulo": "Este halcón sigue rastros de orina que tú no podrías ver",
+  "descripcion": "El cernícalo vulgar (Falco tinnunculus) ve la luz ultravioleta y localiza las zonas con topillos por sus marcas de orina, que reflejan el UV (Viitala et al., Nature, 1995).\n\n#cernicalo #aves #animales #shorts",
+  "tags": [
+    "cernícalo vulgar",
+    "falco tinnunculus",
+    "cernícalo",
+    "aves de españa",
+    "visión ultravioleta",
+    "shorts"
+  ],
+  "hook_miniatura": "VE LO INVISIBLE",
+  "prompt_miniatura": "a common kestrel hovering in the air above a green meadow, wings spread, glowing trails in the grass below",
+  "experimento": "control"
+}

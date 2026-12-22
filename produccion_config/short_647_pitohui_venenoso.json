@@ -1,0 +1,34 @@
+{
+  "id": "short_647_pitohui_venenoso",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pájaro es venenoso, y se descubrió porque un científico se chupó un rasguño.\n\nEn 1989, en Nueva Guinea, un pitohui naranja y negro arañó a Jack Dumbacher mientras lo sacaba de una red.\n\nSe chupó la herida y se le durmieron los labios.\n\nSus plumas llevan batracotoxina, el veneno de las ranas dardo.\n\nReconozco que yo jamás me habría chupado nada en plena selva.\n\nY no lo fabrica: lo saca de unos escarabajos que come. Si quieres más animales que no deberías tocar, sigue el canal.",
+  "queries_imagenes": [
+    "Pitohui dichrous",
+    "hooded pitohui",
+    "Pitohui",
+    "Pitohui kirhocephalus",
+    "variable pitohui",
+    "New Guinea birds",
+    "Choresine beetle",
+    "Papua New Guinea rainforest"
+  ],
+  "titulo": "Este pájaro es venenoso y se descubrió por un rasguño",
+  "descripcion": "El pitohui encapuchado (Pitohui dichrous) de Nueva Guinea tiene batracotoxina en las plumas y la piel. Jack Dumbacher lo descubrió en 1989 al notar que se le dormían los labios tras chuparse un arañazo.\n\n#pitohui #avesvenenosas #animalesraros #shorts",
+  "tags": [
+    "pitohui",
+    "pitohui encapuchado",
+    "pájaro venenoso",
+    "aves de nueva guinea",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO LO TOQUES",
+  "prompt_miniatura": "an orange and black songbird perched on a branch in a misty New Guinea rainforest",
+  "experimento": "cierre_suscripcion"
+}

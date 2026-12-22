@@ -1,0 +1,34 @@
+{
+  "id": "short_649_patos_salto",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Estos patitos saltan desde un hueco en un árbol, a veces a más de diez metros, con solo un día de vida.\n\nEs el pato joyuyo. La madre anida en árboles, pero los patitos no vuelan y deben llegar al agua.\n\nAsí que ella los llama desde abajo, y uno a uno se tiran al vacío.\n\nYo lo he visto en vídeo y se me encoge el estómago.\n\nPesan tan poco que casi siempre rebotan y salen corriendo. Si te ha encogido el corazón, sigue el canal.",
+  "queries_imagenes": [
+    "Aix sponsa",
+    "wood duck",
+    "wood duck ducklings",
+    "Aix sponsa female",
+    "wood duck nest box",
+    "wood duck tree cavity",
+    "Aix sponsa male",
+    "wood duck ducklings jumping"
+  ],
+  "titulo": "Estos patitos saltan desde un árbol al día de nacer",
+  "descripcion": "Las crías del pato joyuyo (Aix sponsa) saltan desde nidos en huecos de árboles, a veces a más de 10 metros, cuando solo tienen un día de vida, y casi siempre salen ilesas.\n\n#patojoyuyo #patos #animales #shorts",
+  "tags": [
+    "pato joyuyo",
+    "aix sponsa",
+    "patitos",
+    "aves",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SALTAN AL VACÍO",
+  "prompt_miniatura": "a tiny fluffy duckling leaping from a tree hole high above the forest floor, its mother waiting below",
+  "experimento": "cierre_suscripcion"
+}

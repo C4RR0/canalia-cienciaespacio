@@ -1,0 +1,34 @@
+{
+  "id": "short_650_cerebro_einstein",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En 1955, el médico que hizo la autopsia de Albert Einstein se llevó su cerebro sin permiso de la familia.\n\nSe llamaba Thomas Harvey y quería descubrir el secreto del genio.\n\nLo cortó en más de doscientos trozos y lo guardó en tarros. Por no devolverlo, perdió su trabajo.\n\nDurante décadas lo llevó consigo, e incluso cruzó Estados Unidos con él en el maletero.\n\nPara mí, es la obsesión más rara de la ciencia.\n\nY al final, aquel cerebro pesaba menos que la media.",
+  "queries_imagenes": [
+    "Albert Einstein",
+    "Albert Einstein 1947",
+    "Thomas Stoltz Harvey",
+    "Einstein brain",
+    "Princeton Hospital",
+    "Einstein Princeton",
+    "Albert Einstein portrait",
+    "Princeton New Jersey"
+  ],
+  "titulo": "Este médico se llevó a su casa el cerebro de un genio",
+  "descripcion": "En 1955 el patólogo Thomas Harvey extrajo el cerebro de Albert Einstein durante la autopsia sin permiso de la familia, lo cortó en unos 240 bloques y lo conservó durante décadas. Pesaba 1.230 gramos, menos que la media.\n\n#einstein #historia #ciencia #shorts",
+  "tags": [
+    "cerebro de einstein",
+    "albert einstein",
+    "thomas harvey",
+    "historia de la ciencia",
+    "historias increibles",
+    "shorts"
+  ],
+  "hook_miniatura": "LO GUARDÓ 40 AÑOS",
+  "prompt_miniatura": "a vintage glass jar on a wooden shelf in a 1950s doctor's office, dramatic lighting",
+  "experimento": "control"
+}
