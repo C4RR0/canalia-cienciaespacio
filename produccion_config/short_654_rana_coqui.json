@@ -1,0 +1,34 @@
+{
+  "id": "short_654_rana_coqui",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta rana mide unos cuatro centímetros y su canto puede llegar a noventa decibelios, tanto como un cortacésped.\n\nEs el coquí, de Puerto Rico. Su nombre imita lo que canta el macho: co, quí.\n\nAllí es un símbolo nacional.\n\nPero a finales de los ochenta llegó a Hawái escondido en plantas. Sin depredadores, se multiplicó, y muchos vecinos se quejan de que no pueden dormir.\n\nYo, sinceramente, lo pondría de nana.\n\nY lo más curioso: no tiene renacuajos. Del huevo sale ya una ranita.",
+  "queries_imagenes": [
+    "Eleutherodactylus coqui",
+    "coqui frog",
+    "coqui frog Puerto Rico",
+    "coqui frog Hawaii",
+    "Eleutherodactylus coqui calling",
+    "coqui frog eggs",
+    "El Yunque National Forest",
+    "Puerto Rico rainforest frog"
+  ],
+  "titulo": "Esta rana de cuatro centímetros grita como un cortacésped",
+  "descripcion": "El coquí (Eleutherodactylus coqui), símbolo de Puerto Rico, canta a unos 90 decibelios; en Hawái es una especie invasora.\n\n#ranas #puertorico #animalesraros #shorts",
+  "tags": [
+    "coqui",
+    "eleutherodactylus coqui",
+    "rana coqui",
+    "puerto rico",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "TAN RUIDOSA COMO UN MOTOR",
+  "prompt_miniatura": "a tiny brown tree frog singing with its throat sac inflated on a green leaf at night",
+  "experimento": "control"
+}

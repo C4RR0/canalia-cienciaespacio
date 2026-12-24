@@ -1,0 +1,34 @@
+{
+  "id": "short_662_isla_bouvet",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "La isla más remota del mundo está a unos mil setecientos kilómetros de cualquier tierra. Y alguien llegó a ella en un bote.\n\nEs la isla Bouvet, de Noruega, y casi toda es hielo.\n\nSu descubridor apuntó mal su posición, y nadie volvió a encontrarla en casi setenta años.\n\nEn mil novecientos sesenta y cuatro, unos científicos hallaron allí un bote salvavidas abandonado, sin ninguna marca.\n\nY esto me pone los pelos de punta.\n\nNunca se ha sabido de dónde vino ni quién iba dentro.",
+  "queries_imagenes": [
+    "Bouvet Island",
+    "Bouvetøya",
+    "Bouvet Island glacier",
+    "Bouvet Island coast",
+    "Bouvetoya",
+    "Bouvet Island aerial",
+    "Kapp Valdivia Bouvet",
+    "Bouvet Island research station"
+  ],
+  "titulo": "La isla más remota del mundo guarda un bote sin dueño",
+  "descripcion": "La isla Bouvet, territorio noruego del Atlántico Sur, es la isla más remota del planeta; en 1964 se encontró allí un bote salvavidas abandonado que nunca se identificó.\n\n#islabouvet #misterios #lugaresincreibles #shorts",
+  "tags": [
+    "isla bouvet",
+    "bouvetoya",
+    "islas remotas",
+    "misterios",
+    "lugares increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "NADIE SABE DE QUIÉN ERA",
+  "prompt_miniatura": "a small abandoned lifeboat on the shore of a remote ice-covered volcanic island under grey skies",
+  "experimento": "control"
+}

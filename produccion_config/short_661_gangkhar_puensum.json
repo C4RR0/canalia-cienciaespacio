@@ -1,0 +1,34 @@
+{
+  "id": "short_661_gangkhar_puensum",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "La montaña más alta que nadie ha escalado mide siete mil quinientos setenta metros, y quizá nadie la escale jamás.\n\nEs el Gangkhar Puensum, en Bután.\n\nEn los ochenta, cuatro expediciones fracasaron.\n\nDespués, Bután prohibió escalar montañas de más de seis mil metros: para su gente, en las cumbres viven espíritus.\n\nA mí me encanta que quede una cima sin huellas.\n\nUnos japoneses lo intentaron desde China, pero les retiraron el permiso. Acabaron subiendo a la montaña de al lado.\n\nSi te gustan los lugares imposibles, sígueme.",
+  "queries_imagenes": [
+    "Gangkhar Puensum",
+    "Gangkhar Puensum Bhutan",
+    "Bhutan Himalaya",
+    "Liankang Kangri",
+    "Bhutan mountains",
+    "Gangkhar Puensum from Ura",
+    "Himalaya Bhutan peaks",
+    "Bumthang Bhutan"
+  ],
+  "titulo": "La montaña más alta que nadie ha conseguido escalar",
+  "descripcion": "El Gangkhar Puensum (7.570 m), en Bután, es la montaña más alta sin escalar: Bután prohíbe subir a cumbres de más de 6.000 metros.\n\n#butan #himalaya #lugaresincreibles #shorts",
+  "tags": [
+    "gangkhar puensum",
+    "butan",
+    "himalaya",
+    "montañas",
+    "lugares increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "NADIE HA LLEGADO ARRIBA",
+  "prompt_miniatura": "a remote snowy Himalayan peak above clouds with prayer flags in the foreground",
+  "experimento": "cierre_suscripcion"
+}

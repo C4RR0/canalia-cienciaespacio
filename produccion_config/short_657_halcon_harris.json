@@ -1,0 +1,34 @@
+{
+  "id": "short_657_halcon_harris",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este halcón no caza solo: caza en equipo, como una manada de lobos.\n\nEs el halcón de Harris, de América, y vive en grupos familiares.\n\nPara cazar una liebre se reparten el trabajo: unos la asustan y otros la esperan.\n\nA mí me parece un equipo de fútbol con plumas.\n\nPero lo más raro llega cuando descansan: como en el desierto faltan ramas, se suben unos encima de otros, hasta tres en torre.\n\nSi te gustan las aves listas, aquí tienes muchas más.",
+  "queries_imagenes": [
+    "Parabuteo unicinctus",
+    "Harris's hawk",
+    "Harris's hawk group",
+    "Harris hawk perched",
+    "Harris's hawk flight",
+    "Parabuteo unicinctus saguaro",
+    "Harris hawk desert",
+    "Harris's hawk hunting"
+  ],
+  "titulo": "Este halcón caza en grupo y se sube a la espalda de otro",
+  "descripcion": "El halcón de Harris (Parabuteo unicinctus) caza en grupos familiares y, cuando faltan posaderos, se sube a la espalda de otro.\n\n#halcones #aves #animalesraros #shorts",
+  "tags": [
+    "halcon de harris",
+    "parabuteo unicinctus",
+    "aves rapaces",
+    "halcones",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "CAZAN EN EQUIPO",
+  "prompt_miniatura": "three brown hawks stacked on top of each other on a tall desert cactus",
+  "experimento": "cierre_suscripcion"
+}

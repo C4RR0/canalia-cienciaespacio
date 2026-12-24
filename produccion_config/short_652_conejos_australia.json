@@ -1,0 +1,34 @@
+{
+  "id": "short_652_conejos_australia",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Un hombre soltó veinticuatro conejos en Australia y provocó la expansión de un mamífero más rápida jamás registrada.\n\nFue en mil ochocientos cincuenta y nueve. Thomas Austin quería algo que cazar en su finca.\n\nSin apenas depredadores, los conejos se multiplicaron sin freno. Arrasaban pastos y cosechas.\n\nDiez años después se cazaban millones al año, y no se notaba.\n\nSinceramente, pocas veces un capricho ha salido tan caro.\n\nEn mil novecientos cincuenta soltaron un virus. Funcionó. Pero los supervivientes se hicieron resistentes, y volvieron.",
+  "queries_imagenes": [
+    "rabbits in Australia",
+    "rabbit plague Australia",
+    "European rabbit Australia",
+    "rabbit-proof fence",
+    "Oryctolagus cuniculus",
+    "rabbit warren Australia",
+    "rabbits waterhole Australia",
+    "myxomatosis rabbit control Australia"
+  ],
+  "titulo": "Un hombre soltó 24 conejos y Australia aún lo paga",
+  "descripcion": "En 1859 Thomas Austin soltó 24 conejos europeos en su finca de Victoria: fue la expansión de un mamífero más rápida registrada y una plaga que Australia aún combate.\n\n#conejos #australia #especiesinvasoras #shorts",
+  "tags": [
+    "conejos en australia",
+    "thomas austin",
+    "plaga de conejos",
+    "especies invasoras",
+    "australia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "24 SE VOLVIERON MILLONES",
+  "prompt_miniatura": "a huge swarm of wild rabbits around a waterhole in the dry Australian outback",
+  "experimento": "control"
+}

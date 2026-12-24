@@ -1,0 +1,34 @@
+{
+  "id": "short_660_arana_pavo_real",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta araña mide unos cinco milímetros y baila como un pavo real para conquistar a la hembra.\n\nEs la araña pavo real, de Australia. El macho lleva en el abdomen un abanico de colores.\n\nCuando encuentra una hembra, lo despliega, levanta dos patas y se mueve de lado a lado.\n\nEl baile puede durar varios minutos.\n\nYo no he visto a nadie esforzarse tanto en una primera cita.\n\nPero hay mucha presión: si a ella no le convence, puede atacarle. Bailar mal puede costarle la vida.",
+  "queries_imagenes": [
+    "Maratus volans",
+    "peacock spider",
+    "peacock spider male display",
+    "Maratus",
+    "Maratus speciosus",
+    "peacock spider courtship",
+    "Maratus pardus",
+    "Salticidae Maratus"
+  ],
+  "titulo": "Esta araña de cinco milímetros baila como un pavo real",
+  "descripcion": "El macho de la araña pavo real (Maratus volans), de Australia, despliega un abanico de colores y baila para conquistar a la hembra.\n\n#arañas #australia #animalesraros #shorts",
+  "tags": [
+    "araña pavo real",
+    "maratus volans",
+    "arañas saltadoras",
+    "australia",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL BAILE DE SU VIDA",
+  "prompt_miniatura": "a tiny jumping spider raising a bright red and blue iridescent fan on its back, macro photo",
+  "experimento": "control"
+}

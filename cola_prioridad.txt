@@ -701,3 +701,17 @@ short_647_pitohui_venenoso
 short_649_patos_salto
 short_648_cernicalo_ultravioleta
 short_650_cerebro_einstein
+
+# 2026-12-24: tanda 651-662 (rutina automática), 5:1
+short_651_arana_trampilla
+short_652_conejos_australia
+short_654_rana_coqui
+short_653_pez_devils_hole
+short_655_carpa_plateada
+short_661_gangkhar_puensum
+short_656_salamandra_algas
+short_657_halcon_harris
+short_658_mofeta_manchada
+short_659_cangrejo_decorador
+short_660_arana_pavo_real
+short_662_isla_bouvet

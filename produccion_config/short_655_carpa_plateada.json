@@ -1,0 +1,34 @@
+{
+  "id": "short_655_carpa_plateada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez salta hasta tres metros fuera del agua, y ha roto narices a pescadores.\n\nEs la carpa plateada. Llegó a Estados Unidos en los setenta para limpiar estanques.\n\nPero las riadas la soltaron en la cuenca del Misisipi.\n\nEl ruido de los motores la asusta y salta en masa contra las barcas.\n\nA mí me parece la venganza más absurda de la naturaleza.\n\nPara frenarla, Illinois le cambió el nombre: ahora se vende como copi, para que la gente se la coma.\n\nSígueme para más animales imposibles.",
+  "queries_imagenes": [
+    "Hypophthalmichthys molitrix",
+    "silver carp jumping",
+    "silver carp Illinois River",
+    "Asian carp jumping boat",
+    "silver carp",
+    "flying carp Illinois",
+    "silver carp Mississippi River",
+    "copi fish"
+  ],
+  "titulo": "Este pez salta tres metros y golpea a los pescadores",
+  "descripcion": "La carpa plateada (Hypophthalmichthys molitrix), invasora en EE. UU., salta hasta 3 metros al oír los motores; en Illinois se rebautizó como «copi» para venderla.\n\n#peces #especiesinvasoras #animalesraros #shorts",
+  "tags": [
+    "carpa plateada",
+    "hypophthalmichthys molitrix",
+    "carpa asiatica",
+    "especies invasoras",
+    "peces raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "LLUEVEN PECES",
+  "prompt_miniatura": "dozens of silver fish leaping high out of a river behind a small motorboat",
+  "experimento": "cierre_suscripcion"
+}

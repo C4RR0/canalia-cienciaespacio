@@ -1,0 +1,34 @@
+{
+  "id": "short_653_pez_devils_hole",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez vive en un solo lugar del mundo: una charca del desierto más pequeña que una pista de tenis.\n\nEs el cachorrito de Devils Hole, en Nevada, y mide dos o tres centímetros.\n\nCome y cría en una repisa de roca, justo bajo la superficie.\n\nEn dos mil trece llegaron a contarse solo treinta y cinco.\n\nMe parece increíble que una especie entera quepa en un charco.\n\nLo más raro: nadie ha visto nunca el fondo de esa charca.\n\nSi te ha sorprendido, aquí hay más rarezas.",
+  "queries_imagenes": [
+    "Cyprinodon diabolis",
+    "Devils Hole pupfish",
+    "Devils Hole Nevada",
+    "Devils Hole Ash Meadows",
+    "Ash Meadows National Wildlife Refuge",
+    "Devils Hole pool",
+    "pupfish Death Valley",
+    "Ash Meadows Nevada desert"
+  ],
+  "titulo": "El pez cuyo mundo entero es una charca del desierto",
+  "descripcion": "El cachorrito de Devils Hole (Cyprinodon diabolis) solo vive en una charca de una cueva de Nevada; en 2013 se contaron apenas 35 ejemplares.\n\n#peces #nevada #animalesraros #shorts",
+  "tags": [
+    "cachorrito de devils hole",
+    "cyprinodon diabolis",
+    "devils hole",
+    "peces raros",
+    "animales en peligro",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SU MUNDO ES UN CHARCO",
+  "prompt_miniatura": "a tiny blue fish swimming over a shallow rock shelf in a dark desert cave pool",
+  "experimento": "cierre_suscripcion"
+}

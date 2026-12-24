@@ -1,0 +1,34 @@
+{
+  "id": "short_656_salamandra_algas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Los huevos de esta salamandra se vuelven verdes porque dentro de ellos crece un alga.\n\nEs la salamandra moteada, de Norteamérica. Pone sus huevos en charcas, en bolas de gelatina.\n\nEl alga da oxígeno al embrión, y el embrión le deja sus desechos como abono.\n\nY para mí, es lo más parecido a un animal con placas solares.\n\nPero en dos mil once descubrieron algo más: el alga entra en las células del embrión. Ningún otro vertebrado conocido lo hace.",
+  "queries_imagenes": [
+    "Ambystoma maculatum",
+    "spotted salamander",
+    "spotted salamander eggs",
+    "Ambystoma maculatum egg mass",
+    "Oophila amblystomatis",
+    "spotted salamander embryo",
+    "spotted salamander pond",
+    "Ambystoma maculatum adult"
+  ],
+  "titulo": "Esta salamandra nace con algas vivas dentro de sus células",
+  "descripcion": "Los embriones de la salamandra moteada (Ambystoma maculatum) conviven con el alga Oophila, que incluso entra en sus células: el primer caso conocido en un vertebrado.\n\n#salamandras #anfibios #animalesraros #shorts",
+  "tags": [
+    "salamandra moteada",
+    "ambystoma maculatum",
+    "oophila",
+    "anfibios",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "HUEVOS VERDES CON SOL",
+  "prompt_miniatura": "a cluster of green jelly eggs with salamander embryos inside, in a sunlit pond",
+  "experimento": "control"
+}

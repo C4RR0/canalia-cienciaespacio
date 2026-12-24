@@ -1,0 +1,34 @@
+{
+  "id": "short_651_arana_trampilla",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta araña vivió cuarenta y tres años en el mismo agujero. Es la araña más vieja de la que se tiene registro.\n\nLa llamaban Número dieciséis. Era una araña de trampilla australiana.\n\nEn mil novecientos setenta y cuatro, una bióloga marcó su madriguera y la visitó durante décadas.\n\nNunca se mudó: cada noche abría la tapa y esperaba a un insecto.\n\nA mí esa paciencia me parece casi heroica.\n\nPero no murió de vieja: todo apunta a una avispa.\n\nSi te gustan las vidas imposibles, quédate.",
+  "queries_imagenes": [
+    "trapdoor spider",
+    "Gaius villosus",
+    "Idiopidae",
+    "trapdoor spider burrow lid",
+    "Australian trapdoor spider",
+    "trapdoor spider Western Australia",
+    "Barbara York Main",
+    "Pompilidae spider wasp"
+  ],
+  "titulo": "Esta araña vivió 43 años en el mismo agujero",
+  "descripcion": "«Número 16», una araña de trampilla (Gaius villosus) de Australia Occidental estudiada desde 1974 por Barbara York Main, vivió 43 años: es la araña más longeva registrada.\n\n#arañas #australia #animalesraros #shorts",
+  "tags": [
+    "araña de trampilla",
+    "numero 16",
+    "gaius villosus",
+    "araña mas longeva",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "43 AÑOS SIN MUDARSE",
+  "prompt_miniatura": "a trapdoor spider peeking out of its silk-lined burrow under a round soil lid at night",
+  "experimento": "cierre_suscripcion"
+}

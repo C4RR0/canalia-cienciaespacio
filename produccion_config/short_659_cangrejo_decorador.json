@@ -1,0 +1,34 @@
+{
+  "id": "short_659_cangrejo_decorador",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este cangrejo se pega algas, esponjas y anémonas al cuerpo para volverse invisible.\n\nEs el cangrejo decorador. Su caparazón está cubierto de pelillos con forma de gancho, como un velcro.\n\nCorta trocitos de lo que le rodea y se los coloca encima. Algunos siguen creciendo sobre él.\n\nPara mí, es el mejor estilista del océano.\n\nPero lo genial es esto: algunos eligen algas que a los peces les saben fatal. Aunque los descubran, los dejan en paz.\n\nSi te ha gustado, aquí hay más disfraces imposibles.",
+  "queries_imagenes": [
+    "decorator crab",
+    "Camposcia retusa",
+    "decorator crab sponge",
+    "Majidae crab camouflage",
+    "Libinia dubia",
+    "decorator crab algae",
+    "Oregonia gracilis",
+    "decorator crab underwater"
+  ],
+  "titulo": "Este cangrejo se viste con algas y esponjas para ocultarse",
+  "descripcion": "Los cangrejos decoradores (familia Majidae) se cubren de algas, esponjas y anémonas; algunos eligen algas tóxicas para que los peces no se los coman.\n\n#cangrejos #vidamarina #animalesraros #shorts",
+  "tags": [
+    "cangrejo decorador",
+    "majidae",
+    "camposcia retusa",
+    "camuflaje",
+    "vida marina",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "UN DISFRAZ PERFECTO",
+  "prompt_miniatura": "a crab completely covered in colorful sponges and algae on a coral reef",
+  "experimento": "cierre_suscripcion"
+}

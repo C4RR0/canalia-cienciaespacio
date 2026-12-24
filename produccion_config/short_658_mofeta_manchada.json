@@ -1,0 +1,34 @@
+{
+  "id": "short_658_mofeta_manchada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este animal hace el pino para avisarte de que está a punto de disparar.\n\nEs la mofeta manchada, de Norteamérica, y pesa menos de un kilo.\n\nCuando un coyote se acerca, no huye: se pone sobre las patas delanteras, levanta la cola y avanza.\n\nEs un aviso, y la mayoría lo entiende.\n\nSinceramente, me parece la amenaza más elegante del reino animal.\n\nPero si el enemigo insiste, se dobla en forma de U, con la cabeza y la cola mirándole a la vez, y dispara.",
+  "queries_imagenes": [
+    "Spilogale putorius",
+    "Spilogale gracilis",
+    "spotted skunk",
+    "western spotted skunk",
+    "eastern spotted skunk",
+    "spotted skunk handstand",
+    "Spilogale",
+    "spotted skunk night"
+  ],
+  "titulo": "Este animal hace el pino antes de lanzar su arma secreta",
+  "descripcion": "La mofeta manchada (Spilogale) hace el pino como aviso antes de rociar su líquido apestoso.\n\n#mofetas #animales #animalesraros #shorts",
+  "tags": [
+    "mofeta manchada",
+    "spilogale",
+    "mofetas",
+    "animales de norteamerica",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL AVISO MÁS RARO",
+  "prompt_miniatura": "a small black and white spotted skunk doing a handstand on its front paws with its tail raised",
+  "experimento": "control"
+}
