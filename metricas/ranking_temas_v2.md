@@ -2,11 +2,11 @@
 
 | tema | vídeos | media vistas |
 |---|---|---|
-| parasitos | 13 | 2019 |
-| animales | 222 | 1491 |
-| lugares | 98 | 1459 |
-| otros | 178 | 1272 |
-| habilidades | 28 | 1245 |
+| parasitos | 13 | 2022 |
+| animales | 226 | 1480 |
+| lugares | 99 | 1460 |
+| habilidades | 28 | 1294 |
+| otros | 179 | 1270 |
 | espacio | 1 | 1106 |
-| historia | 25 | 1051 |
+| historia | 26 | 1025 |
 | cuerpo_ciencia | 5 | 967 |
