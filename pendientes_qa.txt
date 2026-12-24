@@ -1,4 +1,3 @@
-short_654_rana_coqui
 short_655_carpa_plateada
 short_656_salamandra_algas
 short_657_halcon_harris
