@@ -1,4 +1,3 @@
-short_657_halcon_harris
 short_658_mofeta_manchada
 short_660_arana_pavo_real
 short_662_isla_bouvet
