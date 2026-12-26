@@ -1,4 +1,3 @@
-short_667_gelada_hierba
 short_668_oruga_procesionaria
 short_669_medusa_invertida
 short_670_corzo_embarazo
