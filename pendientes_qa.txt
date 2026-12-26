@@ -1,4 +1,3 @@
-short_671_remora_tortugas
 short_672_percebe_cabeza
 short_673_mathias_rust
 short_674_halligen_islas
