@@ -1,4 +1,3 @@
-short_670_corzo_embarazo
 short_671_remora_tortugas
 short_672_percebe_cabeza
 short_673_mathias_rust
