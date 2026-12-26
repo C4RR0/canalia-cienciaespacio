@@ -1,21 +1,21 @@
-# Enganche de los Shorts (datos del 2026-12-25)
+# Enganche de los Shorts (datos del 2026-12-26)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **49 %** (218.876 de 451.271).
-- Publicados en los últimos 7 días (2): **51 %**.
+- Canal (últimos 200 vídeos con datos): **49 %** (219.319 de 451.714).
+- Publicados en los últimos 7 días (3): **51 %**.
 
 ## Por tema
 
 | Tema | Enganche | Vistas | Vídeos |
 |---|---|---|---|
 | cuerpo_ciencia | 52 % | 1634 | 1 |
-| animales | 49 % | 206819 | 94 |
-| otros | 49 % | 104802 | 46 |
-| lugares | 48 % | 84200 | 32 |
+| animales | 49 % | 205651 | 93 |
+| lugares | 49 % | 82892 | 31 |
+| otros | 49 % | 106175 | 47 |
 | historia | 47 % | 14006 | 8 |
-| habilidades | 46 % | 17818 | 10 |
-| parasitos | 45 % | 21992 | 9 |
+| habilidades | 46 % | 19335 | 11 |
+| parasitos | 45 % | 22021 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
@@ -27,7 +27,7 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 59 % | 2412 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
 | 58 % | 1898 | 19 s | animales | Esta rana esconde su sangre cuando duerme |
 | 58 % | 3322 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
-| 58 % | 2344 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
+| 58 % | 2345 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
 | 57 % | 1935 | 13 s | animales | Este pájaro hace su nido con saliva y acaba en una sopa |
 | 57 % | 5221 | 25 s | otros | Esta hembra tuvo crías sin ningún macho |
 | 57 % | 1971 | 22 s | otros | Este buitre chocó con un avión a 11.300 metros de altura |
@@ -37,12 +37,12 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | Enganche | Vistas | Media vista | Tema | Título |
 |---|---|---|---|---|
 | 34 % | 1450 | 20 s | otros | Para el macho de esta especie, aparearse puede ser lo último que haga |
-| 36 % | 1509 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
+| 36 % | 1516 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
 | 36 % | 1563 | 23 s | animales | Este pájaro casi se muere todas las noches |
-| 36 % | 1369 | 15 s | otros | La muerde una cascabel y se la come sin inmutarse |
+| 36 % | 1372 | 15 s | otros | La muerde una cascabel y se la come sin inmutarse |
 | 37 % | 1444 | 24 s | historia | Siguió en guerra 29 años después de que terminara |
-| 38 % | 1318 | 19 s | lugares | La isla llena de conejos donde fabricaban gas venenoso |
 | 38 % | 1730 | 22 s | otros | Tres presos escaparon con cucharas y nunca los encontraron |
 | 38 % | 1512 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
-| 38 % | 1666 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
-| 39 % | 2103 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
+| 39 % | 1667 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
+| 39 % | 2119 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
+| 40 % | 1973 | 17 s | parasitos | Esta avispa obliga a una mariquita a protegerla |
