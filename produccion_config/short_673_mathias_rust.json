@@ -1,0 +1,34 @@
+{
+  "id": "short_673_mathias_rust",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En 1987, un chico alemán de dieciocho años voló solo hasta Moscú y aterrizó junto a la Plaza Roja.\n\nSe llamaba Mathias Rust. Salió de Helsinki en una avioneta alquilada y cruzó una de las fronteras más vigiladas del planeta.\n\nLos radares lo vieron, pero nadie ordenó derribarlo.\n\nAterrizó en un puente, rodó hasta la plaza y firmó autógrafos.\n\nEl ministro de Defensa perdió su puesto.\n\nPara mí, lo mejor es la fecha: era el día de los guardias de frontera.\n\nSígueme para más historias reales e increíbles.",
+  "queries_imagenes": [
+    "Mathias Rust",
+    "Mathias Rust Cessna",
+    "Cessna 172 Deutsches Technikmuseum Rust",
+    "Red Square Moscow",
+    "Bolshoy Moskvoretsky Bridge",
+    "Saint Basil's Cathedral",
+    "Cessna 172",
+    "Red Square 1987"
+  ],
+  "titulo": "Este chico de 18 años burló a todo el ejército soviético",
+  "descripcion": "El 28 de mayo de 1987, Mathias Rust, de 18 años, voló en una Cessna desde Helsinki y aterrizó junto a la Plaza Roja de Moscú.\n\n#historia #guerrafria #moscu #shorts",
+  "tags": [
+    "mathias rust",
+    "plaza roja",
+    "guerra fría",
+    "unión soviética",
+    "historia",
+    "sucesos increíbles"
+  ],
+  "hook_miniatura": "NADIE LO PARÓ",
+  "prompt_miniatura": "a small white propeller plane parked on a cobblestone square in front of a colorful onion-domed cathedral, curious crowd around it",
+  "experimento": "cierre_suscripcion"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_666_lenguado_ojo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez nace con un ojo a cada lado de la cabeza, pero a las pocas semanas uno de ellos se pone en marcha.\n\nEs el lenguado. De larva nada derecho, como cualquier pez.\n\nLuego su cráneo se retuerce, y un ojo cruza por encima de la cabeza.\n\nCon los dos ojos juntos, se tumba en la arena.\n\nPara mí, la mudanza más rara del mar.\n\nY no todos eligen igual: el lenguado los tiene a la derecha, y el rodaballo, a la izquierda.",
+  "queries_imagenes": [
+    "Solea solea",
+    "common sole fish",
+    "flatfish larva",
+    "Scophthalmus maximus",
+    "turbot fish eyes",
+    "Pleuronectes platessa",
+    "flatfish camouflage sand",
+    "sole fish eyes"
+  ],
+  "titulo": "El pez al que un ojo se le cambia de lado al crecer",
+  "descripcion": "El lenguado (Solea solea) nace con un ojo a cada lado, pero al crecer uno de ellos se desplaza hasta el otro lado de la cabeza.\n\n#lenguado #peces #mar #shorts",
+  "tags": [
+    "lenguado",
+    "peces planos",
+    "rodaballo",
+    "metamorfosis",
+    "animales marinos",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SU OJO SE MUDA",
+  "prompt_miniatura": "close-up of a flatfish lying on sandy seabed with both eyes on the same side of its head",
+  "experimento": "control"
+}

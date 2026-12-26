@@ -1,0 +1,34 @@
+{
+  "id": "short_672_percebe_cabeza",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este marisco pasa toda su vida pegado a una roca por la cabeza, y atrapa la comida con las patas.\n\nEs el percebe. Parece una concha con un pie, pero es un crustáceo, pariente de los cangrejos.\n\nDe larva nada libre. Cuando encuentra una roca batida por las olas, se pega de cabeza y no se mueve más.\n\nSinceramente, no sé qué me da más respeto: el percebe o quien se juega la vida por él.\n\nPara comer, saca unas patas con plumas y barre el agua.",
+  "queries_imagenes": [
+    "Pollicipes pollicipes",
+    "gooseneck barnacle",
+    "percebes Galicia",
+    "Pollicipes pollicipes rocks",
+    "goose barnacle cirri",
+    "percebeiro",
+    "Pollicipes polymerus",
+    "gooseneck barnacles coast"
+  ],
+  "titulo": "El marisco que vive pegado a una roca por la cabeza",
+  "descripcion": "El percebe (Pollicipes pollicipes) no es un molusco: es un crustáceo que vive pegado a la roca por la cabeza y se alimenta con sus patas.\n\n#percebe #mar #galicia #shorts",
+  "tags": [
+    "percebe",
+    "pollicipes pollicipes",
+    "crustáceos",
+    "marisco",
+    "galicia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "NO ES LO QUE CREES",
+  "prompt_miniatura": "a cluster of gooseneck barnacles on a wave-battered rock with feathery legs extended into the water",
+  "experimento": "control"
+}

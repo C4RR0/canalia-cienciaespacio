@@ -1,0 +1,34 @@
+{
+  "id": "short_671_remora_tortugas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este pez lleva en la cabeza una ventosa con la que se pega a tiburones, ballenas y tortugas.\n\nEs la rémora, y esa ventosa es, en realidad, una aleta transformada.\n\nAsí viaja gratis y se alimenta de las sobras de su anfitrión.\n\nPero durante siglos, pescadores del Caribe, de África y de Australia la ataban a una cuerda y la soltaban.\n\nLa rémora se pegaba a una tortuga… y ellos tiraban de las dos.\n\nUna caña de pescar viva. Me parece genial.\n\nSígueme: el mar tiene más sorpresas.",
+  "queries_imagenes": [
+    "Echeneis naucrates",
+    "remora fish",
+    "remora sucking disc",
+    "remora on shark",
+    "remora on sea turtle",
+    "Remora remora",
+    "remora manta ray",
+    "sharksucker fish"
+  ],
+  "titulo": "Este pez se pega a los tiburones y pescaba tortugas",
+  "descripcion": "La rémora (Echeneis naucrates) se pega a tiburones y tortugas con una ventosa que es una aleta transformada. Durante siglos se usó atada a una cuerda para pescar tortugas.\n\n#remora #peces #mar #shorts",
+  "tags": [
+    "rémora",
+    "echeneis naucrates",
+    "tiburones",
+    "tortugas marinas",
+    "peces curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UNA CAÑA VIVA",
+  "prompt_miniatura": "a remora fish attached by its head disc to the belly of a large shark in clear blue water",
+  "experimento": "cierre_suscripcion"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_668_oruga_procesionaria",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Unas orugas caminaron en círculo durante días, sin parar, siguiéndose unas a otras.\n\nEran orugas procesionarias, las que en España bajan de los pinos en fila india.\n\nCada una sigue el hilo de seda que deja la de delante. Así ninguna se pierde.\n\nPero el naturalista Jean-Henri Fabre las colocó en el borde de una maceta enorme, cerrando el círculo.\n\nY ninguna encontró el principio de la fila.\n\nA mí me recuerda a demasiadas reuniones de trabajo.\n\nSolo pararon cuando algunas, agotadas, se salieron del camino.",
+  "queries_imagenes": [
+    "Thaumetopoea pityocampa",
+    "pine processionary caterpillars procession",
+    "processionary caterpillars line",
+    "Thaumetopoea pityocampa nest pine",
+    "pine processionary moth",
+    "processionary caterpillars Spain",
+    "Jean-Henri Fabre",
+    "Thaumetopoea pityocampa caterpillar"
+  ],
+  "titulo": "Estas orugas dieron vueltas en círculo durante días",
+  "descripcion": "Las orugas procesionarias del pino (Thaumetopoea pityocampa) siguen el hilo de seda de la de delante. Jean-Henri Fabre las hizo girar en círculo durante días.\n\n#procesionaria #insectos #naturaleza #shorts",
+  "tags": [
+    "oruga procesionaria",
+    "procesionaria del pino",
+    "jean-henri fabre",
+    "insectos",
+    "naturaleza",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "ATRAPADAS EN BUCLE",
+  "prompt_miniatura": "a line of hairy caterpillars walking head to tail in a perfect circle around the rim of a large clay pot",
+  "experimento": "control"
+}

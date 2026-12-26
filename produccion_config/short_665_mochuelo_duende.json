@@ -1,0 +1,34 @@
+{
+  "id": "short_665_mochuelo_duende",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El búho más ligero del mundo pesa unos cuarenta gramos y vive dentro de un cactus.\n\nEs el mochuelo duende, del desierto de Sonora, entre México y Estados Unidos.\n\nAllí casi no hay árboles, y este búho no sabe excavar.\n\nAsí que espera. Los pájaros carpinteros abren huecos en los saguaros, los cactus gigantes, y él se queda con los que abandonan.\n\nMe encanta: es un okupa con muy buen ojo.\n\nPorque dentro del cactus hace menos calor que fuera.\n\nSígueme si quieres más trucos del desierto.",
+  "queries_imagenes": [
+    "Micrathene whitneyi",
+    "elf owl",
+    "elf owl saguaro",
+    "elf owl nest hole",
+    "saguaro cactus Sonoran Desert",
+    "Gila woodpecker saguaro",
+    "Micrathene whitneyi Arizona",
+    "saguaro cavity"
+  ],
+  "titulo": "El búho más ligero del mundo vive dentro de un cactus",
+  "descripcion": "El mochuelo duende (Micrathene whitneyi) es el búho más ligero del mundo, con unos 40 gramos, y anida en huecos de cactus saguaro en el desierto de Sonora.\n\n#buho #desierto #animales #shorts",
+  "tags": [
+    "mochuelo duende",
+    "búho más pequeño",
+    "saguaro",
+    "desierto de sonora",
+    "aves de méxico",
+    "animales curiosos"
+  ],
+  "hook_miniatura": "SU CASA PINCHA",
+  "prompt_miniatura": "a tiny owl peeking out of a round hole in a giant saguaro cactus in the desert at sunset",
+  "experimento": "cierre_suscripcion"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_674_halligen_islas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "Varias veces al año, el mar cubre casi por completo estas islas de Alemania, y la gente sigue viviendo en ellas.\n\nSon las Halligen, en el mar del Norte, y no tienen grandes diques.\n\nCuando llega una tormenta, el agua se traga los prados, los caminos y el puerto.\n\nSolo quedan fuera las casas, construidas sobre colinas de tierra levantadas a mano.\n\nYo no sé si es valentía o cabezonería, pero me encanta.\n\nY a dos de ellas se llega por una vía minúscula, en vagonetas privadas.",
+  "queries_imagenes": [
+    "Hallig Hooge",
+    "Hallig Land unter",
+    "Halligen Warft",
+    "Hallig Langeneß",
+    "Hallig Oland",
+    "Lorendamm Dagebüll Oland",
+    "Hallig Gröde",
+    "Hallig Hooge Warft flood"
+  ],
+  "titulo": "El mar se traga estas islas y la gente no se quiere ir",
+  "descripcion": "Las Halligen son pequeñas islas del mar del Norte, en Alemania, que el mar cubre varias veces al año. Sus casas están sobre colinas artificiales llamadas warften.\n\n#halligen #alemania #lugaresincreibles #shorts",
+  "tags": [
+    "halligen",
+    "hallig hooge",
+    "mar del norte",
+    "alemania",
+    "lugares increíbles",
+    "islas"
+  ],
+  "hook_miniatura": "EL MAR SE LA TRAGA",
+  "prompt_miniatura": "a single farmhouse on a small grassy mound surrounded on all sides by stormy sea water under a dark sky",
+  "experimento": "control"
+}

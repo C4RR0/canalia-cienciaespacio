@@ -1,0 +1,34 @@
+{
+  "id": "short_669_medusa_invertida",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este animal no tiene cerebro, y aun así duerme cada noche.\n\nEs la medusa invertida. Vive boca arriba en el fondo del mar, con algas en los brazos que le dan alimento.\n\nEn 2017, unos investigadores de California la vigilaron día y noche.\n\nDe noche latía más despacio. Si la molestaban, tardaba más en reaccionar. Y si no la dejaban descansar, al día siguiente estaba más torpe.\n\nPara mí, es alucinante: dormir podría ser más antiguo que el cerebro.\n\nSígueme y seguimos desmontando lo que creías saber.",
+  "queries_imagenes": [
+    "Cassiopea",
+    "Cassiopea andromeda",
+    "upside-down jellyfish",
+    "Cassiopea xamachana",
+    "upside down jellyfish aquarium",
+    "Cassiopea frondosa",
+    "Cassiopea mangrove",
+    "jellyfish lying on seabed"
+  ],
+  "titulo": "El animal sin cerebro que también se va a dormir",
+  "descripcion": "La medusa invertida (Cassiopea) no tiene cerebro, pero en 2017 un estudio de Caltech demostró que entra en un estado de sueño cada noche.\n\n#medusa #ciencia #mar #shorts",
+  "tags": [
+    "medusa invertida",
+    "cassiopea",
+    "sueño",
+    "medusas",
+    "animales marinos",
+    "ciencia"
+  ],
+  "hook_miniatura": "DUERME SIN CEREBRO",
+  "prompt_miniatura": "an upside-down jellyfish resting on a sandy seabed in shallow turquoise water, soft night blue light",
+  "experimento": "cierre_suscripcion"
+}

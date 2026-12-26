@@ -1,0 +1,34 @@
+{
+  "id": "short_667_gelada_hierba",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este mono es el único primate que vive casi solo de hierba: hasta nueve de cada diez bocados.\n\nEs el gelada, y solo vive en las montañas de Etiopía.\n\nAllí también caza el lobo etíope, el cánido más amenazado de África. Lo lógico sería que los monos huyeran.\n\nPero no. Lo dejan pasear entre ellos.\n\nUna tregua que, sinceramente, no me esperaba.\n\nY dentro de la manada, el lobo caza más roedores que cuando va solo.\n\nSi te gustan estas alianzas raras, sígueme.",
+  "queries_imagenes": [
+    "Theropithecus gelada",
+    "gelada baboon grazing",
+    "gelada Simien Mountains",
+    "gelada herd",
+    "Ethiopian wolf",
+    "Canis simensis",
+    "gelada male chest",
+    "gelada eating grass"
+  ],
+  "titulo": "Este mono es el único que vive casi solo de hierba",
+  "descripcion": "El gelada (Theropithecus gelada), de Etiopía, es el único primate que se alimenta casi solo de hierba. Y el lobo etíope caza mejor entre sus manadas.\n\n#gelada #etiopia #animales #shorts",
+  "tags": [
+    "gelada",
+    "lobo etíope",
+    "monos",
+    "etiopía",
+    "primates",
+    "animales curiosos"
+  ],
+  "hook_miniatura": "UN MONO QUE PASTA",
+  "prompt_miniatura": "a gelada monkey sitting in a green mountain meadow plucking grass with its fingers, an Ethiopian wolf walking nearby",
+  "experimento": "cierre_suscripcion"
+}

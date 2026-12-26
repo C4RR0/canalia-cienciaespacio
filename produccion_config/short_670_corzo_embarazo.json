@@ -1,0 +1,34 @@
+{
+  "id": "short_670_corzo_embarazo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta cierva se queda embarazada en verano, pero su cría no empieza a crecer hasta el invierno.\n\nEs la corza, la hembra del corzo, el ciervo más pequeño de España.\n\nSe aparean en julio y agosto. El embrión se forma… y se detiene. Se queda en el útero, en pausa, unos cuatro meses.\n\nHacia enero se despierta y crece deprisa.\n\nY me parece un plan perfecto: las crías nacen en mayo o junio, con hierba fresca.\n\nNingún otro ciervo conocido hace esta pausa.",
+  "queries_imagenes": [
+    "Capreolus capreolus",
+    "roe deer doe",
+    "roe deer fawn",
+    "roe deer buck",
+    "Capreolus capreolus female",
+    "roe deer meadow",
+    "Capreolus capreolus kid",
+    "roe deer Spain"
+  ],
+  "titulo": "Esta cierva deja en pausa su embarazo durante 4 meses",
+  "descripcion": "La corza (Capreolus capreolus) tiene implantación diferida: el embrión se queda en pausa unos cuatro meses para que las crías nazcan en primavera.\n\n#corzo #naturaleza #animales #shorts",
+  "tags": [
+    "corzo",
+    "corza",
+    "ciervos",
+    "fauna ibérica",
+    "embarazo animal",
+    "animales curiosos"
+  ],
+  "hook_miniatura": "EMBARAZO EN PAUSA",
+  "prompt_miniatura": "a female roe deer standing in a frosty winter meadow at dawn, looking at the camera",
+  "experimento": "control"
+}

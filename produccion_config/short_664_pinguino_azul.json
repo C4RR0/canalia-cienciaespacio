@@ -1,0 +1,34 @@
+{
+  "id": "short_664_pinguino_azul",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El pingüino más pequeño del mundo mide unos treinta centímetros, y en una isla de Australia lo protegen perros pastores.\n\nEn Middle Island criaban cientos de pingüinos azules.\n\nPero con la marea baja, los zorros llegaban andando desde la costa. En 2005 quedaban menos de diez.\n\nEntonces un granjero propuso usar los perros que cuidaban sus gallinas.\n\nPara mí, la mejor idea que ha tenido nunca un granjero.\n\nDesde que los perros hacen guardia, ningún zorro ha vuelto a cazar allí un solo pingüino.",
+  "queries_imagenes": [
+    "Eudyptula minor",
+    "little penguin",
+    "little blue penguin",
+    "Maremma sheepdog",
+    "Middle Island Warrnambool",
+    "little penguins Phillip Island",
+    "Eudyptula minor burrow",
+    "Maremma Sheepdog guarding"
+  ],
+  "titulo": "El pingüino más pequeño del mundo tiene perros de guardia",
+  "descripcion": "El pingüino azul (Eudyptula minor) es el pingüino más pequeño del mundo. En Middle Island, Australia, perros maremma lo protegen de los zorros desde 2006.\n\n#pinguino #australia #animales #shorts",
+  "tags": [
+    "pingüino azul",
+    "pingüino más pequeño",
+    "perros maremma",
+    "middle island",
+    "australia",
+    "animales curiosos"
+  ],
+  "hook_miniatura": "SUS GUARDAESPALDAS",
+  "prompt_miniatura": "a big white fluffy sheepdog sitting calmly next to a tiny blue penguin on a rocky beach at dusk",
+  "experimento": "control"
+}

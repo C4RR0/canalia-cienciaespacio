@@ -715,3 +715,17 @@ short_658_mofeta_manchada
 short_659_cangrejo_decorador
 short_660_arana_pavo_real
 short_662_isla_bouvet
+
+# 2026-12-26: tanda 663-674 (rutina automática), 5:1
+short_663_periquito_puck
+short_664_pinguino_azul
+short_667_gelada_hierba
+short_665_mochuelo_duende
+short_668_oruga_procesionaria
+short_674_halligen_islas
+short_670_corzo_embarazo
+short_666_lenguado_ojo
+short_671_remora_tortugas
+short_669_medusa_invertida
+short_672_percebe_cabeza
+short_673_mathias_rust
