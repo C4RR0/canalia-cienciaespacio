@@ -1,0 +1,34 @@
+{
+  "id": "short_675_tenrec_camada",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta hembra puede tener treinta y dos crías en un solo parto. Es la camada más grande de todos los mamíferos.\n\nEs el tenrec común, de Madagascar. Parece un erizo despeinado.\n\nEl problema llega a la hora de comer: tiene hasta veintinueve pezones. No hay sitio para todos.\n\nSinceramente, no sé cómo esa madre no sale corriendo.\n\nY lo más raro es su familia: está más emparentado con los elefantes que con cualquier erizo. Si te ha sorprendido, quédate: aquí salen bichos aún más raros.",
+  "queries_imagenes": [
+    "Tenrec ecaudatus",
+    "common tenrec",
+    "tailless tenrec",
+    "Tenrec ecaudatus Madagascar",
+    "Tenrec ecaudatus zoo",
+    "tenrec babies",
+    "Tenrecidae",
+    "Madagascar dry forest"
+  ],
+  "titulo": "Esta hembra puede tener 32 crías en un solo parto",
+  "descripcion": "El tenrec común (Tenrec ecaudatus) de Madagascar puede tener hasta 32 crías en un parto, la camada más grande de los mamíferos, y está más emparentado con los elefantes que con los erizos.\n\n#tenrec #madagascar #animalesraros #shorts",
+  "tags": [
+    "tenrec comun",
+    "tenrec",
+    "madagascar",
+    "animales raros",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "32 CRÍAS DE GOLPE",
+  "prompt_miniatura": "a spiky hedgehog-like tenrec mother on forest floor surrounded by many tiny striped babies",
+  "experimento": "cierre_suscripcion"
+}

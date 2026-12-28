@@ -1,0 +1,34 @@
+{
+  "id": "short_684_escorpion_tumores",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Una molécula del veneno de este escorpión puede hacer brillar tumores cerebrales en pleno quirófano.\n\nEs el escorpión amarillo, de los desiertos del norte de África y Oriente Medio. En inglés lo llaman el acechador de la muerte.\n\nSu veneno lleva clorotoxina, que se pega a ciertas células de tumor cerebral y deja en paz al resto.\n\nMe fascina que algo tan temido acabe en un hospital.\n\nUnos investigadores le unieron un tinte fluorescente. Así el cirujano ve el tumor iluminado.",
+  "queries_imagenes": [
+    "Leiurus quinquestriatus",
+    "deathstalker scorpion",
+    "Leiurus quinquestriatus UV",
+    "yellow scorpion desert",
+    "Leiurus hebraeus",
+    "deathstalker scorpion Israel",
+    "Leiurus",
+    "scorpion Negev desert"
+  ],
+  "titulo": "Este escorpión tiene un veneno que ilumina tumores",
+  "descripcion": "El veneno del escorpión amarillo (Leiurus quinquestriatus) contiene clorotoxina, que se une a células de tumores cerebrales. Unida a un tinte fluorescente se investiga para iluminar tumores durante la cirugía.\n\n#escorpion #ciencia #medicina #shorts",
+  "tags": [
+    "escorpion amarillo",
+    "leiurus quinquestriatus",
+    "clorotoxina",
+    "escorpiones",
+    "ciencia",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SU VENENO CURA",
+  "prompt_miniatura": "a pale yellow scorpion on desert sand with a glowing blue-green brain scan hologram behind it",
+  "experimento": "control"
+}

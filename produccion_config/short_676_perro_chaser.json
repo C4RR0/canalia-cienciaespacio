@@ -1,0 +1,34 @@
+{
+  "id": "short_676_perro_chaser",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este perro se aprendió el nombre de mil veintidós juguetes. Y no los confundía.\n\nEra Chaser, una border collie de Estados Unidos. Su dueño, un profesor de psicología jubilado, la entrenó varias horas al día durante tres años.\n\nCada peluche y cada pelota tenía su nombre, y ella lo encontraba entre montones.\n\nPero la prueba que a mí me dejó helado fue otra.\n\nLe pedían un nombre que jamás había oído, entre juguetes conocidos y uno nuevo.\n\nY ella cogía el nuevo. Lo deducía sola.",
+  "queries_imagenes": [
+    "Chaser border collie",
+    "border collie",
+    "border collie with toy",
+    "border collie fetching",
+    "border collie portrait",
+    "border collie running",
+    "dog toys pile",
+    "John W. Pilley"
+  ],
+  "titulo": "Este perro se aprendió el nombre de 1.022 juguetes",
+  "descripcion": "Chaser, una border collie de Carolina del Sur entrenada por el psicólogo John Pilley, aprendió los nombres de 1.022 juguetes y sabía deducir el nombre de uno nuevo.\n\n#perros #bordercollie #inteligenciaanimal #shorts",
+  "tags": [
+    "chaser border collie",
+    "border collie",
+    "perros inteligentes",
+    "inteligencia animal",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SE SABE 1.022 NOMBRES",
+  "prompt_miniatura": "a black and white border collie sitting proudly in front of a huge pile of colorful plush toys and balls",
+  "experimento": "control"
+}

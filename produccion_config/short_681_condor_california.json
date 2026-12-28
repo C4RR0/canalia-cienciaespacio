@@ -1,0 +1,34 @@
+{
+  "id": "short_681_condor_california",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "En mil novecientos ochenta y siete quedaban veintisiete cóndores de California en todo el planeta. Y los capturaron a todos.\n\nCon casi tres metros de alas, se envenenaban con el plomo de las balas.\n\nEn los zoos los criaron uno a uno. Hoy son más de quinientos.\n\nSinceramente, ya me parecía un milagro.\n\nPero al revisar su ADN apareció algo más: dos polluelos no tenían padre. Sus madres tenían pareja, y aun así nacieron de huevos sin fecundar. Quédate, que la naturaleza guarda historias aún más locas.",
+  "queries_imagenes": [
+    "Gymnogyps californianus",
+    "California condor",
+    "California condor flight",
+    "California condor wing tags",
+    "California condor Grand Canyon",
+    "California condor chick",
+    "California condor Big Sur",
+    "Gymnogyps californianus head"
+  ],
+  "titulo": "Este pájaro casi extinto tuvo crías sin ningún macho",
+  "descripcion": "En 1987 solo quedaban 27 cóndores de California (Gymnogyps californianus) y se capturaron todos para criarlos. Hoy son más de 500, y en 2021 se confirmó que dos polluelos nacieron por partenogénesis.\n\n#condor #avesrapaces #conservacion #shorts",
+  "tags": [
+    "condor de california",
+    "condor",
+    "aves",
+    "conservacion",
+    "animales en peligro",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SIN PADRE",
+  "prompt_miniatura": "a huge black condor with bare orange head spreading its wings over a canyon, with a single egg on a rock ledge",
+  "experimento": "cierre_suscripcion"
+}

@@ -729,3 +729,17 @@ short_671_remora_tortugas
 short_669_medusa_invertida
 short_672_percebe_cabeza
 short_673_mathias_rust
+
+# 2026-12-28: tanda 675-686 (rutina automática), 5:1
+short_677_pudu_ciervo
+short_676_perro_chaser
+short_679_lobo_etiope
+short_675_tenrec_camada
+short_678_mandril_color
+short_680_samoa_dia
+short_682_culebra_nariz_cerdo
+short_683_panda_rojo
+short_681_condor_california
+short_685_orix_arabe
+short_684_escorpion_tumores
+short_686_darien_carretera

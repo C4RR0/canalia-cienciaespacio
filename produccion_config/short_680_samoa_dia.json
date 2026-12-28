@@ -1,0 +1,34 @@
+{
+  "id": "short_680_samoa_dia",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "En diciembre de dos mil once, un país se saltó un día. Del jueves veintinueve pasó al sábado treinta y uno.\n\nFue Samoa, pegada a la línea del cambio de fecha, pero en el lado equivocado.\n\nAustralia y Nueva Zelanda, sus grandes socios, iban casi un día por delante.\n\nAsí que se cambiaron de lado.\n\nY lo que a mí me encanta: ya lo habían hecho al revés. En mil ochocientos noventa y dos vivieron el mismo día dos veces, para acercarse a Estados Unidos.",
+  "queries_imagenes": [
+    "Apia Samoa",
+    "Samoa",
+    "Upolu Samoa",
+    "Apia waterfront",
+    "Samoa beach",
+    "Samoa government building Apia",
+    "Savai'i",
+    "Samoa clock tower Apia"
+  ],
+  "titulo": "Este país se saltó un día entero del calendario",
+  "descripcion": "A medianoche del 29 de diciembre de 2011, Samoa cruzó la línea internacional de cambio de fecha y se saltó el viernes 30. En 1892 había hecho lo contrario y repitió un día.\n\n#samoa #historia #curiosidades #shorts",
+  "tags": [
+    "samoa",
+    "linea de cambio de fecha",
+    "historia",
+    "calendario",
+    "sucesos increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL DÍA QUE NO EXISTIÓ",
+  "prompt_miniatura": "a tropical Pacific island town with a calendar page torn out floating in the sky, palm trees and clock tower",
+  "experimento": "control"
+}

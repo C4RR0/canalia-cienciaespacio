@@ -1,0 +1,34 @@
+{
+  "id": "short_685_orix_arabe",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Este antílope desapareció de la naturaleza en mil novecientos setenta y dos. Y volvió gracias a un zoo de Arizona.\n\nEs el órix árabe. Con unos pocos capturados a tiempo, se formó un rebaño de nueve en Phoenix.\n\nSus descendientes volaron a Omán, y su refugio fue Patrimonio de la Humanidad.\n\nLo que pasó después me indigna.\n\nOmán recortó el refugio un noventa por ciento para buscar petróleo, y fue el primer lugar expulsado de la lista de la UNESCO. Sígueme para más regresos imposibles.",
+  "queries_imagenes": [
+    "Oryx leucoryx",
+    "Arabian oryx",
+    "Arabian oryx herd",
+    "Arabian oryx desert",
+    "Arabian Oryx Sanctuary",
+    "Oryx leucoryx Oman",
+    "Arabian oryx calf",
+    "Arabian oryx Saudi Arabia"
+  ],
+  "titulo": "El antílope que desapareció de la naturaleza y volvió",
+  "descripcion": "El órix árabe (Oryx leucoryx) se extinguió en libertad en 1972 y se salvó con un rebaño de nueve en el zoo de Phoenix. Su santuario en Omán fue en 2007 el primer sitio retirado de la lista de Patrimonio Mundial.\n\n#orix #antilopes #conservacion #shorts",
+  "tags": [
+    "orix arabe",
+    "oryx leucoryx",
+    "antilopes",
+    "conservacion",
+    "animales en peligro",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "VOLVIÓ DE LA NADA",
+  "prompt_miniatura": "a white antelope with long straight horns walking across golden desert dunes at sunrise",
+  "experimento": "cierre_suscripcion"
+}

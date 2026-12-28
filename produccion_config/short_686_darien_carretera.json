@@ -1,0 +1,34 @@
+{
+  "id": "short_686_darien_carretera",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "guion": "La carretera más larga del mundo va de Alaska a Argentina, pero tiene un agujero de unos cien kilómetros en plena selva.\n\nEs la Panamericana, y el hueco se llama Tapón del Darién, entre Panamá y Colombia.\n\nAllí no hay asfalto. Solo selva, pantanos y ríos.\n\nPara cruzar en coche, tienes que meterlo en un barco.\n\nPara mí, es el lugar más salvaje de América.\n\nY uno de los motivos para no cerrarlo fue una enfermedad de vacas: Estados Unidos temía que la fiebre aftosa subiera por ella.",
+  "queries_imagenes": [
+    "Darien Gap",
+    "Darién National Park",
+    "Yaviza Panama",
+    "Pan-American Highway Panama",
+    "Darién Province jungle",
+    "Pan-American Highway",
+    "Darien rainforest",
+    "Rio Tuira"
+  ],
+  "titulo": "La carretera más larga del mundo se corta en plena selva",
+  "descripcion": "La carretera Panamericana va de Alaska a Argentina, pero se interrumpe unos 100 km en el Tapón del Darién, entre Panamá y Colombia. Entre los motivos para no completarla estuvo el miedo a la fiebre aftosa.\n\n#darien #panamericana #lugaresincreibles #shorts",
+  "tags": [
+    "tapon del darien",
+    "carretera panamericana",
+    "panama",
+    "colombia",
+    "lugares increibles",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "AQUÍ SE ACABA",
+  "prompt_miniatura": "a long highway ending abruptly at the edge of a dense misty tropical jungle",
+  "experimento": "control"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_683_panda_rojo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El primer animal al que llamaron panda no era blanco y negro. Era rojo.\n\nEs el panda rojo, del Himalaya, descrito por los naturalistas europeos en mil ochocientos veinticinco.\n\nEl panda gigante llegó cuarenta y cuatro años después, y se quedó con el nombre y la fama.\n\nNi siquiera son parientes cercanos.\n\nPara mí, es la mayor injusticia del mundo animal.\n\nY su apodo en inglés, zorro de fuego, acabó dando nombre a un navegador de internet. Sígueme si quieres más animales injustamente olvidados.",
+  "queries_imagenes": [
+    "Ailurus fulgens",
+    "red panda",
+    "red panda in tree",
+    "red panda eating bamboo",
+    "Ailurus fulgens styani",
+    "red panda Nepal",
+    "red panda face",
+    "red panda sleeping"
+  ],
+  "titulo": "El primer animal llamado panda no era blanco y negro",
+  "descripcion": "El panda rojo (Ailurus fulgens) fue descrito en 1825, 44 años antes que el panda gigante, y fue el primero en llevar el nombre de panda. En inglés lo apodan firefox.\n\n#pandarojo #panda #animales #shorts",
+  "tags": [
+    "panda rojo",
+    "ailurus fulgens",
+    "panda",
+    "animales del himalaya",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "EL PANDA ORIGINAL",
+  "prompt_miniatura": "a fluffy red-furred animal with a striped tail sitting on a tree branch next to a faded black and white panda silhouette",
+  "experimento": "cierre_suscripcion"
+}

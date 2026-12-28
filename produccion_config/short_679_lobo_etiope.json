@@ -1,0 +1,34 @@
+{
+  "id": "short_679_lobo_etiope",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El lobo más raro del planeta, con menos de quinientos ejemplares, bebe néctar de las flores.\n\nEs el lobo etíope. Vive en las montañas de Etiopía y caza sobre todo ratas topo.\n\nSu gran enemigo es la rabia que le contagian los perros de las aldeas.\n\nEn dos mil veinticuatro, unos investigadores lo grabaron lamiendo flor tras flor.\n\nMe parece lo más tierno que he visto.\n\nY volvía con el hocico lleno de polen: podría ser el primer gran carnívoro polinizador. Sígueme para más animales inesperados.",
+  "queries_imagenes": [
+    "Canis simensis",
+    "Ethiopian wolf",
+    "Ethiopian wolf Bale Mountains",
+    "Kniphofia foliosa",
+    "Ethiopian red hot poker",
+    "Bale Mountains National Park",
+    "Ethiopian wolf pack",
+    "Sanetti Plateau"
+  ],
+  "titulo": "El lobo más raro del mundo bebe néctar de las flores",
+  "descripcion": "El lobo etíope (Canis simensis) es el cánido más amenazado del mundo, con menos de 500 ejemplares. En 2024 se le documentó lamiendo néctar de flores de Kniphofia en las montañas de Bale.\n\n#loboetiope #lobos #etiopia #shorts",
+  "tags": [
+    "lobo etiope",
+    "canis simensis",
+    "lobos",
+    "animales de africa",
+    "animales en peligro",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "UN LOBO QUE LIBA FLORES",
+  "prompt_miniatura": "a reddish slender wolf licking a bright orange torch-shaped flower in misty African highlands",
+  "experimento": "cierre_suscripcion"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_677_pudu_ciervo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El ciervo más pequeño del mundo no llega a medio metro y pesa unos diez kilos.\n\nEs el pudú, de los bosques de Chile y Argentina. Sus cuernos son dos puntitas.\n\nCon ese tamaño, las hojas buenas siempre le quedan altas.\n\nAsí que se pone de pie sobre las patas traseras o se sube a troncos caídos.\n\nSinceramente, es el ciervo más adorable que he visto.\n\nPero su mayor amenaza no es el puma: son los perros. Sígueme si te gustan los animales que casi nadie conoce.",
+  "queries_imagenes": [
+    "Pudu puda",
+    "southern pudu",
+    "pudu deer",
+    "Pudu puda fawn",
+    "Pudu puda male antlers",
+    "pudu zoo",
+    "Valdivian temperate rainforest",
+    "Pudu puda Chile"
+  ],
+  "titulo": "El ciervo más pequeño del mundo no llega a medio metro",
+  "descripcion": "El pudú (Pudu puda) de Chile y Argentina es, junto a su pariente del norte, el ciervo más pequeño del mundo: menos de medio metro de alto y unos 10 kilos.\n\n#pudu #ciervo #animalesdechile #shorts",
+  "tags": [
+    "pudu",
+    "ciervo mas pequeño",
+    "animales de chile",
+    "animales raros",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "UN CIERVO DE BOLSILLO",
+  "prompt_miniatura": "a tiny round deer with small spike antlers standing on its hind legs to reach leaves in a mossy rainforest",
+  "experimento": "cierre_suscripcion"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "short_682_culebra_nariz_cerdo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "Esta serpiente finge su propia muerte. Pero es tan exagerada que se delata sola.\n\nEs la culebra nariz de cerdo, de Norteamérica. Primero intenta asustarte: ensancha el cuello como una cobra y bufa.\n\nSi no cuela, pasa al plan B.\n\nSe retuerce, se pone panza arriba, abre la boca, saca la lengua y suelta un olor horrible.\n\nSinceramente, es la peor actriz del reino animal, y la adoro.\n\nPorque si le das la vuelta, se vuelve a poner panza arriba. Muerta, pero bien colocada.",
+  "queries_imagenes": [
+    "Heterodon platirhinos",
+    "eastern hognose snake",
+    "eastern hognose snake playing dead",
+    "Heterodon platirhinos death feigning",
+    "hognose snake hood",
+    "Heterodon platirhinos black",
+    "eastern hognose snake head",
+    "Heterodon"
+  ],
+  "titulo": "Esta serpiente se hace la muerta y exagera demasiado",
+  "descripcion": "La culebra nariz de cerdo oriental (Heterodon platirhinos) primero imita a una cobra y, si falla, se hace la muerta panza arriba; si le das la vuelta, se vuelve a girar.\n\n#serpientes #reptiles #animalesraros #shorts",
+  "tags": [
+    "culebra nariz de cerdo",
+    "heterodon platirhinos",
+    "serpientes",
+    "reptiles",
+    "animales raros",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "LA PEOR ACTRIZ",
+  "prompt_miniatura": "a snake with an upturned snout lying belly-up with its mouth open and tongue out on sandy ground",
+  "experimento": "control"
+}

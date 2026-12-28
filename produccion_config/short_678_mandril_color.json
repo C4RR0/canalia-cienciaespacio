@@ -1,0 +1,34 @@
+{
+  "id": "short_678_mandril_color",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "guion": "El mono más grande del mundo lleva su rango pintado en la cara. Y si lo pierde, se le nota.\n\nEs el mandril, de las selvas de África central. Los machos pueden pasar de treinta kilos.\n\nEl jefe luce el rojo y el azul más intensos del grupo.\n\nUnos científicos siguieron durante años a los machos de una colonia en Gabón.\n\nPara mí, es lo más cruel de la naturaleza.\n\nCuando uno subía de rango, su cara se volvía más roja. Cuando lo destronaban, el color se apagaba.",
+  "queries_imagenes": [
+    "Mandrillus sphinx",
+    "mandrill male face",
+    "mandrill",
+    "mandrill group",
+    "mandrill female",
+    "mandrill Gabon",
+    "Mandrillus sphinx male",
+    "mandrill zoo"
+  ],
+  "titulo": "El mono más grande lleva su rango pintado en la cara",
+  "descripcion": "El mandril (Mandrillus sphinx) es el mono más grande del mundo. En los machos, el rojo de la cara se intensifica al subir de rango y se apaga al perderlo.\n\n#mandril #monos #animalesdeafrica #shorts",
+  "tags": [
+    "mandril",
+    "mono mas grande",
+    "primates",
+    "animales de africa",
+    "records animales",
+    "datos curiosos"
+  ],
+  "hook_miniatura": "SU CARA LO DELATA",
+  "prompt_miniatura": "close-up of a male mandrill with an intensely red and blue face staring at the camera in a jungle",
+  "experimento": "control"
+}
