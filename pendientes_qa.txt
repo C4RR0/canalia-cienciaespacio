@@ -1,5 +1,4 @@
 short_682_culebra_nariz_cerdo
-short_683_panda_rojo
 short_684_escorpion_tumores
 short_685_orix_arabe
 short_686_darien_carretera
