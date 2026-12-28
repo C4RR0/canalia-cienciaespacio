@@ -1,4 +1,3 @@
-short_676_perro_chaser
 short_677_pudu_ciervo
 short_678_mandril_color
 short_679_lobo_etiope
