@@ -1,4 +1,3 @@
-short_682_culebra_nariz_cerdo
 short_686_darien_carretera
 short_687_chova_piquigualda
 short_688_nandu_padre
