@@ -1,0 +1,34 @@
+{
+  "id": "short_689_mamba_negra",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "La segunda serpiente venenosa más larga del mundo puede superar los cuatro metros. Se llama mamba negra.\n\nPero si la ves de cerca, es gris, marrón o verde oliva. De negra, nada.\n\nSinceramente, yo creía que el nombre era por su mala fama.\n\nPues no. Cuando se siente acorralada, levanta la cabeza del suelo, ensancha un poco el cuello y abre la boca de par en par.\n\nEs su último aviso antes de morder.\n\nY entonces lo ves: por dentro, su boca es negra como el carbón.",
+  "queries_imagenes": [
+    "Dendroaspis polylepis",
+    "black mamba",
+    "black mamba mouth",
+    "black mamba snake South Africa",
+    "Dendroaspis polylepis head",
+    "black mamba tree",
+    "Dendroaspis polylepis Kenya",
+    "black mamba defensive display"
+  ],
+  "titulo": "Esta serpiente de cuatro metros solo es negra por dentro",
+  "descripcion": "La mamba negra (Dendroaspis polylepis) es la segunda serpiente venenosa más larga del mundo, pero su piel es gris o marrón: el nombre viene del interior negro de su boca.\n\n#mambanegra #serpientes #africa #shorts",
+  "tags": [
+    "mamba negra",
+    "dendroaspis polylepis",
+    "serpientes venenosas",
+    "animales de africa",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO ES NEGRA",
+  "prompt_miniatura": "a long grey olive snake rearing up with its mouth wide open showing a pitch black interior"
+}

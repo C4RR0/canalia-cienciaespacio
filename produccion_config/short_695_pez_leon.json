@@ -1,0 +1,35 @@
+{
+  "id": "short_695_pez_leon",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Un pez de acuario ha invadido todo el Caribe, y nadie consigue pararlo.\n\nEs el pez león, del Indo-Pacífico. Los primeros aparecieron en Florida en los años ochenta, probablemente liberados desde acuarios.\n\nAquí los peces locales no lo reconocen como peligro, y sus espinas venenosas espantan a los depredadores.\n\nUna sola hembra puede soltar unos dos millones de huevos al año.\n\nSinceramente, es la invasión más elegante que conozco.\n\nPor eso en México han encontrado el único depredador que funciona: nosotros. Se pesca para servirlo en restaurantes.",
+  "queries_imagenes": [
+    "Pterois volitans",
+    "red lionfish",
+    "lionfish Caribbean",
+    "lionfish reef",
+    "Pterois volitans Bahamas",
+    "lionfish spines",
+    "invasive lionfish",
+    "lionfish Cozumel"
+  ],
+  "titulo": "Este pez de acuario ha invadido el Caribe entero",
+  "descripcion": "El pez león (Pterois volitans), originario del Indo-Pacífico, invadió el Caribe desde Florida. En México se promueve pescarlo y cocinarlo para frenar la plaga.\n\n#pezleon #caribe #especiesinvasoras #shorts",
+  "tags": [
+    "pez leon",
+    "pterois volitans",
+    "especies invasoras",
+    "caribe",
+    "peces",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE LO PARA",
+  "prompt_miniatura": "a striped red and white lionfish with long venomous spines spreading over a Caribbean coral reef"
+}

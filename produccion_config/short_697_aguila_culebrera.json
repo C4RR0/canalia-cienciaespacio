@@ -1,0 +1,34 @@
+{
+  "id": "short_697_aguila_culebrera",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta águila vuelve al nido con una serpiente entera dentro del cuerpo, y la cola asomando por el pico.\n\nEs el águila culebrera, y pasa el verano en España.\n\nCasi solo caza serpientes. Las busca desde el aire, quieta como un cernícalo gigante.\n\nSe las traga enteras, empezando por la cabeza, para llevarlas al nido.\n\nSinceramente, no conozco una forma más rara de servir la cena.\n\nPorque el pollo agarra la cola que asoma y tira, y tira, hasta sacar la serpiente entera de la garganta del adulto.",
+  "queries_imagenes": [
+    "Circaetus gallicus",
+    "short-toed snake eagle",
+    "short-toed eagle with snake",
+    "Circaetus gallicus nest",
+    "short-toed eagle hovering",
+    "Circaetus gallicus flight",
+    "short-toed snake eagle Spain",
+    "Circaetus gallicus chick"
+  ],
+  "titulo": "Esta águila vuelve al nido con una serpiente dentro",
+  "descripcion": "El águila culebrera (Circaetus gallicus) se alimenta casi solo de serpientes, que lleva tragadas al nido: el pollo las saca tirando de la cola desde la garganta del adulto.\n\n#aguilaculebrera #aves #españa #shorts",
+  "tags": [
+    "aguila culebrera",
+    "circaetus gallicus",
+    "aves rapaces",
+    "aves de españa",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "LA CENA SALE DE AQUÍ",
+  "prompt_miniatura": "a pale eagle in flight with a long snake tail hanging from its beak over a Spanish hillside"
+}

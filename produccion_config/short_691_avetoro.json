@@ -1,0 +1,34 @@
+{
+  "id": "short_691_avetoro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pájaro suena como un toro, y su llamada se oye a cinco kilómetros.\n\nLo hace el macho en primavera, escondido en un carrizal, para atraer a las hembras.\n\nPero casi nadie lo ve. Si nota peligro, estira el cuello, apunta el pico al cielo y se queda inmóvil.\n\nSus rayas marrones se confunden con las cañas.\n\nSinceramente, es el mejor escondite que he visto en un ave.\n\nPorque si sopla el viento, se balancea con ellas.\n\nPor eso en español se llama así: avetoro.",
+  "queries_imagenes": [
+    "Botaurus stellaris",
+    "Eurasian bittern",
+    "Eurasian bittern reeds",
+    "bittern camouflage",
+    "Botaurus stellaris reedbed",
+    "Eurasian bittern booming",
+    "bittern hunting",
+    "Botaurus stellaris flight"
+  ],
+  "titulo": "Este pájaro muge como un toro y se oye a cinco kilómetros",
+  "descripcion": "El avetoro común (Botaurus stellaris) emite un mugido grave que se oye a varios kilómetros y se camufla entre las cañas apuntando el pico al cielo.\n\n#avetoro #aves #naturaleza #shorts",
+  "tags": [
+    "avetoro",
+    "botaurus stellaris",
+    "aves de españa",
+    "camuflaje animal",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SUENA COMO UN TORO",
+  "prompt_miniatura": "a striped brown heron-like bird hidden among tall reeds with its beak pointing straight up"
+}

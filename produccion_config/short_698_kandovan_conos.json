@@ -1,0 +1,35 @@
+{
+  "id": "short_698_kandovan_conos",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "En un pueblo de Irán, cientos de personas viven dentro de rocas gigantes con forma de cono. Desde hace siglos.\n\nSe llama Kandovan, y las rocas son ceniza volcánica esculpida por el viento y la lluvia.\n\nLos vecinos las vaciaron a mano: abajo, los animales; arriba, la familia, con ventanas en la piedra.\n\nDicen que dentro hace calor en invierno y fresco en verano.\n\nSinceramente, me mudaría mañana.\n\nHoy hay hasta un hotel de lujo tallado en la roca.\n\nSi quieres ver más lugares imposibles, sigue al canal.",
+  "queries_imagenes": [
+    "Kandovan",
+    "Kandovan village",
+    "Kandovan rock houses",
+    "Kandovan Iran",
+    "Kandovan winter",
+    "Kandovan cone houses",
+    "Kandovan Laleh rock hotel",
+    "Kandovan East Azerbaijan"
+  ],
+  "titulo": "El pueblo donde la gente vive dentro de conos de roca",
+  "descripcion": "En Kandovan (Azerbaiyán Oriental, Irán) la gente vive desde hace siglos en casas excavadas en conos de roca volcánica. Hoy hay incluso un hotel de lujo tallado en la piedra.\n\n#kandovan #iran #lugaresincreibles #shorts",
+  "tags": [
+    "kandovan",
+    "iran",
+    "casas en la roca",
+    "lugares increibles",
+    "pueblos increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "VIVEN DENTRO DE LA ROCA",
+  "prompt_miniatura": "a village of tall cone-shaped rocks with windows and doors carved into them, people walking below"
+}

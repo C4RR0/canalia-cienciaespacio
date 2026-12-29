@@ -743,3 +743,16 @@ short_681_condor_california
 short_685_orix_arabe
 short_684_escorpion_tumores
 short_686_darien_carretera
+# 2026-12-29: tanda 687-698 (rutina automática), 5:1
+short_688_nandu_padre
+short_687_chova_piquigualda
+short_690_pulpo_gigante
+short_689_mamba_negra
+short_691_avetoro
+short_698_kandovan_conos
+short_695_pez_leon
+short_696_serpiente_marina_sed
+short_693_daman_roquero
+short_697_aguila_culebrera
+short_694_cangrejo_fantasma
+short_692_barril_cataratas

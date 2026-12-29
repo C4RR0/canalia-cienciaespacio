@@ -1,0 +1,35 @@
+{
+  "id": "short_692_barril_cataratas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "En 1901, una profesora de sesenta y tres años se tiró por las cataratas del Niágara metida en un barril. Y fue la primera persona en sobrevivir.\n\nSe llamaba Annie Edson Taylor, estaba arruinada y quería hacerse famosa.\n\nAntes lo probaron con un gato dentro. Salió vivo.\n\nElla salió con apenas un corte en la cabeza.\n\nNo sé si admirarla o asustarme.\n\nPero el dinero nunca llegó: su representante le robó el barril. Murió pobre.\n\nSi te gustan las historias reales más locas, sigue al canal.",
+  "queries_imagenes": [
+    "Annie Edson Taylor",
+    "Annie Edson Taylor barrel",
+    "Horseshoe Falls Niagara",
+    "Niagara Falls 1900s",
+    "Niagara Falls barrel",
+    "Niagara River rapids",
+    "Niagara Falls American side",
+    "Horseshoe Falls mist"
+  ],
+  "titulo": "Esta mujer de 63 años bajó unas cataratas en un barril",
+  "descripcion": "Annie Edson Taylor fue la primera persona que sobrevivió a una caída por las cataratas del Niágara dentro de un barril, en 1901, con 63 años. Murió pobre.\n\n#niagara #historia #historiasreales #shorts",
+  "tags": [
+    "annie edson taylor",
+    "cataratas del niagara",
+    "barril niagara",
+    "historias reales",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "63 AÑOS Y UN BARRIL",
+  "prompt_miniatura": "an old wooden barrel tumbling down a gigantic waterfall, early 1900s photograph style"
+}

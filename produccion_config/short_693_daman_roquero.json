@@ -1,0 +1,35 @@
+{
+  "id": "short_693_daman_roquero",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este animal del tamaño de un conejo es uno de los parientes vivos más cercanos del elefante.\n\nEs el damán roquero, de África y Oriente Próximo.\n\nPero lo más raro no es su familia. Es su baño.\n\nToda la colonia orina siempre en el mismo rincón de las rocas, generación tras generación, durante miles de años.\n\nEsa orina se seca y se endurece como una piedra oscura.\n\nY a mí esto me parece asquerosamente fascinante.\n\nPorque esa piedra se recoge, se vende y se usa para fabricar perfumes.",
+  "queries_imagenes": [
+    "Procavia capensis",
+    "rock hyrax",
+    "rock hyrax colony",
+    "rock hyrax on rocks",
+    "hyrax Table Mountain",
+    "Procavia capensis Israel",
+    "rock hyrax basking",
+    "hyraceum"
+  ],
+  "titulo": "Este animal del tamaño de un conejo es primo del elefante",
+  "descripcion": "El damán roquero (Procavia capensis) es pariente cercano del elefante. Sus colonias orinan en el mismo sitio durante milenios y forman una piedra, el hyraceum, usada en perfumería.\n\n#daman #animales #africa #shorts",
+  "tags": [
+    "daman roquero",
+    "procavia capensis",
+    "hyraceum",
+    "animales de africa",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "PRIMO DEL ELEFANTE",
+  "prompt_miniatura": "a small furry rodent-like animal sitting on a sunny rock next to a small elephant silhouette"
+}

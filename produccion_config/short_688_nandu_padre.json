@@ -1,0 +1,34 @@
+{
+  "id": "short_688_nandu_padre",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El ave más grande de Sudamérica no es un cóndor. Es el ñandú, mide hasta metro y medio y pasa de veinte kilos.\n\nPero lo raro es su familia.\n\nEl macho cava el nido. Llegan varias hembras, ponen allí sus huevos y se van con otro macho.\n\nÉl se queda solo, incubando decenas de huevos durante semanas.\n\nSinceramente, es el padre más sacrificado que conozco.\n\nY cuando nacen los pollos, carga contra cualquiera que se acerque, personas incluidas.\n\nSi te gustan los padres raros, quédate por aquí.",
+  "queries_imagenes": [
+    "Rhea americana",
+    "greater rhea",
+    "greater rhea chicks",
+    "rhea male with chicks",
+    "Rhea americana nest eggs",
+    "greater rhea running",
+    "Rhea americana Pampas",
+    "rhea bird Brazil"
+  ],
+  "titulo": "El ave más grande de Sudamérica es un padre soltero",
+  "descripcion": "El ñandú (Rhea americana) es el ave más grande de Sudamérica. El macho incuba solo los huevos de varias hembras y defiende a los pollos de cualquiera, personas incluidas.\n\n#ñandu #aves #animales #shorts",
+  "tags": [
+    "ñandu",
+    "rhea americana",
+    "aves de sudamerica",
+    "padres animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ÉL SOLO CON TODO",
+  "prompt_miniatura": "a large grey flightless bird standing guard over many striped chicks in a grassland"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_687_chova_piquigualda",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pájaro negro pone sus huevos a seis mil quinientos metros de altura. Ninguna otra ave cría tan arriba.\n\nEs la chova piquigualda, y también vive en los Pirineos y en los Picos de Europa.\n\nAllí arriba casi no hay comida. Pero la chova tiene un truco: seguir a los humanos.\n\nRonda refugios y cumbres esperando las migas de los montañeros.\n\nSinceramente, me parece el pájaro más espabilado de la montaña.\n\nPorque en el Everest la han visto seguir a unos escaladores a ocho mil doscientos metros.",
+  "queries_imagenes": [
+    "Pyrrhocorax graculus",
+    "Alpine chough",
+    "Alpine chough flight",
+    "Alpine chough mountain",
+    "Pyrrhocorax graculus Pyrenees",
+    "Alpine chough Alps summit",
+    "Alpine chough yellow bill",
+    "Pyrrhocorax graculus flock"
+  ],
+  "titulo": "Este pájaro cría a 6.500 metros, más alto que ninguna ave",
+  "descripcion": "La chova piquigualda (Pyrrhocorax graculus) anida hasta a 6.500 metros, más alto que ninguna otra ave, y se ha visto siguiendo a escaladores a 8.200 metros en el Everest.\n\n#chovapiquigualda #aves #montaña #shorts",
+  "tags": [
+    "chova piquigualda",
+    "pyrrhocorax graculus",
+    "aves de montaña",
+    "pirineos",
+    "animales record",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NADIE CRÍA MÁS ALTO",
+  "prompt_miniatura": "a black bird with a yellow beak flying over snowy Himalayan peaks at high altitude"
+}

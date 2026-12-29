@@ -1,0 +1,35 @@
+{
+  "id": "short_696_serpiente_marina_sed",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Esta serpiente pasa toda su vida en el mar, y aun así puede morir de sed.\n\nEs la serpiente marina de vientre amarillo, y vive desde la costa de México hasta Australia.\n\nPero no puede beber agua salada. La deshidrata.\n\nAsí que espera a que llueva. El agua dulce flota un rato sobre el mar, y ella sube a beberla.\n\nMe parece una de las ironías más crueles de la naturaleza.\n\nEn sequía puede pasar meses sin beber.\n\nSi te gustan estas paradojas, aquí hay muchas más.",
+  "queries_imagenes": [
+    "Hydrophis platurus",
+    "yellow-bellied sea snake",
+    "Pelamis platura",
+    "yellow-bellied sea snake swimming",
+    "yellow-bellied sea snake beach",
+    "Hydrophis platurus Costa Rica",
+    "sea snake ocean surface",
+    "Pelamis platurus"
+  ],
+  "titulo": "Esta serpiente vive en el mar y puede morir de sed",
+  "descripcion": "La serpiente marina de vientre amarillo (Hydrophis platurus) vive en mar abierto, pero no bebe agua salada: depende de la lluvia y puede pasar meses deshidratada.\n\n#serpientemarina #oceano #animales #shorts",
+  "tags": [
+    "serpiente marina de vientre amarillo",
+    "hydrophis platurus",
+    "serpientes marinas",
+    "oceano",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "RODEADA DE AGUA Y SEDIENTA",
+  "prompt_miniatura": "a black and yellow sea snake floating on the ocean surface under rain"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "short_690_pulpo_gigante",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El pulpo más grande del mundo puede pesar más de setenta kilos.\n\nEs el pulpo gigante del Pacífico. En los acuarios aprende a abrir tarros y distingue a sus cuidadores.\n\nPero tiene un problema que ningún cerebro puede resolver.\n\nVive solo de tres a cinco años.\n\nY me parece lo más injusto del océano.\n\nPorque la hembra pone sus huevos, deja de comer durante meses para cuidarlos, y muere justo cuando nacen.\n\nSi te ha dado pena, sígueme: aquí el mar siempre sorprende.",
+  "queries_imagenes": [
+    "Enteroctopus dofleini",
+    "giant Pacific octopus",
+    "giant Pacific octopus aquarium",
+    "giant Pacific octopus diver",
+    "Enteroctopus dofleini arms",
+    "giant Pacific octopus eggs",
+    "giant Pacific octopus suckers",
+    "Enteroctopus dofleini British Columbia"
+  ],
+  "titulo": "El pulpo más grande del mundo apenas vive cinco años",
+  "descripcion": "El pulpo gigante del Pacífico (Enteroctopus dofleini) es el pulpo más grande: el récord documentado es de 71 kilos. Aun así, solo vive de tres a cinco años.\n\n#pulpogigante #pulpo #oceano #shorts",
+  "tags": [
+    "pulpo gigante del pacifico",
+    "enteroctopus dofleini",
+    "pulpos",
+    "animales marinos",
+    "animales record",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS GRANDE QUE TÚ",
+  "prompt_miniatura": "a huge red octopus spreading its long arms over rocks next to a diver"
+}

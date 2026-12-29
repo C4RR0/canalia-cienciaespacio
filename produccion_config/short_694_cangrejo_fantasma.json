@@ -1,0 +1,35 @@
+{
+  "id": "short_694_cangrejo_fantasma",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este cangrejo tiene dientes en el estómago, y los usa para gruñir.\n\nEs el cangrejo fantasma, que corre por las playas al anochecer.\n\nCuando lo amenazan, frota las pinzas para hacer ruido.\n\nPero unos científicos notaron que también sonaba como un perro enfadado.\n\nAl estudiarlo por dentro, descubrieron el origen: unas piezas duras del estómago que trituran la comida.\n\nLas rechina como quien aprieta los dientes.\n\nY te confieso que ya no miro igual una playa.\n\nSi te ha sorprendido, sígueme: aquí hay bichos aún más raros.",
+  "queries_imagenes": [
+    "Ocypode quadrata",
+    "Atlantic ghost crab",
+    "ghost crab beach",
+    "ghost crab burrow",
+    "Ocypode ceratophthalmus",
+    "ghost crab claws",
+    "horned ghost crab",
+    "Ocypode crab sand"
+  ],
+  "titulo": "Este cangrejo gruñe con dientes que tiene en el estómago",
+  "descripcion": "El cangrejo fantasma del Atlántico (Ocypode quadrata) gruñe a los depredadores haciendo rechinar el molinillo gástrico, unas piezas duras como dientes que tiene en el estómago.\n\n#cangrejofantasma #cangrejos #playa #shorts",
+  "tags": [
+    "cangrejo fantasma",
+    "ocypode quadrata",
+    "cangrejos",
+    "animales de playa",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "GRUÑE COMO UN PERRO",
+  "prompt_miniatura": "a pale sandy crab with tall eye stalks raising its claws on a beach at dusk"
+}
