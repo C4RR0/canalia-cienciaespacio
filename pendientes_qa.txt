@@ -1,5 +1,4 @@
 short_691_avetoro
-short_694_cangrejo_fantasma
 short_695_pez_leon
 short_696_serpiente_marina_sed
 short_697_aguila_culebrera
