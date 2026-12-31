@@ -1,0 +1,35 @@
+{
+  "id": "short_704_seattle_subterranea",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "Bajo las aceras de Seattle hay otra ciudad enterrada.\n\nEn mil ochocientos ochenta y nueve, un incendio arrasó el centro, y la ciudad decidió subir sus calles uno o dos pisos.\n\nPero las tiendas ya se habían reconstruido abajo. Durante años, para cruzar la calle había que subir escaleras de mano.\n\nEs la obra más chapucera y genial que conozco.\n\nAl final cubrieron las aceras y la planta baja quedó enterrada, con sus escaparates. Hoy se visita.\n\nSi te van las ciudades imposibles, aquí hay muchas más.",
+  "queries_imagenes": [
+    "Seattle Underground",
+    "Seattle Underground tour",
+    "Pioneer Square Seattle",
+    "Seattle Underground sidewalk",
+    "Great Seattle Fire 1889",
+    "Seattle 1889 fire ruins",
+    "Pioneer Square skylights",
+    "Seattle Underground storefront"
+  ],
+  "titulo": "La ciudad que tiene otra ciudad enterrada bajo sus aceras",
+  "descripcion": "Tras el gran incendio de 1889, Seattle elevó sus calles uno o dos pisos y la antigua planta baja del centro quedó enterrada: es el Seattle Underground, que hoy se puede visitar.\n\n#seattle #historia #lugaresincreibles #shorts",
+  "tags": [
+    "seattle underground",
+    "seattle",
+    "ciudad subterranea",
+    "historia",
+    "lugares increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "HAY OTRA CIUDAD DEBAJO",
+  "prompt_miniatura": "an old brick storefront and wooden sidewalk in a dark underground passage lit by glass skylights above"
+}

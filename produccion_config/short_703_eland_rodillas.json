@@ -1,0 +1,34 @@
+{
+  "id": "short_703_eland_rodillas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este antílope pesa casi una tonelada. Y aun así salta más de metro y medio desde parado.\n\nEs el eland, de la sabana africana.\n\nPero lo más raro se oye antes de verlo: al caminar, sus rodillas hacen clic.\n\nDurante mucho tiempo fue un misterio.\n\nHasta que unos científicos lo grabaron: el sonido delata el tamaño del macho.\n\nCreen que los rivales lo escuchan y, si el otro suena más grande, evitan la pelea.\n\nMe encanta: ganar sin pelear, solo con las rodillas.",
+  "queries_imagenes": [
+    "Taurotragus oryx",
+    "common eland",
+    "common eland male",
+    "eland antelope herd",
+    "eland jumping",
+    "Taurotragus oryx bull",
+    "eland Kenya",
+    "eland savanna"
+  ],
+  "titulo": "Este antílope pesa casi una tonelada y sus rodillas suenan",
+  "descripcion": "El eland común (Taurotragus oryx) puede pesar casi una tonelada y salta más de metro y medio desde parado. Sus rodillas hacen clic al caminar, y el sonido indica el tamaño del macho.\n\n#eland #antilopes #animalesdeafrica #shorts",
+  "tags": [
+    "eland",
+    "taurotragus oryx",
+    "antilopes",
+    "animales de africa",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SUS RODILLAS LE DELATAN",
+  "prompt_miniatura": "a massive pale brown antelope with spiral horns walking across the African savanna at sunset"
+}

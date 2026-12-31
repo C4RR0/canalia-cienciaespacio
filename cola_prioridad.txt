@@ -756,3 +756,16 @@ short_693_daman_roquero
 short_697_aguila_culebrera
 short_694_cangrejo_fantasma
 short_692_barril_cataratas
+# 2026-12-31: tanda 699-710 (rutina automática), 5:1
+short_699_nutria_gigante
+short_700_buitre_negro
+short_701_escarabajo_goliat
+short_702_buho_blakiston
+short_703_eland_rodillas
+short_704_seattle_subterranea
+short_705_garza_negra
+short_708_hornero_barro
+short_707_cercopiteco_alarmas
+short_706_huron_patas_negras
+short_709_amarguillo_mejillon
+short_710_tama_gata_estacion

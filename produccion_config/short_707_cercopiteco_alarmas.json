@@ -1,0 +1,34 @@
+{
+  "id": "short_707_cercopiteco_alarmas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este mono tiene una palabra distinta para cada depredador.\n\nEs el cercopiteco verde, de África. Con el grito del leopardo, todos suben corriendo a los árboles.\n\nCon el del águila, miran al cielo y se esconden en los arbustos.\n\nCon el de la serpiente, se ponen de pie y miran al suelo.\n\nUnos científicos lo comprobaron con un altavoz, sin ningún depredador cerca.\n\nLo que más me gusta es cómo aprenden: las crías dan la alarma del águila ante casi cualquier cosa que vuela.",
+  "queries_imagenes": [
+    "Chlorocebus pygerythrus",
+    "vervet monkey",
+    "vervet monkey alarm",
+    "vervet monkey tree",
+    "vervet monkey group",
+    "vervet monkey Amboseli",
+    "vervet monkey baby",
+    "Chlorocebus pygerythrus standing"
+  ],
+  "titulo": "Este mono tiene un grito distinto para cada depredador",
+  "descripcion": "Los cercopitecos verdes o monos vervet (Chlorocebus pygerythrus) tienen gritos de alarma distintos para leopardos, águilas y serpientes, y cada uno provoca una reacción diferente en el grupo.\n\n#monos #animalesinteligentes #africa #shorts",
+  "tags": [
+    "cercopiteco verde",
+    "mono vervet",
+    "chlorocebus",
+    "animales inteligentes",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UNA PALABRA PARA CADA UNO",
+  "prompt_miniatura": "a small grey monkey with a black face standing upright on a branch, looking alarmed at the sky"
+}

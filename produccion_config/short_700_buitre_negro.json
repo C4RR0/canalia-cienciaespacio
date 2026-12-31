@@ -1,0 +1,34 @@
+{
+  "id": "short_700_buitre_negro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "La mayor ave rapaz de Europa tiene alas de casi tres metros. Y casi desaparece de España.\n\nEs el buitre negro. En los años setenta quedaban unas doscientas parejas.\n\nMorían por los cebos envenenados que se ponían para zorros y lobos.\n\nSe protegieron sus bosques, se persiguió el veneno, y hoy hay más de dos mil quinientas parejas.\n\nPara mí, es de las mejores noticias del campo español.\n\nY casi todos los de Europa occidental viven aquí. Si te gustan los animales que vuelven, quédate en el canal.",
+  "queries_imagenes": [
+    "Aegypius monachus",
+    "cinereous vulture",
+    "cinereous vulture flight",
+    "Aegypius monachus Spain",
+    "cinereous vulture nest",
+    "Aegypius monachus Extremadura",
+    "cinereous vulture wingspan",
+    "Monfragüe vulture"
+  ],
+  "titulo": "La mayor ave rapaz de Europa casi desaparece de España",
+  "descripcion": "El buitre negro (Aegypius monachus) es la mayor ave rapaz de Europa, con casi tres metros de envergadura. En los años setenta quedaban unas 200 parejas en España; hoy hay más de 2.500.\n\n#buitrenegro #avesdeespana #naturaleza #shorts",
+  "tags": [
+    "buitre negro",
+    "aegypius monachus",
+    "aves de españa",
+    "rapaces",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ALAS DE TRES METROS",
+  "prompt_miniatura": "a huge dark vulture with wings fully spread soaring over a Spanish dehesa landscape"
+}

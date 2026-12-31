@@ -1,0 +1,34 @@
+{
+  "id": "short_709_amarguillo_mejillon",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pez esconde sus huevos dentro de un mejillón vivo.\n\nEs el amarguillo, un pececillo de los ríos de Europa.\n\nEn la época de cría, a la hembra le crece bajo el vientre un tubo largo y fino.\n\nLo mete en el mejillón de río y deja los huevos entre sus branquias.\n\nAllí las crías crecen durante semanas, protegidas.\n\nA mí me parece el alquiler más descarado del río.\n\nPero el mejillón no siempre se deja: a veces escupe los huevos fuera.",
+  "queries_imagenes": [
+    "Rhodeus amarus",
+    "European bitterling",
+    "bitterling mussel",
+    "Rhodeus amarus female ovipositor",
+    "Rhodeus amarus male",
+    "bitterling aquarium",
+    "Unio pictorum",
+    "Anodonta mussel river"
+  ],
+  "titulo": "Este pez esconde sus huevos dentro de un mejillón vivo",
+  "descripcion": "El amarguillo (Rhodeus amarus) pone sus huevos dentro de mejillones de río vivos con un tubo que le crece a la hembra; las crías se desarrollan entre las branquias del mejillón.\n\n#amarguillo #pecesdeaguadulce #animalesraros #shorts",
+  "tags": [
+    "amarguillo",
+    "rhodeus amarus",
+    "peces de rio",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SU GUARDERÍA ES UN MEJILLÓN",
+  "prompt_miniatura": "a small silvery fish with pink belly next to an open freshwater mussel on a sandy river bed"
+}

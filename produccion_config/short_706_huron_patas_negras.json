@@ -1,0 +1,34 @@
+{
+  "id": "short_706_huron_patas_negras",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este animal se daba por extinguido, hasta que en mil novecientos ochenta y uno un perro lo llevó a casa.\n\nEra un hurón de patas negras, y lo había cazado el perro de un rancho de Wyoming.\n\nUn taxidermista lo reconoció, y cerca apareció una pequeña colonia.\n\nCasi todos los que viven hoy descienden de solo siete.\n\nEsto me pone la piel de gallina: en dos mil veinte nació un clon de una hembra muerta hacía más de treinta años.\n\nSi te gustan estas resurrecciones, sigue al canal.",
+  "queries_imagenes": [
+    "Mustela nigripes",
+    "black-footed ferret",
+    "black-footed ferret burrow",
+    "black-footed ferret kit",
+    "black-footed ferret release",
+    "black-footed ferret Wyoming",
+    "Mustela nigripes prairie",
+    "black-footed ferret night"
+  ],
+  "titulo": "Un perro encontró un animal que se daba por extinguido",
+  "descripcion": "El hurón de patas negras (Mustela nigripes) se creía extinguido hasta que en 1981 un perro de un rancho de Wyoming llevó uno a casa. En 2020 nació Elizabeth Ann, clon de una hembra muerta en los años ochenta.\n\n#huron #especiesenpeligro #animalesincreibles #shorts",
+  "tags": [
+    "huron de patas negras",
+    "mustela nigripes",
+    "especies en peligro",
+    "clonacion",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "LO DABAN POR EXTINGUIDO",
+  "prompt_miniatura": "a black-footed ferret with a black mask peeking out of a burrow on the prairie"
+}

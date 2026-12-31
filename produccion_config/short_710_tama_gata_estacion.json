@@ -1,0 +1,35 @@
+{
+  "id": "short_710_tama_gata_estacion",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "En Japón, una gata fue jefa de estación durante ocho años. Y cobraba en comida.\n\nSe llamaba Tama, y vivía en Kishi, una estación rural que perdía viajeros.\n\nEn dos mil siete, la compañía le puso una gorra de jefe y la nombró oficialmente.\n\nEmpezaron a llegar turistas solo para verla.\n\nLo confieso: yo habría cogido ese tren solo por ella.\n\nCuando murió, la nombraron diosa. Para entonces, la estación ya se había reconstruido con forma de cabeza de gato. Si te gustan estas historias, sigue al canal.",
+  "queries_imagenes": [
+    "Tama cat stationmaster",
+    "Kishi Station",
+    "Kishi Station Wakayama",
+    "Tama Densha",
+    "Wakayama Electric Railway Kishigawa Line",
+    "Nitama cat",
+    "Kishi Station cat building",
+    "Tama station master Wakayama"
+  ],
+  "titulo": "La gata que fue jefa de estación y cobraba en comida",
+  "descripcion": "Tama fue la gata jefa de estación de Kishi (Wakayama, Japón) de 2007 a 2015. Atrajo a miles de turistas a una línea rural y, al morir, fue venerada como diosa.\n\n#gatos #japon #historiasincreibles #shorts",
+  "tags": [
+    "tama gata jefa de estacion",
+    "estacion de kishi",
+    "gatos",
+    "japon",
+    "historias increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SU SUELDO ERA COMIDA",
+  "prompt_miniatura": "a calico cat wearing a tiny stationmaster cap sitting on a train platform in rural Japan"
+}

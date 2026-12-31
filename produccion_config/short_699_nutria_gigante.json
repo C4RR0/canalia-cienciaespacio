@@ -1,0 +1,34 @@
+{
+  "id": "short_699_nutria_gigante",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta nutria mide un metro ochenta y se enfrenta a caimanes.\n\nEs la nutria gigante del Amazonas, la más grande del mundo. Allí la llaman lobo de río.\n\nVive en familias que patrullan el río juntas.\n\nSi algo se acerca a las crías, no huyen: atacan en grupo, aunque sea un caimán o una anaconda.\n\nSinceramente, si yo fuera caimán, me buscaría otro río.\n\nPero quien casi la extingue no tenía escamas. Fuimos nosotros, por su piel.",
+  "queries_imagenes": [
+    "Pteronura brasiliensis",
+    "giant otter",
+    "giant otter eating fish",
+    "giant otter group river",
+    "giant otter Pantanal",
+    "Pteronura brasiliensis swimming",
+    "giant otter family",
+    "giant otter Peru"
+  ],
+  "titulo": "Esta nutria mide un metro ochenta y se enfrenta a caimanes",
+  "descripcion": "La nutria gigante (Pteronura brasiliensis), la nutria más grande del mundo, mide hasta 1,8 metros, vive en familias en los ríos de Sudamérica y se enfrenta en grupo a caimanes y anacondas.\n\n#nutriagigante #amazonas #animalesincreibles #shorts",
+  "tags": [
+    "nutria gigante",
+    "lobo de rio",
+    "amazonas",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "LA LLAMAN LOBO DE RÍO",
+  "prompt_miniatura": "a huge giant otter standing up in a muddy Amazon river, mouth open showing teeth, rainforest behind"
+}

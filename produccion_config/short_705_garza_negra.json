@@ -1,0 +1,34 @@
+{
+  "id": "short_705_garza_negra",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta garza pesca convertida en un paraguas.\n\nEs la garza negra, de África. Entra en aguas poco profundas, se inclina y cierra las alas sobre la cabeza, como una sombrilla.\n\nY así se queda, inmóvil.\n\nParece un baile absurdo, y yo me reí la primera vez que lo vi. Pero tiene truco.\n\nLa sombra le quita el reflejo del sol y le deja ver el fondo.\n\nY lo mejor: los peces pequeños creen que esa sombra es un escondite. Nadan justo debajo de ella.",
+  "queries_imagenes": [
+    "Egretta ardesiaca",
+    "black heron",
+    "black heron canopy feeding",
+    "black heron umbrella",
+    "black heron fishing",
+    "Egretta ardesiaca wings",
+    "black heron Botswana",
+    "black heron wetland"
+  ],
+  "titulo": "Esta garza se convierte en un paraguas para pescar",
+  "descripcion": "La garza negra (Egretta ardesiaca) de África pesca cubriéndose con las alas como un paraguas: la sombra elimina los reflejos y atrae a los peces pequeños, que buscan refugio debajo.\n\n#garzanegra #aves #animalesincreibles #shorts",
+  "tags": [
+    "garza negra",
+    "egretta ardesiaca",
+    "aves de africa",
+    "animales increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE VUELVE UN PARAGUAS",
+  "prompt_miniatura": "a black heron standing in shallow water with its wings spread over its head like an umbrella"
+}

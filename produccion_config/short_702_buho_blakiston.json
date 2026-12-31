@@ -1,0 +1,34 @@
+{
+  "id": "short_702_buho_blakiston",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El búho más grande del mundo no caza ratones. Pesca salmones.\n\nEs el búho pescador de Blakiston, con alas de casi dos metros.\n\nVive en los bosques helados del este de Rusia y del norte de Japón.\n\nSe mete andando en el río y atrapa los peces con las garras.\n\nConfieso que imaginarlo caminando por el agua me parece más raro que verlo volar.\n\nLos ainu de Japón lo llamaban el dios que protege la aldea. Si te gustan los animales que rompen las reglas, sigue al canal.",
+  "queries_imagenes": [
+    "Bubo blakistoni",
+    "Ketupa blakistoni",
+    "Blakiston's fish owl",
+    "Blakiston's fish owl Hokkaido",
+    "Blakiston's fish owl fishing",
+    "Blakiston's fish owl river",
+    "fish owl Rausu",
+    "Blakiston fish owl snow"
+  ],
+  "titulo": "El búho más grande del mundo no caza ratones: pesca peces",
+  "descripcion": "El búho pescador de Blakiston (Bubo blakistoni) es el búho más grande del mundo, con casi dos metros de envergadura. Vive en Rusia y Hokkaido y se alimenta sobre todo de peces.\n\n#buho #avesincreibles #japon #shorts",
+  "tags": [
+    "buho pescador de blakiston",
+    "buho mas grande del mundo",
+    "aves",
+    "japon",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "NO CAZA RATONES",
+  "prompt_miniatura": "an enormous owl with ear tufts standing in a snowy river holding a fish in its talons"
+}

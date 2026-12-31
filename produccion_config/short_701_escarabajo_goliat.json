@@ -1,0 +1,34 @@
+{
+  "id": "short_701_escarabajo_goliat",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Esta larva de escarabajo pesa cien gramos. Lo mismo que un hámster.\n\nEs la del escarabajo goliat, de las selvas de África.\n\nPasa meses en la tierra y la madera podrida haciendo solo una cosa: comer.\n\nLuego sale uno de los insectos más grandes del planeta, de hasta once centímetros. Y vuela sin problema hasta lo alto de los árboles.\n\nPero el detalle que más me ha descolocado es otro.\n\nEn cautividad, los criadores alimentan a sus larvas con pienso para perros o gatos.",
+  "queries_imagenes": [
+    "Goliathus goliatus",
+    "Goliathus orientalis",
+    "Goliathus regius",
+    "Goliath beetle",
+    "Goliathus larva",
+    "Goliath beetle male horn",
+    "Goliathus cacicus",
+    "Goliath beetle hand"
+  ],
+  "titulo": "Esta larva de escarabajo pesa tanto como un hámster",
+  "descripcion": "Las larvas del escarabajo goliat (Goliathus) de África pueden pesar unos 100 gramos, y el adulto es uno de los insectos más grandes del mundo, de hasta 11 centímetros.\n\n#escarabajogoliat #insectos #animalesraros #shorts",
+  "tags": [
+    "escarabajo goliat",
+    "goliathus",
+    "insectos gigantes",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "PESA COMO UN HÁMSTER",
+  "prompt_miniatura": "a giant white beetle grub held in a human palm next to a large black and white Goliath beetle"
+}

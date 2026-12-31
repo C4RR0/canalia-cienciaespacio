@@ -1,0 +1,34 @@
+{
+  "id": "short_708_hornero_barro",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este pájaro se construye una casa de barro con forma de horno. Y con pasillo.\n\nEs el hornero, de Sudamérica. La pareja lleva bolitas de barro y paja, una a una, durante semanas.\n\nPor fuera parece un horno de pan.\n\nPero dentro hay un tabique que forma un pasillo curvo, y el nido queda al fondo, a salvo.\n\nYo no sabría hacerlo ni con instrucciones.\n\nCuando la abandonan, otros pájaros se mudan a la casa ya hecha. Si quieres más animales arquitectos, sigue por aquí.",
+  "queries_imagenes": [
+    "Furnarius rufus",
+    "rufous hornero",
+    "rufous hornero nest",
+    "Furnarius rufus nest",
+    "hornero nest post",
+    "rufous hornero mud",
+    "Furnarius rufus Argentina",
+    "hornero bird"
+  ],
+  "titulo": "El pájaro que construye su casa de barro con pasillo",
+  "descripcion": "El hornero (Furnarius rufus) de Sudamérica construye con barro y paja un nido con forma de horno, con un pasillo interior que protege la cámara donde cría.\n\n#hornero #aves #animalesarquitectos #shorts",
+  "tags": [
+    "hornero",
+    "furnarius rufus",
+    "aves de sudamerica",
+    "nidos increibles",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SE HACE SU PROPIO HORNO",
+  "prompt_miniatura": "a small rufous bird perched on top of a round oven-shaped mud nest on a wooden fence post"
+}
