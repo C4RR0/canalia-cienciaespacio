@@ -1,4 +1,3 @@
-short_707_cercopiteco_alarmas
 short_708_hornero_barro
 short_709_amarguillo_mejillon
 short_710_tama_gata_estacion
