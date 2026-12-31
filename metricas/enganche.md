@@ -1,21 +1,21 @@
-# Enganche de los Shorts (datos del 2026-12-30)
+# Enganche de los Shorts (datos del 2026-12-31)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **49 %** (222.716 de 456.263).
-- Publicados en los últimos 7 días (11): **52 %**.
+- Canal (últimos 200 vídeos con datos): **49 %** (223.155 de 456.752).
+- Publicados en los últimos 7 días (9): **52 %**.
 
 ## Por tema
 
 | Tema | Enganche | Vistas | Vídeos |
 |---|---|---|---|
-| cuerpo_ciencia | 52 % | 1636 | 1 |
-| animales | 49 % | 205861 | 92 |
-| lugares | 49 % | 87589 | 33 |
-| otros | 49 % | 103784 | 45 |
-| historia | 47 % | 15699 | 9 |
-| habilidades | 46 % | 19625 | 11 |
-| parasitos | 45 % | 22069 | 9 |
+| cuerpo_ciencia | 52 % | 1637 | 1 |
+| animales | 49 % | 205939 | 92 |
+| lugares | 49 % | 86289 | 32 |
+| otros | 49 % | 105321 | 46 |
+| historia | 47 % | 15848 | 9 |
+| habilidades | 46 % | 19636 | 11 |
+| parasitos | 45 % | 22082 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
@@ -23,14 +23,14 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 |---|---|---|---|---|
 | 61 % | 1610 | 34 s | otros | Este árbol africano guarda más de 100.000 litros de agua en su tronco |
 | 60 % | 1783 | 18 s | animales | Si cortas este gusano en 279 trozos, obtienes 279 gusanos |
-| 60 % | 2325 | 24 s | lugares | Este pájaro es venenoso y se descubrió por un rasguño |
+| 60 % | 2360 | 24 s | lugares | Este pájaro es venenoso y se descubrió por un rasguño |
 | 60 % | 3231 | 22 s | animales | El animal terrestre más viejo nació antes que la bombilla |
-| 59 % | 2414 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
+| 59 % | 2415 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
 | 58 % | 1898 | 19 s | animales | Esta rana esconde su sangre cuando duerme |
-| 58 % | 1492 | 32 s | lugares | Este animal de 15 kilos recorrió 800 km por las montañas |
 | 58 % | 3324 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
-| 57 % | 2348 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
-| 57 % | 1469 | 21 s | otros | Este oso camina tan humano que creían que era un disfraz |
+| 58 % | 1495 | 32 s | lugares | Este animal de 15 kilos recorrió 800 km por las montañas |
+| 57 % | 2349 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
+| 57 % | 1483 | 21 s | otros | Este oso camina tan humano que creían que era un disfraz |
 
 ## Los 10 que MENOS retienen (≥800 vistas): evitar ese tipo de tema y gancho
 
@@ -43,6 +43,6 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 38 % | 1732 | 22 s | otros | Tres presos escaparon con cucharas y nunca los encontraron |
 | 38 % | 1513 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
 | 39 % | 1667 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
-| 39 % | 2133 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
+| 39 % | 2135 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
 | 40 % | 1974 | 17 s | parasitos | Esta avispa obliga a una mariquita a protegerla |
-| 40 % | 1492 | 28 s | lugares | El lago que convierte a los animales en estatuas de piedra |
+| 40 % | 1493 | 28 s | lugares | El lago que convierte a los animales en estatuas de piedra |
