@@ -1,34 +1,34 @@
-# Enganche de los Shorts (datos del 2026-12-31)
+# Enganche de los Shorts (datos del 2027-01-01)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **49 %** (223.155 de 456.752).
-- Publicados en los últimos 7 días (9): **52 %**.
+- Canal (últimos 200 vídeos con datos): **49 %** (223.278 de 457.018).
+- Publicados en los últimos 7 días (6): **55 %**.
 
 ## Por tema
 
 | Tema | Enganche | Vistas | Vídeos |
 |---|---|---|---|
 | cuerpo_ciencia | 52 % | 1637 | 1 |
-| animales | 49 % | 205939 | 92 |
-| lugares | 49 % | 86289 | 32 |
-| otros | 49 % | 105321 | 46 |
-| historia | 47 % | 15848 | 9 |
-| habilidades | 46 % | 19636 | 11 |
-| parasitos | 45 % | 22082 | 9 |
+| animales | 49 % | 205993 | 92 |
+| lugares | 49 % | 86321 | 32 |
+| otros | 49 % | 105443 | 46 |
+| historia | 47 % | 15884 | 9 |
+| habilidades | 46 % | 19645 | 11 |
+| parasitos | 45 % | 22095 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
 | Enganche | Vistas | Media vista | Tema | Título |
 |---|---|---|---|---|
-| 61 % | 1610 | 34 s | otros | Este árbol africano guarda más de 100.000 litros de agua en su tronco |
+| 61 % | 1611 | 34 s | otros | Este árbol africano guarda más de 100.000 litros de agua en su tronco |
 | 60 % | 1783 | 18 s | animales | Si cortas este gusano en 279 trozos, obtienes 279 gusanos |
-| 60 % | 2360 | 24 s | lugares | Este pájaro es venenoso y se descubrió por un rasguño |
+| 60 % | 2362 | 24 s | lugares | Este pájaro es venenoso y se descubrió por un rasguño |
 | 60 % | 3231 | 22 s | animales | El animal terrestre más viejo nació antes que la bombilla |
 | 59 % | 2415 | 26 s | animales | El pez más grande del mundo tiene dientes en los ojos |
 | 58 % | 1898 | 19 s | animales | Esta rana esconde su sangre cuando duerme |
 | 58 % | 3324 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
-| 58 % | 1495 | 32 s | lugares | Este animal de 15 kilos recorrió 800 km por las montañas |
+| 58 % | 1496 | 32 s | lugares | Este animal de 15 kilos recorrió 800 km por las montañas |
 | 57 % | 2349 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
 | 57 % | 1483 | 21 s | otros | Este oso camina tan humano que creían que era un disfraz |
 
@@ -37,12 +37,12 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | Enganche | Vistas | Media vista | Tema | Título |
 |---|---|---|---|---|
 | 34 % | 1450 | 20 s | otros | Para el macho de esta especie, aparearse puede ser lo último que haga |
-| 36 % | 1530 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
+| 36 % | 1537 | 38 s | parasitos | Este parásito obliga a las avispas a abandonar su colonia |
 | 36 % | 1563 | 23 s | animales | Este pájaro casi se muere todas las noches |
 | 37 % | 1444 | 24 s | historia | Siguió en guerra 29 años después de que terminara |
 | 38 % | 1732 | 22 s | otros | Tres presos escaparon con cucharas y nunca los encontraron |
 | 38 % | 1513 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
 | 39 % | 1667 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
-| 39 % | 2135 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
+| 39 % | 2137 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
 | 40 % | 1974 | 17 s | parasitos | Esta avispa obliga a una mariquita a protegerla |
 | 40 % | 1493 | 28 s | lugares | El lago que convierte a los animales en estatuas de piedra |
