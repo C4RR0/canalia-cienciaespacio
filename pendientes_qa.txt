@@ -1,5 +1,4 @@
 short_715_tiburon_cabeza_pala
-short_717_ibis_eremita
 short_718_tortuga_verde_hembras
 short_719_mapache_alemania
 short_720_cisnes_rey
