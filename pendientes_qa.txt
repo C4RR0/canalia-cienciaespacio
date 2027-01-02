@@ -1,3 +1,2 @@
 short_715_tiburon_cabeza_pala
-short_721_jaguar_caimanes
 short_722_ley_guano
