@@ -1,21 +1,21 @@
-# Enganche de los Shorts (datos del 2027-01-01)
+# Enganche de los Shorts (datos del 2027-01-02)
 
 Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza). Objetivo ≥ 55 %.
 
-- Canal (últimos 200 vídeos con datos): **49 %** (223.278 de 457.018).
-- Publicados en los últimos 7 días (6): **55 %**.
+- Canal (últimos 200 vídeos con datos): **49 %** (223.571 de 457.480).
+- Publicados en los últimos 7 días (4): **54 %**.
 
 ## Por tema
 
 | Tema | Enganche | Vistas | Vídeos |
 |---|---|---|---|
 | cuerpo_ciencia | 52 % | 1637 | 1 |
-| animales | 49 % | 205993 | 92 |
-| lugares | 49 % | 86321 | 32 |
-| otros | 49 % | 105443 | 46 |
-| historia | 47 % | 15884 | 9 |
-| habilidades | 46 % | 19645 | 11 |
-| parasitos | 45 % | 22095 | 9 |
+| animales | 49 % | 207651 | 93 |
+| lugares | 49 % | 86335 | 32 |
+| otros | 49 % | 105578 | 46 |
+| historia | 47 % | 14520 | 8 |
+| habilidades | 46 % | 19654 | 11 |
+| parasitos | 45 % | 22105 | 9 |
 
 ## Los 10 que MÁS retienen (≥800 vistas): copiar su tipo de tema y gancho
 
@@ -30,7 +30,7 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 58 % | 3324 | 20 s | animales | Este pájaro guía a los humanos hasta la miel |
 | 58 % | 1496 | 32 s | lugares | Este animal de 15 kilos recorrió 800 km por las montañas |
 | 57 % | 2349 | 24 s | animales | El animal más pesado de Europa sobrevivió con solo 12 |
-| 57 % | 1483 | 21 s | otros | Este oso camina tan humano que creían que era un disfraz |
+| 57 % | 1942 | 13 s | animales | Este pájaro hace su nido con saliva y acaba en una sopa |
 
 ## Los 10 que MENOS retienen (≥800 vistas): evitar ese tipo de tema y gancho
 
@@ -43,6 +43,6 @@ Enganche = vistas comprometidas / vistas (quien se queda frente a quien desliza)
 | 38 % | 1732 | 22 s | otros | Tres presos escaparon con cucharas y nunca los encontraron |
 | 38 % | 1513 | 17 s | otros | Lanza huesos contra las rocas y se los come enteros |
 | 39 % | 1667 | 19 s | lugares | La isla de México con cientos de muñecas colgadas de los árboles |
-| 39 % | 2137 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
+| 39 % | 2142 | 20 s | parasitos | Este parásito quita a las ratas el miedo al gato |
 | 40 % | 1974 | 17 s | parasitos | Esta avispa obliga a una mariquita a protegerla |
 | 40 % | 1493 | 28 s | lugares | El lago que convierte a los animales en estatuas de piedra |
