@@ -1,0 +1,35 @@
+{
+  "id": "short_722_ley_guano",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "Una ley de Estados Unidos permite quedarse islas cubiertas de cacas de pájaro. Y sigue vigente.\n\nEs de mil ochocientos cincuenta y seis. El guano, los excrementos de aves marinas, era entonces un abono que valía una fortuna.\n\nCualquier ciudadano que encontrara una isla sin dueño llena de guano podía reclamarla.\n\nReclamaron más de cien.\n\nPara mí, es la ley más rara que existe.\n\nY hoy Baker, Howland y Jarvis, en el Pacífico, siguen siendo estadounidenses gracias a ella. Si quieres más historias absurdas, quédate por aquí.",
+  "queries_imagenes": [
+    "Baker Island",
+    "Howland Island",
+    "Jarvis Island",
+    "Chincha Islands guano",
+    "Navassa Island",
+    "guano seabird colony",
+    "Howland Island birds",
+    "Baker Island seabirds"
+  ],
+  "titulo": "El país que se quedó islas lejanas por cacas de pájaro",
+  "descripcion": "La Ley de Islas Guaneras de 1856 permite a ciudadanos de EE. UU. reclamar islas sin dueño con depósitos de guano. Sigue vigente e islas como Baker, Howland y Jarvis son estadounidenses gracias a ella.\n\n#historia #guano #islas #shorts",
+  "tags": [
+    "ley de islas guaneras",
+    "guano",
+    "islas del pacifico",
+    "historia",
+    "historias absurdas",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "ISLAS POR CACAS",
+  "prompt_miniatura": "a remote flat Pacific island covered in thousands of seabirds and white guano under a blue sky"
+}

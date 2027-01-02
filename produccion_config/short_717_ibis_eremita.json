@@ -1,0 +1,35 @@
+{
+  "id": "short_717_ibis_eremita",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este pájaro desapareció de Europa hace siglos, y al volver tuvo que aprender a migrar. Su profesor fue un ultraligero.\n\nEs el ibis eremita, calvo y de pico curvo. Lo cazaron hasta borrarlo de Europa central.\n\nCuando lo criaron de nuevo en Austria, los pollos no sabían adónde ir en invierno.\n\nAsí que unas personas hicieron de padres, y luego volaron delante de ellos.\n\nA mí esto me emociona de verdad.\n\nCruzaron los Alpes detrás del aparato hasta la Toscana. Y después, volvieron solos.",
+  "queries_imagenes": [
+    "Geronticus eremita",
+    "northern bald ibis",
+    "northern bald ibis flight",
+    "Waldrapp",
+    "northern bald ibis microlight",
+    "northern bald ibis flock",
+    "Geronticus eremita portrait",
+    "Waldrappteam"
+  ],
+  "titulo": "Este pájaro aprendió a migrar siguiendo a un ultraligero",
+  "descripcion": "El ibis eremita (Geronticus eremita) se extinguió en Europa central hace siglos. Para reintroducirlo, el equipo Waldrappteam enseñó a las aves la ruta migratoria desde Austria a la Toscana volando delante de ellas en ultraligero.\n\n#ibiseremita #aves #migracion #shorts",
+  "tags": [
+    "ibis eremita",
+    "waldrapp",
+    "aves migratorias",
+    "ultraligero",
+    "animales raros",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "SU PROFESOR ERA UN AVIÓN",
+  "prompt_miniatura": "a flock of bald black ibises with curved red beaks flying in formation behind a small ultralight aircraft over the Alps"
+}

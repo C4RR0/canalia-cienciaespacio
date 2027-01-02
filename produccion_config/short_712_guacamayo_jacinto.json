@@ -1,0 +1,35 @@
+{
+  "id": "short_712_guacamayo_jacinto",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "El loro más largo del mundo mide un metro de la cabeza a la cola.\n\nEs el guacamayo jacinto, azul cobalto, del Pantanal de Brasil. Para mí, el pájaro más bonito que existe.\n\nSu pico abre nueces de palmera que una persona solo rompería con un martillo.\n\nPero su mejor truco es otro. Las vacas se comen esos frutos, digieren la pulpa y dejan la nuez limpia en sus boñigas.\n\nY él va a buscarlas allí. Si te gustan los animales con trucos así, quédate en el canal.",
+  "queries_imagenes": [
+    "Anodorhynchus hyacinthinus",
+    "hyacinth macaw",
+    "hyacinth macaw Pantanal",
+    "hyacinth macaw eating nut",
+    "hyacinth macaw flying",
+    "hyacinth macaw pair",
+    "hyacinth macaw beak",
+    "Pantanal macaw palm"
+  ],
+  "titulo": "El loro más largo del mundo mide un metro de pico a cola",
+  "descripcion": "El guacamayo jacinto (Anodorhynchus hyacinthinus) es el loro más largo del mundo, con cerca de un metro. En el Pantanal aprovecha las nueces de palmera que dejan las vacas en sus excrementos.\n\n#guacamayojacinto #loros #pantanal #shorts",
+  "tags": [
+    "guacamayo jacinto",
+    "guacamayos",
+    "loros",
+    "pantanal",
+    "animales de brasil",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UN METRO DE PÁJARO",
+  "prompt_miniatura": "a huge cobalt-blue macaw with a yellow eye ring cracking a palm nut with its massive black beak in the Pantanal"
+}

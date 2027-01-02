@@ -1,0 +1,35 @@
+{
+  "id": "short_713_pigargo_steller",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "El águila más pesada del mundo puede llegar a los nueve kilos. Es el pigargo de Steller.\n\nCría en el extremo oriente de Rusia y sus alas abiertas miden casi dos metros y medio.\n\nVive de pescar salmones. Pero en invierno el mar se congela.\n\nY reconozco que, con ese pico amarillo gigante, me impone más que cualquier otra rapaz.\n\nEntonces cruza a Japón, a la isla de Hokkaido.\n\nAllí espera sobre el hielo flotante a que los barcos de pesca le lancen peces.",
+  "queries_imagenes": [
+    "Haliaeetus pelagicus",
+    "Steller's sea eagle",
+    "Steller's sea eagle drift ice",
+    "Steller's sea eagle Hokkaido",
+    "Steller's sea eagle flight",
+    "Steller's sea eagle Rausu",
+    "Steller's sea eagle fish",
+    "Haliaeetus pelagicus portrait"
+  ],
+  "titulo": "El águila más pesada del mundo llega a los nueve kilos",
+  "descripcion": "El pigargo de Steller (Haliaeetus pelagicus) es el águila más pesada del mundo: las hembras llegan a unos 9 kilos. En invierno baja a Hokkaido (Japón) y caza sobre el hielo flotante.\n\n#pigargodesteller #aguilas #hokkaido #shorts",
+  "tags": [
+    "pigargo de steller",
+    "aguila mas pesada",
+    "aves rapaces",
+    "hokkaido",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "9 KILOS DE ÁGUILA",
+  "prompt_miniatura": "a massive dark eagle with white shoulders and a huge yellow beak standing on drift ice in the sea of Okhotsk"
+}

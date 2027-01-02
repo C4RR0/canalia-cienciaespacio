@@ -769,3 +769,16 @@ short_707_cercopiteco_alarmas
 short_706_huron_patas_negras
 short_709_amarguillo_mejillon
 short_710_tama_gata_estacion
+# 2027-01-02: tanda 711-722 (rutina automática), 5:1
+short_711_chinchilla_pelo
+short_712_guacamayo_jacinto
+short_714_mono_patas
+short_713_pigargo_steller
+short_715_tiburon_cabeza_pala
+short_716_sark_isla_feudal
+short_717_ibis_eremita
+short_718_tortuga_verde_hembras
+short_721_jaguar_caimanes
+short_719_mapache_alemania
+short_720_cisnes_rey
+short_722_ley_guano

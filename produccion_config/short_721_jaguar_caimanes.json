@@ -1,0 +1,35 @@
+{
+  "id": "short_721_jaguar_caimanes",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este felino se lanza al río y saca un caimán del agua. Es el jaguar, el felino más grande de América.\n\nEn el Pantanal de Brasil caza donde otros gatos no se atreven: dentro del agua.\n\nLos caimanes llevan una armadura de escamas duras, pero su mordida la atraviesa.\n\nReconozco que, de todos los grandes felinos, es el que más respeto me da.\n\nEn dos mil once apareció un jaguar macho en las montañas de Arizona. Lo llamaron El Jefe. Doce años después, lo fotografiaron en México.",
+  "queries_imagenes": [
+    "Panthera onca",
+    "jaguar Pantanal",
+    "jaguar swimming",
+    "jaguar river bank",
+    "jaguar caiman",
+    "Caiman yacare",
+    "jaguar portrait",
+    "jaguar Brazil"
+  ],
+  "titulo": "Este felino se lanza al río y saca caimanes del agua",
+  "descripcion": "El jaguar (Panthera onca), el felino más grande de América, caza caimanes dentro del agua en el Pantanal. Un macho llamado El Jefe vivió en Arizona y reapareció en México en 2023.\n\n#jaguar #felinos #pantanal #shorts",
+  "tags": [
+    "jaguar",
+    "felinos",
+    "pantanal",
+    "caiman",
+    "animales de mexico",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "CAZA DENTRO DEL RÍO",
+  "prompt_miniatura": "a powerful spotted big cat swimming across a brown river in the Pantanal with a caiman on the bank"
+}

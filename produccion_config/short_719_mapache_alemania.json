@@ -1,0 +1,35 @@
+{
+  "id": "short_719_mapache_alemania",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este animal empezó a invadir Alemania con solo cuatro ejemplares. Hoy los cazadores abaten más de cien mil cada año.\n\nEs el mapache, de Norteamérica.\n\nEn mil novecientos treinta y cuatro soltaron dos parejas junto a un lago de Hesse.\n\nOnce años después, tras un bombardeo, escaparon más de una granja de pieles cerca de Berlín.\n\nSin depredadores, se multiplicaron.\n\nY sinceramente, tienen más cara que espalda: abren cubos de basura y se instalan en los desvanes.\n\nHoy Kassel es la capital europea del mapache.",
+  "queries_imagenes": [
+    "Procyon lotor",
+    "raccoon",
+    "raccoon Germany",
+    "raccoon Kassel",
+    "raccoon in attic",
+    "raccoon trash can",
+    "raccoon Edersee",
+    "raccoon climbing house"
+  ],
+  "titulo": "Este animal invadió Alemania empezando con dos parejas",
+  "descripcion": "El mapache (Procyon lotor) llegó a Alemania en 1934, cuando soltaron dos parejas junto al lago Edersee. Hoy se cazan más de 100.000 al año y Kassel es la capital europea del mapache.\n\n#mapache #especiesinvasoras #alemania #shorts",
+  "tags": [
+    "mapache",
+    "mapaches en alemania",
+    "especies invasoras",
+    "kassel",
+    "animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "EMPEZARON SIENDO CUATRO",
+  "prompt_miniatura": "a raccoon peeking out of a rooftop attic window of a German half-timbered house at night"
+}

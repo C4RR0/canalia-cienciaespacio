@@ -1,0 +1,35 @@
+{
+  "id": "short_716_sark_isla_feudal",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "historia",
+  "experimento": "cierre_suscripcion",
+  "guion": "La última isla feudal de Europa no dejó de serlo hasta dos mil ocho.\n\nSe llama Sark, está en el canal de la Mancha y viven unas quinientas personas.\n\nDurante más de cuatrocientos años la gobernó un señor feudal, hasta que eligieron su primer parlamento.\n\nPero los coches siguen prohibidos. Se va a pie, en bici, a caballo o en tractor.\n\nYo me mudaría mañana mismo.\n\nY no hay farolas: fue la primera isla declarada reserva de cielo oscuro. Si te gustan los lugares imposibles, aquí hay más.",
+  "queries_imagenes": [
+    "Sark island",
+    "Sark Channel Islands",
+    "La Coupée Sark",
+    "Sark horse and carriage",
+    "Sark tractor",
+    "Creux Harbour Sark",
+    "Seigneurie Sark",
+    "Sark coastline"
+  ],
+  "titulo": "El último territorio feudal de Europa duró hasta 2008",
+  "descripcion": "Sark, en las islas del Canal, fue el último territorio feudal de Europa hasta sus primeras elecciones de 2008. Los coches siguen prohibidos y es la primera isla reserva de cielo oscuro del mundo.\n\n#sark #lugaresincreibles #europa #shorts",
+  "tags": [
+    "sark",
+    "islas del canal",
+    "isla feudal",
+    "lugares increibles",
+    "historia",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "AQUÍ NO HAY COCHES",
+  "prompt_miniatura": "a tiny green island with high cliffs and a narrow ridge road, a horse-drawn carriage on a dirt lane, no cars"
+}

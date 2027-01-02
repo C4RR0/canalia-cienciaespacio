@@ -1,0 +1,35 @@
+{
+  "id": "short_714_mono_patas",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Este mono corre a cincuenta y cinco kilómetros por hora. Usain Bolt nunca llegó a cuarenta y cinco.\n\nEs el mono patas, el primate más rápido del mundo.\n\nVive en las sabanas de África, donde hay pocos árboles a los que subirse si aparece un depredador.\n\nAsí que no trepa: huye con piernas largas de galgo.\n\nMe parece fascinante: un mono que cambió los árboles por la velocidad.\n\nY su comida favorita es rarísima: la goma de las acacias. Si quieres más récords así, sigue el canal.",
+  "queries_imagenes": [
+    "Erythrocebus patas",
+    "patas monkey",
+    "patas monkey running",
+    "patas monkey savanna",
+    "patas monkey male",
+    "patas monkey standing",
+    "patas monkey group",
+    "Erythrocebus patas Africa"
+  ],
+  "titulo": "Este mono corre a 55 km/h, más rápido que Usain Bolt",
+  "descripcion": "El mono patas (Erythrocebus patas) es el primate más rápido del mundo: corre a unos 55 km/h. Vive en las sabanas africanas y se alimenta mucho de la goma de las acacias.\n\n#monopatas #primates #africa #shorts",
+  "tags": [
+    "mono patas",
+    "primate mas rapido",
+    "monos",
+    "sabana africana",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "MÁS RÁPIDO QUE BOLT",
+  "prompt_miniatura": "a slender reddish monkey with long legs sprinting across golden African savanna grass"
+}

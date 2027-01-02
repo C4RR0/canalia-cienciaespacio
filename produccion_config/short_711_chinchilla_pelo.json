@@ -1,0 +1,34 @@
+{
+  "id": "short_711_chinchilla_pelo",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este roedor tiene unos veinte mil pelos en cada centímetro cuadrado de piel. Ningún animal terrestre tiene un pelaje tan denso.\n\nEs la chinchilla, de los Andes. De cada poro no le sale un pelo, como a ti, sino hasta cincuenta.\n\nPor eso no puede mojarse: el agua no se seca y le salen hongos. Se baña en polvo.\n\nEse abrigo casi la extingue: la cazaron por millones.\n\nY a mí me encanta su último truco: si un depredador la agarra, suelta el mechón y escapa.",
+  "queries_imagenes": [
+    "Chinchilla lanigera",
+    "Chinchilla chinchilla",
+    "chinchilla fur",
+    "chinchilla dust bath",
+    "chinchilla rocks Andes",
+    "wild chinchilla Chile",
+    "chinchilla close up",
+    "chinchilla portrait"
+  ],
+  "titulo": "Este roedor tiene 20.000 pelos en cada centímetro de piel",
+  "descripcion": "La chinchilla (Chinchilla lanigera) de los Andes tiene el pelaje más denso de los animales terrestres: unos 20.000 pelos por centímetro cuadrado y hasta 50 por folículo.\n\n#chinchilla #animalesraros #records #shorts",
+  "tags": [
+    "chinchilla",
+    "chinchilla de los andes",
+    "animales raros",
+    "records animales",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "EL ABRIGO MÁS DENSO",
+  "prompt_miniatura": "a fluffy grey chinchilla sitting on volcanic rocks in the Andes, extreme close-up of its dense soft fur"
+}

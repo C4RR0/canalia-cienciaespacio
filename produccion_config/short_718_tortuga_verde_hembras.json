@@ -1,0 +1,35 @@
+{
+  "id": "short_718_tortuga_verde_hembras",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Estas tortugas nacen casi todas hembras: en el norte de la Gran Barrera de Coral, el noventa y nueve por ciento de las jóvenes.\n\nEs la tortuga verde. En ella no deciden los genes, decide la arena.\n\nNido fresco, machos. Nido caliente, hembras. Y sus playas están cada vez más calientes.\n\nLo que más me inquieta es que nadie lo vio venir.\n\nEn dos mil dieciocho lo descubrieron: entre las adultas, nacidas hace décadas, aún había machos. Entre las jóvenes, casi ninguno. Si te interesan estas historias, quédate.",
+  "queries_imagenes": [
+    "Chelonia mydas",
+    "green sea turtle",
+    "green sea turtle hatchlings",
+    "green turtle nesting beach",
+    "Raine Island turtles",
+    "green sea turtle swimming",
+    "Chelonia mydas hatchling",
+    "green turtle Great Barrier Reef"
+  ],
+  "titulo": "Estas tortugas nacen casi todas hembras por el calor",
+  "descripcion": "En la tortuga verde (Chelonia mydas), el sexo depende de la temperatura de la arena. Un estudio de 2018 halló que el 99 % de las jóvenes del norte de la Gran Barrera de Coral son hembras.\n\n#tortugaverde #tortugasmarinas #oceano #shorts",
+  "tags": [
+    "tortuga verde",
+    "tortugas marinas",
+    "gran barrera de coral",
+    "oceano",
+    "animales marinos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "YA NO NACEN MACHOS",
+  "prompt_miniatura": "dozens of tiny sea turtle hatchlings crawling across hot sand toward the ocean at sunrise"
+}

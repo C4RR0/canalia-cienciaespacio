@@ -1,0 +1,35 @@
+{
+  "id": "short_715_tiburon_cabeza_pala",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "control",
+  "guion": "Este tiburón es el único conocido que se alimenta de plantas y las digiere de verdad.\n\nEs el tiburón cabeza de pala, un pariente pequeño del tiburón martillo.\n\nEn su estómago aparecía mucha hierba marina, y se pensaba que la tragaba sin querer al cazar cangrejos.\n\nAsí que, en dos mil dieciocho, unos científicos le dieron una dieta casi toda de hierba. Y engordó.\n\nConfieso que me cuesta imaginar a un tiburón comiendo ensalada.\n\nPero ahí está: aprovecha alrededor de la mitad de esa hierba.",
+  "queries_imagenes": [
+    "Sphyrna tiburo",
+    "bonnethead shark",
+    "bonnethead shark swimming",
+    "bonnethead shark head",
+    "Sphyrna tiburo aquarium",
+    "seagrass meadow Florida",
+    "Thalassia testudinum",
+    "bonnethead shark Florida"
+  ],
+  "titulo": "Este tiburón es el único conocido que come plantas",
+  "descripcion": "El tiburón cabeza de pala (Sphyrna tiburo) es el primer tiburón omnívoro conocido: un estudio de 2018 demostró que digiere la hierba marina que come.\n\n#tiburones #tiburoncabezadepala #oceano #shorts",
+  "tags": [
+    "tiburon cabeza de pala",
+    "tiburones",
+    "tiburon martillo",
+    "oceano",
+    "animales marinos",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "UN TIBURÓN QUE COME HIERBA",
+  "prompt_miniatura": "a small hammerhead-like shark with a shovel-shaped head swimming over a green seagrass meadow"
+}

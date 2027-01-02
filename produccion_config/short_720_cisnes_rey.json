@@ -1,0 +1,35 @@
+{
+  "id": "short_720_cisnes_rey",
+  "formato": "curiosidad",
+  "orientacion": "vertical",
+  "voz": "es-ES-AlvaroNeural",
+  "fuente_imagenes": "wikimedia",
+  "categoria_id": "28",
+  "privacidad": "public",
+  "tema_visual": "naturaleza",
+  "experimento": "cierre_suscripcion",
+  "guion": "Estos pájaros son del rey de Inglaterra, y cada verano los cuentan desde barcas de remo.\n\nSon los cisnes del Támesis. Desde la Edad Media, la Corona reclama los que no tienen marca: eran un plato de lujo.\n\nLa tradición se llama Swan Upping. En julio, los remeros del rey suben el río, y revisan a cada cría.\n\nMe parece maravilloso que algo tan absurdo siga vivo.\n\nHoy ya no es para comérselos, sino para protegerlos. Si te gustan las tradiciones raras, sigue el canal.",
+  "queries_imagenes": [
+    "Cygnus olor",
+    "mute swan",
+    "Swan Upping",
+    "Swan Upping Thames",
+    "mute swan cygnets",
+    "mute swans River Thames",
+    "swan marker Thames",
+    "mute swan family"
+  ],
+  "titulo": "Estos pájaros son del rey y cada verano los cuentan",
+  "descripcion": "La Corona británica reclama desde la Edad Media los cisnes vulgares (Cygnus olor) sin marcar del Támesis. Cada julio, en el Swan Upping, los cuentan y revisan desde barcas de remo.\n\n#cisnes #tamesis #tradiciones #shorts",
+  "tags": [
+    "cisne vulgar",
+    "swan upping",
+    "cisnes del rey",
+    "rio tamesis",
+    "aves",
+    "datos curiosos",
+    "shorts"
+  ],
+  "hook_miniatura": "PROPIEDAD DEL REY",
+  "prompt_miniatura": "white swans and fluffy grey cygnets on the River Thames surrounded by traditional wooden rowing boats with red-uniformed rowers"
+}
